@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-ar="الأماكن الحالية" data-en="Current Places">الأماكن الحالية</title>
+    <link rel="stylesheet" href="/css/modern-style.css">
+    <link rel="stylesheet" href="/css/toast.css">
+    <style>
+        .search-box {
+            margin-bottom: 20px;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 14px 16px;
+            border: 2px solid #e2e8f0;
+            border-radius: 12px;
+            font-size: 15px;
+            background: white;
+        }
+
+        .places-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+        }
+
+        .place-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 16px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        .place-row:first-child {
+            border-radius: 12px 12px 0 0;
+        }
+
+        .place-row:last-child {
+            border-bottom: none;
+            border-radius: 0 0 12px 12px;
+        }
+
+        .place-row:only-child {
+            border-radius: 12px;
+        }
+
+        .place-row:hover {
+            background: rgba(91, 95, 227, 0.06);
+        }
+
+        .place-row:active {
+            background: rgba(91, 95, 227, 0.12);
+        }
+
+        .place-row-name {
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .place-row-arrow {
+            font-size: 18px;
+            color: #cbd5e1;
+            transition: transform 0.2s ease;
+        }
+
+        [dir="rtl"] .place-row-arrow {
+            transform: scaleX(-1);
+        }
+
+        .place-row:hover .place-row-arrow {
+            color: var(--primary-color);
+        }
+
+        .no-places {
+            text-align: center;
+            padding: 60px 20px;
+            color: var(--text-light);
+        }
+
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: var(--text-light);
+        }
+
+        /* Place Detail Modal */
+        .place-modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 10000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            animation: fadeInOverlay 0.25s ease;
+            backdrop-filter: blur(4px);
+        }
+
+        @keyframes fadeInOverlay {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .place-modal {
+            background: white;
+            border-radius: 24px;
+            max-width: 480px;
+            width: 100%;
+            max-height: 85vh;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 25px 70px rgba(0, 0, 0, 0.25), 0 0 0 1px rgba(0, 0, 0, 0.05);
+            animation: modalSlideUp 0.3s ease;
+        }
+
+        @keyframes modalSlideUp {
+            from { transform: translateY(30px) scale(0.97); opacity: 0; }
+            to { transform: translateY(0) scale(1); opacity: 1; }
+        }
+
+        .place-modal-scroll {
+            overflow-y: auto;
+            flex: 1;
+            scrollbar-width: thin;
+            scrollbar-color: #d1d5db transparent;
+        }
+
+        .place-modal-scroll::-webkit-scrollbar {
+            width: 4px;
+        }
+
+        .place-modal-scroll::-webkit-scrollbar-track {
+            background: transparent;
+        }
+
+        .place-modal-scroll::-webkit-scrollbar-thumb {
+            background: #d1d5db;
+            border-radius: 4px;
+        }
+
+        .place-modal-header {
+            padding: 28px 24px 20px;
+            text-align: center;
+            border-bottom: 1px solid #e2e8f0;
+            position: relative;
+            background: linear-gradient(135deg, #f8fafc 0%, #eef2ff 100%);
+        }
+
+        .place-modal-close-x {
+            position: absolute;
+            top: 14px;
+            left: 14px;
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            border: none;
+            background: rgba(0, 0, 0, 0.06);
+            color: #64748b;
+            font-size: 18px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s ease;
+            line-height: 1;
+        }
+
+        .place-modal-close-x:hover {
+            background: rgba(0, 0, 0, 0.12);
+            color: #1e293b;
+        }
+
+        .place-modal-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--primary-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 12px;
+            font-size: 26px;
+            box-shadow: 0 4px 14px rgba(91, 95, 227, 0.35);
+        }
+
+        .place-modal-name {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 6px;
+        }
+
+        .place-modal-body {
+            padding: 20px 24px;
+        }
+
+        .detail-section {
+            margin-bottom: 20px;
+        }
+
+        .detail-section:last-child {
+            margin-bottom: 0;
+        }
+
+        .detail-section-title {
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--text-light);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #e2e8f0;
+        }
+
+        .detail-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 11px 0;
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        .detail-row:last-child {
+            border-bottom: none;
+        }
+
+        .detail-label {
+            font-size: 13px;
+            color: var(--text-light);
+            font-weight: 500;
+        }
+
+        .detail-value {
+            font-size: 14px;
+            color: var(--text-dark);
+            font-weight: 600;
+        }
+
+        .notes-text {
+            font-size: 14px;
+            color: var(--text-dark);
+            line-height: 1.6;
+            background: #f8fafc;
+            padding: 12px;
+            border-radius: 12px;
+            border: 1px solid #e2e8f0;
+        }
+
+        .place-modal-actions {
+            display: flex;
+            gap: 10px;
+            padding: 16px 24px 24px;
+            border-top: 1px solid #f1f5f9;
+        }
+
+        .place-modal-actions button {
+            flex: 1;
+            padding: 12px;
+            border: none;
+            border-radius: 12px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .btn-modal-edit {
+            background: var(--primary-color);
+            color: white;
+        }
+
+        .btn-modal-edit:hover {
+            background: var(--primary-dark);
+        }
+
+        .btn-modal-delete {
+            background: rgba(239, 68, 68, 0.1);
+            color: #ef4444;
+        }
+
+        .btn-modal-delete:hover {
+            background: #ef4444;
+            color: white;
+        }
+
+        .btn-modal-close {
+            background: #f1f5f9;
+            color: var(--text-dark);
+        }
+
+        .btn-modal-close:hover {
+            background: #e2e8f0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating Shapes -->
+    <div class="floating-shape shape-1"></div>
+    <div class="floating-shape shape-2"></div>
+    <div class="floating-shape shape-3"></div>
+
+    <!-- Language Switcher -->
+    <div class="language-switcher">
+        <button onclick="switchLanguage('ar')" id="btn-ar" class="active">العربية</button>
+        <button onclick="switchLanguage('en')" id="btn-en">English</button>
+    </div>
+
+    <div class="container" style="max-width: 800px;">
+        <div class="login-box">
+            <div class="app-icon">📍</div>
+            <h1 data-ar="الأماكن الحالية" data-en="Current Places">الأماكن الحالية</h1>
+            <p class="subtitle" data-ar="عرض وبحث عن الأماكن" data-en="View and search places">عرض وبحث عن الأماكن</p>
+
+            <!-- Search Box -->
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="ابحث عن مكان..."
+                    data-placeholder-ar="ابحث عن مكان (الاسم، المنطقة)..."
+                    data-placeholder-en="Search place (name, district)..."
+                    oninput="searchPlaces()"
+                >
+            </div>
+
+            <!-- Loading State -->
+            <div id="loadingState" class="loading">
+                <p data-ar="جاري التحميل..." data-en="Loading...">جاري التحميل...</p>
+            </div>
+
+            <!-- Places List -->
+            <div id="placesGrid" class="places-list" style="display: none;">
+                <!-- Places will be loaded here -->
+            </div>
+
+            <!-- No Places State -->
+            <div id="noPlacesState" class="no-places" style="display: none;">
+                <div style="font-size: 48px; margin-bottom: 15px;">📍</div>
+                <p data-ar="لا يوجد أماكن حتى الآن" data-en="No places yet">لا يوجد أماكن حتى الآن</p>
+                <p data-ar="ابدأ بإضافة مكان جديد" data-en="Start by adding a new place">ابدأ بإضافة مكان جديد</p>
+            </div>
+
+            <!-- Back to Dashboard Link -->
+            <div class="create-account" style="margin-top: 30px;">
+                <a href="/dashboard" data-ar="العودة للوحة التحكم" data-en="Back to Dashboard">
+                    العودة للوحة التحكم
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="/js/toast.js"></script>
+    <script src="/js/language.js"></script>
+    <script src="/js/theme.js"></script>
+    <script src="/js/utils.js"></script>
+    <script src="/js/places.js"></script>
+</body>
+</html>

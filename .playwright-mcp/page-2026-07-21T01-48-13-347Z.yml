@@ -1,0 +1,42 @@
+- generic [active] [ref=f2e1]:
+  - generic [ref=f2e2]:
+    - generic: Help
+    - generic [ref=f2e104]:
+      - generic [ref=f2e106]:
+        - generic [ref=f2e107]: 1/2
+        - generic [ref=f2e124]:
+          - generic [ref=f2e125]: Boost your APP to over 1 billion active users on TikTok and unlock up to $6,000 welcome reward for Developers!
+          - button "Claim now" [ref=f2e133] [cursor=pointer]
+      - generic [ref=f2e134]:
+        - generic [ref=f2e136]:
+          - link [ref=f2e137] [cursor=pointer]:
+            - /url: /publisher/report
+          - generic [ref=f2e152]:
+            - generic [ref=f2e153]: Performance
+            - generic [ref=f2e161]: Applications
+            - generic [ref=f2e168]: Policy Center
+            - generic [ref=f2e175]: Integrations
+            - generic [ref=f2e182]: Blocking Controls
+            - generic [ref=f2e188]: Notification
+            - generic [ref=f2e195]: Knowledge Center
+          - generic [ref=f2e202]:
+            - generic [ref=f2e210] [cursor=pointer]:
+              - generic [ref=f2e211]: Girgis Adel
+              - generic [ref=f2e212]: ID:5041737
+            - generic [ref=f2e215]: English
+        - main [ref=f2e230]:
+          - generic [ref=f2e1278]: Loading
+      - generic [ref=f2e818]:
+        - generic [ref=f2e819]: Get Started with Pangle
+        - generic [ref=f2e826]:
+          - generic [ref=f2e827]: New User Guidance
+          - list [ref=f2e828]:
+            - listitem [ref=f2e829] [cursor=pointer]:
+              - generic [ref=f2e830]: Complete your company info.
+            - listitem [ref=f2e834] [cursor=pointer]:
+              - generic [ref=f2e835]: Add your first app.
+            - listitem [ref=f2e839] [cursor=pointer]:
+              - generic [ref=f2e840]: Add your first ad placement.
+            - listitem [ref=f2e844] [cursor=pointer]:
+              - generic [ref=f2e845]: Earn more than $1 from ads.
+  - generic: All created successfully

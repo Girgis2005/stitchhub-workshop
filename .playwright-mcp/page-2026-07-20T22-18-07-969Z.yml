@@ -1,0 +1,51 @@
+- generic [ref=f5e1]:
+  - generic [ref=f5e2]:
+    - banner
+    - generic [ref=f5e4]:
+      - link "Unity" [ref=f5e6] [cursor=pointer]:
+        - /url: https://login.unity.com
+      - generic [ref=f5e13]:
+        - generic [ref=f5e14]:
+          - heading "Sign in" [level=1] [ref=f5e15]
+          - paragraph [ref=f5e16]: to continue to Unity
+        - generic [ref=f5e18]:
+          - textbox "Email" [active] [ref=f5e19]
+          - group
+        - button "Continue" [ref=f5e20] [cursor=pointer]
+        - paragraph [ref=f5e22]:
+          - text: New to Unity?
+          - link "Create an account" [ref=f5e23] [cursor=pointer]:
+            - /url: /en/sign-up
+        - generic [ref=f5e24]: or
+        - generic [ref=f5e25]:
+          - button "Google" [ref=f5e26] [cursor=pointer]:
+            - generic [ref=f5e33]: Continue with Google
+          - button "Apple" [ref=f5e34] [cursor=pointer]:
+            - generic [ref=f5e38]: Continue with Apple
+          - button "Facebook" [ref=f5e39] [cursor=pointer]:
+            - generic [ref=f5e44]: Continue with Facebook
+          - button "Enterprise SSO" [ref=f5e45] [cursor=pointer]:
+            - generic [ref=f5e49]: Continue with SSO
+    - contentinfo [ref=f5e50]:
+      - generic [ref=f5e52]:
+        - link "Legal" [ref=f5e53] [cursor=pointer]:
+          - /url: https://unity.com/legal?ampDeviceId=cd0cdcdb-4aa3-4fe0-a524-a0e8ce55f54b&ampSessionId=1784585880021&ampTimestamp=1784672287687
+        - link "Privacy Policy" [ref=f5e54] [cursor=pointer]:
+          - /url: https://unity.com/legal/privacy-policy?ampDeviceId=cd0cdcdb-4aa3-4fe0-a524-a0e8ce55f54b&ampSessionId=1784585880021&ampTimestamp=1784672287687
+        - link "Cookies" [ref=f5e55] [cursor=pointer]:
+          - /url: https://unity.com/legal/cookie-policy#cookies?ampDeviceId=cd0cdcdb-4aa3-4fe0-a524-a0e8ce55f54b&ampSessionId=1784585880021&ampTimestamp=1784672287687
+        - button "Cookie Settings" [ref=f5e56] [cursor=pointer]
+        - link "Do Not Sell or Share My Personal Information" [ref=f5e57] [cursor=pointer]:
+          - /url: https://unity.com/legal/do-not-sell-my-personal-information?ampDeviceId=cd0cdcdb-4aa3-4fe0-a524-a0e8ce55f54b&ampSessionId=1784585880021&ampTimestamp=1784672287687
+      - button "languageSwitcher.button.label" [ref=f5e59] [cursor=pointer]:
+        - generic [ref=f5e62]: English
+  - alert [ref=f5e65]
+  - region "Cookie banner" [ref=f5e66]:
+    - dialog "Privacy" [ref=f5e67]:
+      - generic [ref=f5e69]:
+        - generic [ref=f5e70]: By clicking “Accept Cookies”, you agree to the storing of cookies on your device to enhance site navigation, analyze site usage, and assist in our marketing efforts.
+        - generic [ref=f5e74]:
+          - button "Cookie Settings, Opens the preference center dialog" [ref=f5e75] [cursor=pointer]: Cookie Settings
+          - button "Reject All" [ref=f5e76] [cursor=pointer]
+          - button "Accept All Cookies" [ref=f5e77] [cursor=pointer]
+      - button "Close" [ref=f5e79] [cursor=pointer]

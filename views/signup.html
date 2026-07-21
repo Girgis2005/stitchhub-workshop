@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-ar="إنشاء حساب جديد" data-en="Create New Account">إنشاء حساب جديد</title>
+    <link rel="stylesheet" href="/css/modern-style.css">
+    <link rel="stylesheet" href="/css/toast.css">
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit" async defer></script>
+</head>
+<body>
+    <!-- Floating Shapes -->
+    <div class="floating-shape shape-1"></div>
+    <div class="floating-shape shape-2"></div>
+    <div class="floating-shape shape-3"></div>
+
+    <!-- Language Switcher -->
+    <div class="language-switcher">
+        <button onclick="switchLanguage('ar')" id="btn-ar" class="active">العربية</button>
+        <button onclick="switchLanguage('en')" id="btn-en">English</button>
+    </div>
+
+    <div class="container">
+        <div class="login-box">
+            <!-- App Icon -->
+            <div class="app-icon">👥</div>
+
+            <h1 data-ar="إنشاء حساب" data-en="Create Account">إنشاء حساب</h1>
+            <p class="subtitle" data-ar="إدارة عملائك بكفاءة وأمان" data-en="Manage your clients efficiently and securely">إدارة عملائك بكفاءة وأمان</p>
+
+            <form id="signupForm" action="/api/signup" method="POST">
+                <!-- Email Input (Required) -->
+                <div class="form-group">
+                    <label for="email" data-ar="البريد الإلكتروني" data-en="Email Address">
+                        البريد الإلكتروني
+                    </label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        required
+                        placeholder=""
+                        data-placeholder-ar="أدخل البريد الإلكتروني"
+                        data-placeholder-en="Enter your email address"
+                    >
+                </div>
+
+                <!-- Username Input -->
+                <div class="form-group">
+                    <label for="username" data-ar="اسم المستخدم" data-en="Username">
+                        اسم المستخدم
+                    </label>
+                    <input
+                        type="text"
+                        id="username"
+                        name="username"
+                        required
+                        placeholder=""
+                        data-placeholder-ar="أدخل اسم المستخدم"
+                        data-placeholder-en="Enter your username"
+                    >
+                </div>
+
+                <!-- Phone Input (Optional) -->
+                <div class="form-group">
+                    <label for="phone" data-ar="رقم الهاتف (اختياري)" data-en="Phone Number (optional)">
+                        رقم الهاتف (اختياري)
+                    </label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder=""
+                        data-placeholder-ar="أدخل رقم الهاتف"
+                        data-placeholder-en="Enter phone number"
+                    >
+                </div>
+
+                <!-- Password Input -->
+                <div class="form-group">
+                    <label for="password" data-ar="كلمة المرور" data-en="Password">
+                        كلمة المرور
+                    </label>
+                    <div class="input-wrapper">
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            required
+                            minlength="6"
+                            placeholder=""
+                            data-placeholder-ar="••••••••"
+                            data-placeholder-en="••••••••"
+                        >
+                        <button type="button" class="password-toggle" onclick="togglePassword('password')">👁️</button>
+                    </div>
+                </div>
+
+                <!-- Confirm Password Input -->
+                <div class="form-group">
+                    <label for="confirmPassword" data-ar="تأكيد كلمة المرور" data-en="Confirm Password">
+                        تأكيد كلمة المرور
+                    </label>
+                    <div class="input-wrapper">
+                        <input
+                            type="password"
+                            id="confirmPassword"
+                            name="confirmPassword"
+                            required
+                            placeholder=""
+                            data-placeholder-ar="••••••••"
+                            data-placeholder-en="••••••••"
+                        >
+                        <button type="button" class="password-toggle" onclick="togglePassword('confirmPassword')">👁️</button>
+                    </div>
+                    <small class="error-message" id="passwordError" style="display: none;"></small>
+                </div>
+
+                <!-- Cloudflare Turnstile CAPTCHA -->
+                <div style="display: flex; justify-content: center; margin: 15px 0;">
+                    <div id="turnstileWidget"></div>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" class="btn-submit" id="submitBtn" data-ar="إنشاء الحساب" data-en="Create Account">
+                    إنشاء الحساب
+                </button>
+
+                <!-- Back to Login Link -->
+                <div class="create-account">
+                    <a href="/login" data-ar="لديك حساب بالفعل؟ تسجيل الدخول" data-en="Already have an account? Sign in">
+                        لديك حساب بالفعل؟ تسجيل الدخول
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="/js/toast.js"></script>
+    <script src="/js/language.js"></script>
+    <script src="/js/theme.js"></script>
+    <script src="/js/signup.js"></script>
+    <script src="/js/utils.js"></script>
+</body>
+</html>

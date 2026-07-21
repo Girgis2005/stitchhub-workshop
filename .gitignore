@@ -1,0 +1,34 @@
+node_modules/
+.env
+*.db
+*.log
+*.rar
+*.zip
+.DS_Store
+.claude/
+accounts-log.txt
+server/accounts-log.txt
+server/download.jpg
+MANAGE-ACCOUNTS.bat
+delete-accounts.bat
+manage-accounts.js
+PUSH.bat
+server/uploads/
+
+# Secrets - NEVER commit these!
+.env.*
+!.env.example
+API_KEYS.txt
+APIs.txt
+android/key.properties
+flutter_app/android/key.properties
+*.jks
+*.keystore
+
+# Internal working notes - not for publication
+CLAUDE.md
+**/CLAUDE.md
+.claude/
+
+google-services.json
+!google-services.json.example

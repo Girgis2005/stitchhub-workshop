@@ -1,0 +1,61 @@
+- generic [active] [ref=f29e1]:
+  - generic [ref=f29e2]:
+    - banner [ref=f29e3]:
+      - alert [ref=f29e8]:
+        - generic [ref=f29e12]: Enable Developer Data collection and usage to unlock advanced optimization, insights and full product capabilities
+        - generic [ref=f29e14]:
+          - button "Configure Developer Data Settings" [ref=f29e15] [cursor=pointer]
+          - button "Dismiss" [ref=f29e16] [cursor=pointer]
+      - banner [ref=f29e19]:
+        - generic [ref=f29e20]:
+          - generic [ref=f29e21]:
+            - button "Menu" [ref=f29e22] [cursor=pointer]
+            - link [ref=f29e25] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789
+          - generic [ref=f29e28]:
+            - button "Quick access" [ref=f29e29] [cursor=pointer]
+            - button "Open menu" [ref=f29e32] [cursor=pointer]
+            - button "Open user menu" [ref=f29e36] [cursor=pointer]:
+              - generic [ref=f29e37]:
+                - generic [ref=f29e38]: unity_DE3F97A1DD2BCE849827
+                - generic [ref=f29e39]: GA
+      - complementary
+    - contentinfo [ref=f29e42]:
+      - generic [ref=f29e43]:
+        - generic [ref=f29e45]:
+          - generic [ref=f29e46]:
+            - heading "Projects" [level=1] [ref=f29e47]
+            - button "New" [ref=f29e48] [cursor=pointer]
+          - generic [ref=f29e51]: unity_DE3F97A1DD2BCE849827
+        - tablist [ref=f29e59]:
+          - tab "Active" [selected] [ref=f29e60] [cursor=pointer]
+          - tab "Archived" [ref=f29e61] [cursor=pointer]
+        - generic [ref=f29e63]:
+          - generic "Search projects" [ref=f29e64]:
+            - generic [ref=f29e65]:
+              - textbox "Search projects" [ref=f29e69]
+              - group
+          - generic [ref=f29e70]:
+            - group [ref=f29e71]:
+              - button "Switch to list view" [pressed] [ref=f29e72] [cursor=pointer]
+              - button "Switch to card view" [ref=f29e75] [cursor=pointer]
+            - generic "Sort projects by..." [ref=f29e78]:
+              - generic [ref=f29e79]:
+                - combobox "Last created" [ref=f29e80] [cursor=pointer]
+                - textbox: createdAt
+                - group
+        - navigation "Projects list" [ref=f29e82]:
+          - list [ref=f29e83]:
+            - listitem [ref=f29e84]
+            - listitem [ref=f29e93]
+            - listitem [ref=f29e102]
+            - listitem [ref=f29e111]
+            - listitem [ref=f29e120]
+            - listitem [ref=f29e129]
+            - listitem [ref=f29e138]
+            - listitem [ref=f29e147]
+            - listitem [ref=f29e156]
+            - listitem [ref=f29e165]
+  - iframe
+  - iframe [ref=f29e174]:
+    

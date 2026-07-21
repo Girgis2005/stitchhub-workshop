@@ -1,0 +1,8 @@
+{
+  "version": "2.1.3",
+  "build": 11,
+  "forceUpdate": true,
+  "downloadUrl": "/api/download-apk/stitchhub.apk",
+  "changelog_ar": "إضافة مقاس القماش ومقاس فتحة الباب لكل ستر",
+  "changelog_en": "Added fabric size and door opening size for each curtain"
+}

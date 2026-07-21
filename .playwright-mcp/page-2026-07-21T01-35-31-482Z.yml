@@ -1,0 +1,151 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - banner [ref=e4]:
+        - generic [ref=e5]:
+          - generic [ref=e6]:
+            - button "Menu" [ref=e7] [cursor=pointer]
+            - link [ref=e10] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789
+            - generic [ref=e13]:
+              - separator [ref=e14]
+              - button "Switch project" [ref=e15] [cursor=pointer]:
+                - img "Project icon" [ref=e17]
+          - generic [ref=e20]:
+            - button "Quick access" [ref=e21] [cursor=pointer]
+            - button "Open menu" [ref=e24] [cursor=pointer]
+            - button "Open user menu" [ref=e28] [cursor=pointer]:
+              - generic [ref=e29]:
+                - generic [ref=e30]: unity_DE3F97A1DD2BCE849827
+                - generic [ref=e31]: GA
+      - complementary
+    - generic [ref=e34]:
+      - navigation "Project details page breadcrumbs" [ref=e36]:
+        - list [ref=e37]:
+          - listitem [ref=e38]:
+            - link "Projects" [ref=e39] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789/projects
+          - listitem [ref=e41]
+          - listitem [ref=e44]:
+            - link "Lu Flow" [ref=e45] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789/projects/593a1d94-1074-4786-a05b-b11e6445996f
+      - generic [ref=e48]:
+        - img "Project icon" [ref=e50]
+        - heading "Lu Flow" [level=1] [ref=e52]
+      - tablist [ref=e56]:
+        - tab "Overview" [selected] [ref=e57] [cursor=pointer]
+        - tab "Members" [ref=e58] [cursor=pointer]
+        - tab "Services" [ref=e59] [cursor=pointer]
+        - tab "Environments" [ref=e60] [cursor=pointer]
+        - tab "Secrets" [ref=e61] [cursor=pointer]
+        - tab "Settings" [ref=e62] [cursor=pointer]
+        - tab "Apps" [ref=e63] [cursor=pointer]
+      - generic [ref=e68]:
+        - generic [ref=e69]:
+          - heading "Jump back into" [level=2] [ref=e70]
+          - generic [ref=e71]:
+            - button [ref=e72] [cursor=pointer]
+            - button [ref=e76] [cursor=pointer]
+            - button [ref=e80] [cursor=pointer]
+            - link [ref=e84] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789/projects/593a1d94-1074-4786-a05b-b11e6445996f/services
+        - button [ref=e91] [cursor=pointer]
+      - generic [ref=e97]:
+        - generic [ref=e98]:
+          - generic [ref=e99]:
+            - paragraph [ref=e103]: Diagnostics
+            - link [ref=e104] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789/projects/593a1d94-1074-4786-a05b-b11e6445996f/diagnostics/issues
+          - separator [ref=e108]
+        - separator [ref=e119]
+      - heading "More resources" [level=3] [ref=e136]
+      - generic [ref=e137]:
+        - generic [ref=e140]:
+          - generic [ref=e142]:
+            - heading "DISCOVER" [level=3] [ref=e144]
+            - link "View all" [ref=e147] [cursor=pointer]:
+              - /url: /home/products
+          - generic [ref=e149]:
+            - link "Beta Unity AI Assistant Get AI assistance directly in-editor" [ref=e152] [cursor=pointer]:
+              - /url: https://unity.com/features/ai
+              - generic [ref=e153]:
+                - generic [ref=e156]:
+                  - generic [ref=e157]: Beta
+                  - heading "Unity AI Assistant" [level=3] [ref=e158]
+                - paragraph [ref=e160]: Get AI assistance directly in-editor
+            - link "Gaming Services Build Automation Automatically build your project for multiple platforms. Save time, reduce errors, and ship faster." [ref=e163] [cursor=pointer]:
+              - /url: https://unity.com/solutions/ci-cd
+              - generic [ref=e164]:
+                - generic [ref=e167]:
+                  - generic [ref=e168]: Gaming Services
+                  - heading "Build Automation" [level=3] [ref=e169]
+                - paragraph [ref=e171]: Automatically build your project for multiple platforms. Save time, reduce errors, and ship faster.
+            - link "Gaming Services Version Control Collaborate on code and assets with scalable version control built for game development." [ref=e174] [cursor=pointer]:
+              - /url: https://unity.com/features/version-control
+              - generic [ref=e175]:
+                - generic [ref=e178]:
+                  - generic [ref=e179]: Gaming Services
+                  - heading "Version Control" [level=3] [ref=e180]
+                - paragraph [ref=e182]: Collaborate on code and assets with scalable version control built for game development.
+            - link "Grow Unity Ads Monetization Monetize your game with the Unity Ads network" [ref=e185] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789/projects/593a1d94-1074-4786-a05b-b11e6445996f/monetization/about
+              - generic [ref=e186]:
+                - generic [ref=e189]:
+                  - generic [ref=e190]: Grow
+                  - heading "Unity Ads Monetization" [level=3] [ref=e191]
+                - paragraph [ref=e193]: Monetize your game with the Unity Ads network
+        - generic [ref=e196]:
+          - heading "GET STARTED" [level=3] [ref=e200]
+          - generic [ref=e203]:
+            - link [ref=e204] [cursor=pointer]:
+              - /url: https://unity.com/download
+              - generic [ref=e206]:
+                - heading "Download Unity" [level=4] [ref=e207]
+                - paragraph [ref=e208]: Get started with the world's most popular development platform
+            - link [ref=e209] [cursor=pointer]:
+              - /url: https://docs.unity.com/en-us/cloud/developer-data
+              - generic [ref=e213]:
+                - heading "Developer Data" [level=4] [ref=e214]
+                - paragraph [ref=e215]: Understand how to control your data and how you can benefit
+            - link [ref=e216] [cursor=pointer]:
+              - /url: https://docs.unity.com/
+              - generic [ref=e220]:
+                - heading "Documentation" [level=4] [ref=e221]
+                - paragraph [ref=e222]: Browse our developer docs
+            - link [ref=e223] [cursor=pointer]:
+              - /url: https://learn.unity.com/
+              - generic [ref=e227]:
+                - heading "Learn" [level=4] [ref=e228]
+                - paragraph [ref=e229]: Free tutorials and courses
+            - link [ref=e230] [cursor=pointer]:
+              - /url: https://unity.com/products/on-demand-training
+              - generic [ref=e234]:
+                - heading "On-Demand Training" [level=4] [ref=e235]
+                - paragraph [ref=e236]: Self-paced Professional Training videos to upskill you with Unity
+        - generic [ref=e239]:
+          - heading "UNITY GAMING SERVICES RESOURCES" [level=3] [ref=e243]
+          - generic [ref=e246]:
+            - link "Quick start guide Set up Unity Gaming Services in just a few steps" [ref=e247] [cursor=pointer]:
+              - /url: https://docs.unity.com/ugs/en-us/manual/overview/manual/getting-started
+              - generic [ref=e248]:
+                - heading "Quick start guide" [level=4] [ref=e249]
+                - generic [ref=e250]: Set up Unity Gaming Services in just a few steps
+            - generic [ref=e252]:
+              - heading "Use cases and samples" [level=4] [ref=e253]
+              - generic [ref=e255]:
+                - link "Common samples" [ref=e256] [cursor=pointer]:
+                  - /url: https://github.com/Unity-Technologies/com.unity.services.samples.use-cases
+                - link "Building Blocks" [ref=e257] [cursor=pointer]:
+                  - /url: https://docs.unity3d.com/Manual/building-blocks.html
+            - generic [ref=e259]:
+              - heading "Video tutorials" [level=4] [ref=e260]
+              - generic [ref=e262]:
+                - link "UGS Overview" [ref=e263] [cursor=pointer]:
+                  - /url: https://www.youtube.com/watch?v=DRq70dg3i1I&list=PLX2vGYjWbI0QLPye-UrthgxhRhfeJ5iSc
+                - link "Analytics" [ref=e264] [cursor=pointer]:
+                  - /url: https://www.youtube.com/watch?v=IA1apXfru6k&list=PLX2vGYjWbI0QLPye-UrthgxhRhfeJ5iSc
+                - link "All videos" [ref=e265] [cursor=pointer]:
+                  - /url: https://www.youtube.com/playlist?list=PLX2vGYjWbI0QLPye-UrthgxhRhfeJ5iSc
+  - iframe
+  - iframe [ref=e266]:
+    

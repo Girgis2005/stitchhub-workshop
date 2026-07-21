@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-ar="تأكيد البريد الإلكتروني" data-en="Verify Email">تأكيد البريد الإلكتروني</title>
+    <link rel="stylesheet" href="/css/modern-style.css">
+    <link rel="stylesheet" href="/css/toast.css">
+    <style>
+        .code-inputs {
+            display: flex;
+            gap: 8px;
+            justify-content: center;
+            direction: ltr;
+            margin: 20px 0;
+        }
+        .code-inputs input {
+            width: 50px;
+            height: 60px;
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            border-radius: 12px;
+            border: 2px solid rgba(102, 126, 234, 0.3);
+            background: rgba(255,255,255,0.05);
+            color: inherit;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+        .code-inputs input:focus {
+            border-color: #667eea;
+            box-shadow: 0 0 10px rgba(102, 126, 234, 0.3);
+        }
+        .email-display {
+            text-align: center;
+            font-size: 1.1em;
+            color: #667eea;
+            margin: 10px 0 20px;
+            font-weight: bold;
+        }
+        .resend-link {
+            text-align: center;
+            margin-top: 15px;
+        }
+        .resend-link button {
+            background: none;
+            border: none;
+            color: #667eea;
+            cursor: pointer;
+            font-size: 14px;
+            text-decoration: underline;
+        }
+        .resend-link button:disabled {
+            color: #999;
+            cursor: not-allowed;
+            text-decoration: none;
+        }
+        .timer {
+            color: #999;
+            font-size: 13px;
+            text-align: center;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating Shapes -->
+    <div class="floating-shape shape-1"></div>
+    <div class="floating-shape shape-2"></div>
+    <div class="floating-shape shape-3"></div>
+
+    <!-- Language Switcher -->
+    <div class="language-switcher">
+        <button onclick="switchLanguage('ar')" id="btn-ar" class="active">العربية</button>
+        <button onclick="switchLanguage('en')" id="btn-en">English</button>
+    </div>
+
+    <div class="container">
+        <div class="login-box">
+            <div class="app-icon">📧</div>
+
+            <h1 data-ar="تأكيد البريد" data-en="Verify Email">تأكيد البريد</h1>
+            <p class="subtitle" data-ar="أدخل الكود المرسل إلى بريدك" data-en="Enter the code sent to your email">أدخل الكود المرسل إلى بريدك</p>
+
+            <div class="email-display" id="emailDisplay"></div>
+
+            <form id="verifyForm">
+                <div class="code-inputs">
+                    <input type="text" maxlength="1" inputmode="numeric" pattern="[0-9]" class="code-digit" autofocus>
+                    <input type="text" maxlength="1" inputmode="numeric" pattern="[0-9]" class="code-digit">
+                    <input type="text" maxlength="1" inputmode="numeric" pattern="[0-9]" class="code-digit">
+                    <input type="text" maxlength="1" inputmode="numeric" pattern="[0-9]" class="code-digit">
+                    <input type="text" maxlength="1" inputmode="numeric" pattern="[0-9]" class="code-digit">
+                    <input type="text" maxlength="1" inputmode="numeric" pattern="[0-9]" class="code-digit">
+                </div>
+
+                <button type="submit" class="btn-submit" id="submitBtn" data-ar="تأكيد" data-en="Verify">
+                    تأكيد
+                </button>
+
+                <div class="resend-link">
+                    <button type="button" id="resendBtn" onclick="resendCode()" disabled data-ar="إعادة إرسال الكود" data-en="Resend Code">
+                        إعادة إرسال الكود
+                    </button>
+                </div>
+                <div class="timer" id="timerDisplay"></div>
+
+                <div class="create-account" style="margin-top: 15px;">
+                    <a href="/signup" data-ar="العودة لإنشاء حساب" data-en="Back to Sign Up">
+                        العودة لإنشاء حساب
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="/js/toast.js"></script>
+    <script src="/js/language.js"></script>
+    <script src="/js/theme.js"></script>
+    <script src="/js/utils.js"></script>
+    <script>
+        const email = new URLSearchParams(window.location.search).get('email') || '';
+        document.getElementById('emailDisplay').textContent = email;
+
+        // Code input auto-focus
+        const digits = document.querySelectorAll('.code-digit');
+        digits.forEach((input, index) => {
+            input.addEventListener('input', (e) => {
+                if (e.target.value && index < digits.length - 1) {
+                    digits[index + 1].focus();
+                }
+            });
+            input.addEventListener('keydown', (e) => {
+                if (e.key === 'Backspace' && !e.target.value && index > 0) {
+                    digits[index - 1].focus();
+                }
+            });
+            // Handle paste
+            input.addEventListener('paste', (e) => {
+                e.preventDefault();
+                const pasted = e.clipboardData.getData('text').replace(/\D/g, '').slice(0, 6);
+                pasted.split('').forEach((char, i) => {
+                    if (digits[i]) digits[i].value = char;
+                });
+                if (digits[pasted.length - 1]) digits[pasted.length - 1].focus();
+            });
+        });
+
+        // Resend timer
+        let resendTimer = 60;
+        function startTimer() {
+            resendTimer = 60;
+            const resendBtn = document.getElementById('resendBtn');
+            const timerDisplay = document.getElementById('timerDisplay');
+            resendBtn.disabled = true;
+
+            const interval = setInterval(() => {
+                resendTimer--;
+                timerDisplay.textContent = `${resendTimer}s`;
+                if (resendTimer <= 0) {
+                    clearInterval(interval);
+                    resendBtn.disabled = false;
+                    timerDisplay.textContent = '';
+                }
+            }, 1000);
+        }
+        startTimer();
+
+        // Resend code
+        async function resendCode() {
+            try {
+                const resp = await fetch('/api/resend-code', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ email })
+                });
+                if (resp.ok) {
+                    toast.success(currentLang === 'ar' ? 'تم إرسال كود جديد' : 'New code sent');
+                    startTimer();
+                    digits.forEach(d => d.value = '');
+                    digits[0].focus();
+                }
+            } catch (e) {
+                toast.error(currentLang === 'ar' ? 'حدث خطأ' : 'An error occurred');
+            }
+        }
+
+        // Verify form
+        document.getElementById('verifyForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const code = Array.from(digits).map(d => d.value).join('');
+
+            if (code.length !== 6) {
+                toast.error(currentLang === 'ar' ? 'أدخل الكود كاملاً (6 أرقام)' : 'Enter the full 6-digit code');
+                return;
+            }
+
+            const submitBtn = document.getElementById('submitBtn');
+            setButtonLoading(submitBtn, true);
+
+            try {
+                const resp = await fetch('/api/verify-email', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ email, code })
+                });
+
+                const data = await resp.json();
+
+                if (resp.ok && data.token) {
+                    localStorage.setItem('token', data.token);
+                    toast.success(currentLang === 'ar' ? 'تم تأكيد الحساب بنجاح!' : 'Account verified!');
+                    setTimeout(() => {
+                        window.location.href = '/dashboard';
+                    }, 1000);
+                } else {
+                    toast.error(data.message || (currentLang === 'ar' ? 'الكود غلط' : 'Invalid code'));
+                    setButtonLoading(submitBtn, false);
+                    digits.forEach(d => d.value = '');
+                    digits[0].focus();
+                }
+            } catch (err) {
+                toast.error(currentLang === 'ar' ? 'حدث خطأ' : 'An error occurred');
+                setButtonLoading(submitBtn, false);
+            }
+        });
+    </script>
+</body>
+</html>

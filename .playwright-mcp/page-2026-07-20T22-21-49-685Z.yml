@@ -1,0 +1,161 @@
+- generic [active] [ref=f23e1]:
+  - generic [ref=f23e2]:
+    - banner [ref=f23e3]:
+      - banner [ref=f23e4]:
+        - generic [ref=f23e5]:
+          - generic [ref=f23e6]:
+            - button "Menu" [ref=f23e7] [cursor=pointer]
+            - link [ref=f23e10] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789
+            - generic [ref=f23e13]:
+              - separator [ref=f23e14]
+              - button "Switch project" [ref=f23e15] [cursor=pointer]:
+                - img "Project icon" [ref=f23e17]
+          - generic [ref=f23e20]:
+            - button "Quick access" [ref=f23e21] [cursor=pointer]
+            - button "Open menu" [ref=f23e24] [cursor=pointer]
+            - button "Open user menu" [ref=f23e28] [cursor=pointer]:
+              - generic [ref=f23e29]:
+                - generic [ref=f23e30]: unity_DE3F97A1DD2BCE849827
+                - generic [ref=f23e31]: GA
+      - complementary
+    - generic [ref=f23e34]:
+      - navigation "Project details page breadcrumbs" [ref=f23e36]:
+        - list [ref=f23e37]:
+          - listitem [ref=f23e38]:
+            - link "Projects" [ref=f23e39] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789/projects
+          - listitem [ref=f23e41]
+          - listitem [ref=f23e44]:
+            - link "Lu Aqua" [ref=f23e45] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789/projects/af169707-dc66-4e63-8fe1-0c8f576c81ae
+      - generic [ref=f23e48]:
+        - img "Project icon" [ref=f23e50]
+        - heading "Lu Aqua" [level=1] [ref=f23e52]
+      - tablist [ref=f23e56]:
+        - tab "Overview" [selected] [ref=f23e57] [cursor=pointer]
+        - tab "Members" [ref=f23e58] [cursor=pointer]
+        - tab "Services" [ref=f23e59] [cursor=pointer]
+        - tab "Environments" [ref=f23e60] [cursor=pointer]
+        - tab "Secrets" [ref=f23e61] [cursor=pointer]
+        - tab "Settings" [ref=f23e62] [cursor=pointer]
+        - tab "Apps" [ref=f23e63] [cursor=pointer]
+      - generic [ref=f23e68]:
+        - generic [ref=f23e69]:
+          - heading "Jump back into" [level=2] [ref=f23e70]
+          - generic [ref=f23e71]:
+            - link "Unity Ads Monetization" [ref=f23e72] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789/projects/af169707-dc66-4e63-8fe1-0c8f576c81ae/monetization/overview
+            - link [ref=f23e74] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789/projects/af169707-dc66-4e63-8fe1-0c8f576c81ae/services
+        - button [ref=f23e81] [cursor=pointer]
+      - generic [ref=f23e85]:
+        - generic [ref=f23e87]:
+          - generic [ref=f23e88]:
+            - generic [ref=f23e89]:
+              - paragraph [ref=f23e93]: Diagnostics
+              - link [ref=f23e94] [cursor=pointer]:
+                - /url: /home/organizations/11270659403789/projects/af169707-dc66-4e63-8fe1-0c8f576c81ae/diagnostics/issues
+            - separator [ref=f23e98]
+          - separator [ref=f23e109]
+        - generic [ref=f23e121]:
+          - heading [level=3] [ref=f23e125]:
+            - text: ESTIMATED ADS REVENUE
+            - generic "Your ads revenue accrued so far. This amount is an estimate that is subject to change when your revenue is verified for accuracy at the end of every month." [ref=f23e126]
+          - link "Unity Ads Monetization" [ref=f23e137] [cursor=pointer]:
+            - /url: /home/organizations/11270659403789/projects/af169707-dc66-4e63-8fe1-0c8f576c81ae/monetization/overview
+        - generic [ref=f23e143]:
+          - heading "ECPM" [level=3] [ref=f23e147]
+          - link "Unity Ads Monetization" [ref=f23e156] [cursor=pointer]:
+            - /url: /home/organizations/11270659403789/projects/af169707-dc66-4e63-8fe1-0c8f576c81ae/monetization/overview
+      - heading "More resources" [level=3] [ref=f23e161]
+      - generic [ref=f23e162]:
+        - generic [ref=f23e165]:
+          - generic [ref=f23e167]:
+            - heading "DISCOVER" [level=3] [ref=f23e169]
+            - link "View all" [ref=f23e172] [cursor=pointer]:
+              - /url: /home/products
+          - generic [ref=f23e174]:
+            - link "Beta Unity AI Assistant Get AI assistance directly in-editor" [ref=f23e177] [cursor=pointer]:
+              - /url: https://unity.com/features/ai
+              - generic [ref=f23e178]:
+                - generic [ref=f23e181]:
+                  - generic [ref=f23e182]: Beta
+                  - heading "Unity AI Assistant" [level=3] [ref=f23e183]
+                - paragraph [ref=f23e185]: Get AI assistance directly in-editor
+            - link "Gaming Services Build Automation Automatically build your project for multiple platforms. Save time, reduce errors, and ship faster." [ref=f23e188] [cursor=pointer]:
+              - /url: https://unity.com/solutions/ci-cd
+              - generic [ref=f23e189]:
+                - generic [ref=f23e192]:
+                  - generic [ref=f23e193]: Gaming Services
+                  - heading "Build Automation" [level=3] [ref=f23e194]
+                - paragraph [ref=f23e196]: Automatically build your project for multiple platforms. Save time, reduce errors, and ship faster.
+            - link "Gaming Services Version Control Collaborate on code and assets with scalable version control built for game development." [ref=f23e199] [cursor=pointer]:
+              - /url: https://unity.com/features/version-control
+              - generic [ref=f23e200]:
+                - generic [ref=f23e203]:
+                  - generic [ref=f23e204]: Gaming Services
+                  - heading "Version Control" [level=3] [ref=f23e205]
+                - paragraph [ref=f23e207]: Collaborate on code and assets with scalable version control built for game development.
+            - link "Grow Unity Ads Monetization Monetize your game with the Unity Ads network" [ref=f23e210] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789/projects/af169707-dc66-4e63-8fe1-0c8f576c81ae/monetization/about
+              - generic [ref=f23e211]:
+                - generic [ref=f23e214]:
+                  - generic [ref=f23e215]: Grow
+                  - heading "Unity Ads Monetization" [level=3] [ref=f23e216]
+                - paragraph [ref=f23e218]: Monetize your game with the Unity Ads network
+        - generic [ref=f23e221]:
+          - heading "GET STARTED" [level=3] [ref=f23e225]
+          - generic [ref=f23e228]:
+            - link [ref=f23e229] [cursor=pointer]:
+              - /url: https://unity.com/download
+              - generic [ref=f23e231]:
+                - heading "Download Unity" [level=4] [ref=f23e232]
+                - paragraph [ref=f23e233]: Get started with the world's most popular development platform
+            - link [ref=f23e234] [cursor=pointer]:
+              - /url: https://docs.unity.com/en-us/cloud/developer-data
+              - generic [ref=f23e238]:
+                - heading "Developer Data" [level=4] [ref=f23e239]
+                - paragraph [ref=f23e240]: Understand how to control your data and how you can benefit
+            - link [ref=f23e241] [cursor=pointer]:
+              - /url: https://docs.unity.com/
+              - generic [ref=f23e245]:
+                - heading "Documentation" [level=4] [ref=f23e246]
+                - paragraph [ref=f23e247]: Browse our developer docs
+            - link [ref=f23e248] [cursor=pointer]:
+              - /url: https://learn.unity.com/
+              - generic [ref=f23e252]:
+                - heading "Learn" [level=4] [ref=f23e253]
+                - paragraph [ref=f23e254]: Free tutorials and courses
+            - link [ref=f23e255] [cursor=pointer]:
+              - /url: https://unity.com/products/on-demand-training
+              - generic [ref=f23e259]:
+                - heading "On-Demand Training" [level=4] [ref=f23e260]
+                - paragraph [ref=f23e261]: Self-paced Professional Training videos to upskill you with Unity
+        - generic [ref=f23e264]:
+          - heading "UNITY GAMING SERVICES RESOURCES" [level=3] [ref=f23e268]
+          - generic [ref=f23e271]:
+            - link "Quick start guide Set up Unity Gaming Services in just a few steps" [ref=f23e272] [cursor=pointer]:
+              - /url: https://docs.unity.com/ugs/en-us/manual/overview/manual/getting-started
+              - generic [ref=f23e273]:
+                - heading "Quick start guide" [level=4] [ref=f23e274]
+                - generic [ref=f23e275]: Set up Unity Gaming Services in just a few steps
+            - generic [ref=f23e277]:
+              - heading "Use cases and samples" [level=4] [ref=f23e278]
+              - generic [ref=f23e280]:
+                - link "Common samples" [ref=f23e281] [cursor=pointer]:
+                  - /url: https://github.com/Unity-Technologies/com.unity.services.samples.use-cases
+                - link "Building Blocks" [ref=f23e282] [cursor=pointer]:
+                  - /url: https://docs.unity3d.com/Manual/building-blocks.html
+            - generic [ref=f23e284]:
+              - heading "Video tutorials" [level=4] [ref=f23e285]
+              - generic [ref=f23e287]:
+                - link "UGS Overview" [ref=f23e288] [cursor=pointer]:
+                  - /url: https://www.youtube.com/watch?v=DRq70dg3i1I&list=PLX2vGYjWbI0QLPye-UrthgxhRhfeJ5iSc
+                - link "Analytics" [ref=f23e289] [cursor=pointer]:
+                  - /url: https://www.youtube.com/watch?v=IA1apXfru6k&list=PLX2vGYjWbI0QLPye-UrthgxhRhfeJ5iSc
+                - link "All videos" [ref=f23e290] [cursor=pointer]:
+                  - /url: https://www.youtube.com/playlist?list=PLX2vGYjWbI0QLPye-UrthgxhRhfeJ5iSc
+  - iframe
+  - iframe [ref=f23e291]:
+    

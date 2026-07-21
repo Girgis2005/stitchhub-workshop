@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-ar="تعديل مكان" data-en="Edit Place">تعديل مكان</title>
+    <link rel="stylesheet" href="/css/modern-style.css">
+    <link rel="stylesheet" href="/css/toast.css">
+    <style>
+        textarea {
+            width: 100%;
+            padding: 14px 16px;
+            border: 2px solid #e2e8f0;
+            border-radius: 12px;
+            font-size: 15px;
+            color: var(--text-dark);
+            background: white;
+            font-family: 'Cairo', sans-serif;
+            resize: vertical;
+            min-height: 120px;
+            transition: all 0.3s ease;
+        }
+
+        textarea:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(91, 95, 227, 0.1);
+        }
+
+        textarea::placeholder {
+            color: #94a3b8;
+            font-size: 14px;
+        }
+
+        [dir="rtl"] textarea {
+            text-align: right;
+            direction: rtl;
+        }
+
+        [dir="ltr"] textarea {
+            text-align: left;
+            direction: ltr;
+        }
+
+        .curtain-group {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 16px;
+            margin-bottom: 12px;
+        }
+
+        .curtain-group h4 {
+            margin: 0 0 12px 0;
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+
+        .curtain-group .row {
+            display: flex;
+            gap: 12px;
+        }
+
+        .curtain-group .row .form-group {
+            flex: 1;
+            margin-bottom: 0;
+        }
+
+        .loading-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.9);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 9999;
+            display: none;
+        }
+
+        .loading-overlay.active {
+            display: flex;
+        }
+
+        .loading-spinner {
+            width: 50px;
+            height: 50px;
+            border: 4px solid #e2e8f0;
+            border-top-color: var(--primary-color);
+            border-radius: 50%;
+            animation: spin 0.8s linear infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <!-- Loading Overlay -->
+    <div id="loadingOverlay" class="loading-overlay active">
+        <div class="loading-spinner"></div>
+    </div>
+
+    <!-- Floating Shapes -->
+    <div class="floating-shape shape-1"></div>
+    <div class="floating-shape shape-2"></div>
+    <div class="floating-shape shape-3"></div>
+
+    <!-- Language Switcher -->
+    <div class="language-switcher">
+        <button onclick="switchLanguage('ar')" id="btn-ar" class="active">العربية</button>
+        <button onclick="switchLanguage('en')" id="btn-en">English</button>
+    </div>
+
+    <div class="container" style="max-width: 600px;">
+        <div class="login-box">
+            <div class="app-icon">✏️📍</div>
+            <h1 data-ar="تعديل بيانات المكان" data-en="Edit Place">تعديل بيانات المكان</h1>
+            <p class="subtitle" data-ar="قم بتحديث بيانات المكان أو الكنيسة" data-en="Update place or church information">قم بتحديث بيانات المكان أو الكنيسة</p>
+
+            <form id="editPlaceForm">
+                <!-- Church Name -->
+                <div class="form-group">
+                    <label for="churchName" data-ar="اسم الكنيسة" data-en="Church Name">
+                        اسم الكنيسة
+                    </label>
+                    <input
+                        type="text"
+                        id="churchName"
+                        name="churchName"
+                        required
+                        placeholder=""
+                        data-placeholder-ar="أدخل اسم الكنيسة"
+                        data-placeholder-en="Enter church name"
+                    >
+                </div>
+
+                <!-- District -->
+                <div class="form-group">
+                    <label for="district" data-ar="المنطقة" data-en="District">
+                        المنطقة
+                    </label>
+                    <input
+                        type="text"
+                        id="district"
+                        name="district"
+                        required
+                        placeholder=""
+                        data-placeholder-ar="أدخل المنطقة"
+                        data-placeholder-en="Enter district"
+                    >
+                </div>
+
+                <!-- Notes -->
+                <div class="form-group">
+                    <label for="notes" data-ar="ملاحظات" data-en="Notes">
+                        ملاحظات
+                    </label>
+                    <textarea
+                        id="notes"
+                        name="notes"
+                        placeholder=""
+                        data-placeholder-ar="أدخل أي ملاحظات أو تفاصيل إضافية..."
+                        data-placeholder-en="Enter any notes or additional details..."
+                    ></textarea>
+                </div>
+
+                <!-- Curtains -->
+                <div class="form-group">
+                    <label for="curtainCount" data-ar="عدد الستور" data-en="Number of Curtains">
+                        عدد الستور
+                    </label>
+                    <select id="curtainCount" onchange="updateCurtainFields()">
+                        <option value="0" data-ar="بدون ستور" data-en="No Curtains">بدون ستور</option>
+                        <option value="1">1 ستر</option>
+                        <option value="2">2 ستر</option>
+                        <option value="3">3 ستر</option>
+                        <option value="4">4 ستر</option>
+                        <option value="5">5 ستور</option>
+                    </select>
+                </div>
+                <div id="curtainsContainer"></div>
+
+                <!-- Submit Button -->
+                <button type="submit" class="btn-submit" id="submitBtn" data-ar="حفظ التعديلات" data-en="Save Changes">
+                    حفظ التعديلات
+                </button>
+
+                <!-- Back to Places Link -->
+                <div class="create-account">
+                    <a href="/places" data-ar="العودة لقائمة الأماكن" data-en="Back to Places List">
+                        العودة لقائمة الأماكن
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="/js/toast.js"></script>
+    <script src="/js/language.js"></script>
+    <script src="/js/theme.js"></script>
+    <script src="/js/utils.js"></script>
+    <script src="/js/edit-place.js"></script>
+</body>
+</html>

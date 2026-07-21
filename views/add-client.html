@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-ar="إضافة عميل" data-en="Add Client">إضافة عميل</title>
+    <link rel="stylesheet" href="/css/modern-style.css">
+    <link rel="stylesheet" href="/css/toast.css">
+    <style>
+        .measurements-section {
+            display: none;
+            margin-top: 20px;
+            padding: 20px;
+            background: #f8fafc;
+            border-radius: 12px;
+            border: 2px solid var(--primary-color);
+        }
+
+        .measurements-section.active {
+            display: block;
+        }
+
+        .measurements-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .measurement-group {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        .measurement-group label {
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .measurement-group input {
+            padding: 10px 12px;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 8px;
+            font-size: 14px;
+        }
+
+        .rank-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        /* Better select dropdown */
+        select {
+            padding: 14px 16px;
+            border: 2px solid #e2e8f0;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--text-dark);
+            background: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+        select:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(91, 95, 227, 0.1);
+        }
+
+        select option {
+            padding: 12px;
+            font-size: 15px;
+        }
+
+        /* Fix input styling */
+        .form-group input[type="text"],
+        .form-group input[type="tel"] {
+            width: 100%;
+            padding: 14px 16px;
+            border: 2px solid #e2e8f0;
+            border-radius: 12px;
+            font-size: 15px;
+            color: var(--text-dark);
+            background: white;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input[type="text"]:focus,
+        .form-group input[type="tel"]:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(91, 95, 227, 0.1);
+        }
+
+        .form-group input::placeholder {
+            color: #94a3b8;
+            font-size: 14px;
+        }
+
+        [dir="rtl"] .form-group input {
+            text-align: right;
+            direction: rtl;
+        }
+
+        [dir="ltr"] .form-group input {
+            text-align: left;
+            direction: ltr;
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating Shapes -->
+    <div class="floating-shape shape-1"></div>
+    <div class="floating-shape shape-2"></div>
+    <div class="floating-shape shape-3"></div>
+
+    <!-- Language Switcher -->
+    <div class="language-switcher">
+        <button onclick="switchLanguage('ar')" id="btn-ar" class="active">العربية</button>
+        <button onclick="switchLanguage('en')" id="btn-en">English</button>
+    </div>
+
+    <div class="container" style="max-width: 700px;">
+        <div class="login-box">
+            <div class="app-icon">👤➕</div>
+            <h1 data-ar="إضافة عميل جديد" data-en="Add New Client">إضافة عميل جديد</h1>
+            <p class="subtitle" data-ar="أدخل بيانات العميل والقياسات" data-en="Enter client information and measurements">أدخل بيانات العميل والقياسات</p>
+
+            <form id="addClientForm">
+                <!-- Client Name -->
+                <div class="form-group">
+                    <label for="clientName" data-ar="اسم العميل" data-en="Client Name">
+                        اسم العميل
+                    </label>
+                    <input
+                        type="text"
+                        id="clientName"
+                        name="clientName"
+                        required
+                        placeholder=""
+                        data-placeholder-ar="أدخل اسم العميل"
+                        data-placeholder-en="Enter client name"
+                    >
+                </div>
+
+                <!-- Phone Number -->
+                <div class="form-group">
+                    <label for="phone" data-ar="رقم التليفون" data-en="Phone Number">
+                        رقم التليفون
+                    </label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        required
+                        placeholder=""
+                        data-placeholder-ar="أدخل رقم التليفون"
+                        data-placeholder-en="Enter phone number"
+                    >
+                </div>
+
+                <!-- Church Name -->
+                <div class="form-group">
+                    <label for="churchName" data-ar="اسم الكنيسة" data-en="Church Name">
+                        اسم الكنيسة
+                    </label>
+                    <input
+                        type="text"
+                        id="churchName"
+                        name="churchName"
+                        placeholder=""
+                        data-placeholder-ar="أدخل اسم الكنيسة"
+                        data-placeholder-en="Enter church name"
+                    >
+                </div>
+
+                <!-- District -->
+                <div class="form-group">
+                    <label for="district" data-ar="المنطقة" data-en="District">
+                        المنطقة
+                    </label>
+                    <input
+                        type="text"
+                        id="district"
+                        name="district"
+                        placeholder=""
+                        data-placeholder-ar="أدخل المنطقة"
+                        data-placeholder-en="Enter district"
+                    >
+                </div>
+
+                <!-- Rank Selection -->
+                <div class="form-group">
+                    <label for="rank" data-ar="الرتبة" data-en="Rank">
+                        الرتبة
+                    </label>
+                    <select id="rank" name="rank" required onchange="showMeasurements(this.value)">
+                        <option value="" data-ar="اختر الرتبة" data-en="Select Rank">اختر الرتبة</option>
+                        <option value="shamas" data-ar="شماس" data-en="Deacon">شماس</option>
+                        <option value="kahen" data-ar="كاهن" data-en="Priest">كاهن</option>
+                        <option value="osgof" data-ar="أسقف" data-en="Bishop">أسقف</option>
+                    </select>
+                </div>
+
+                <!-- Measurements for Shamas -->
+                <div id="measurements-shamas" class="measurements-section">
+                    <div class="rank-title" data-ar="قياسات الشماس" data-en="Deacon Measurements">قياسات الشماس</div>
+                    <div class="measurements-grid">
+                        <div class="measurement-group">
+                            <label data-ar="الطول" data-en="Height">الطول</label>
+                            <input type="number" step="0.1" name="shamas_height" placeholder="سم">
+                        </div>
+                        <div class="measurement-group">
+                            <label data-ar="العرض" data-en="Width">العرض</label>
+                            <input type="number" step="0.1" name="shamas_width" placeholder="سم">
+                        </div>
+                        <div class="measurement-group">
+                            <label data-ar="الوسع فوق" data-en="Upper Chest">الوسع فوق</label>
+                            <input type="number" step="0.1" name="shamas_chest_upper" placeholder="سم">
+                        </div>
+                        <div class="measurement-group">
+                            <label data-ar="الوسع تحت" data-en="Lower Chest">الوسع تحت</label>
+                            <input type="number" step="0.1" name="shamas_chest_lower" placeholder="سم">
+                        </div>
+                        <div class="measurement-group">
+                            <label data-ar="طول الكم" data-en="Sleeve Length">طول الكم</label>
+                            <input type="number" step="0.1" name="shamas_sleeve" placeholder="سم">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Measurements for Kahen -->
+                <div id="measurements-kahen" class="measurements-section">
+                    <div class="rank-title" data-ar="قياسات الكاهن" data-en="Priest Measurements">قياسات الكاهن</div>
+                    <div class="measurements-grid">
+                        <div class="measurement-group">
+                            <label data-ar="الطول" data-en="Height">الطول</label>
+                            <input type="number" step="0.1" name="kahen_height" placeholder="سم">
+                        </div>
+                        <div class="measurement-group">
+                            <label data-ar="العرض" data-en="Width">العرض</label>
+                            <input type="number" step="0.1" name="kahen_width" placeholder="سم">
+                        </div>
+                        <div class="measurement-group">
+                            <label data-ar="الوسع فوق" data-en="Upper Chest">الوسع فوق</label>
+                            <input type="number" step="0.1" name="kahen_chest_upper" placeholder="سم">
+                        </div>
+                        <div class="measurement-group">
+                            <label data-ar="الوسع تحت" data-en="Lower Chest">الوسع تحت</label>
+                            <input type="number" step="0.1" name="kahen_chest_lower" placeholder="سم">
+                        </div>
+                        <div class="measurement-group">
+                            <label data-ar="طول الكم" data-en="Sleeve Length">طول الكم</label>
+                            <input type="number" step="0.1" name="kahen_sleeve" placeholder="سم">
+                        </div>
+                        <div class="measurement-group">
+                            <label data-ar="دوران الرأس" data-en="Head Circumference">دوران الرأس</label>
+                            <input type="number" step="0.1" name="kahen_head" placeholder="سم">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Measurements for Osgof -->
+                <div id="measurements-osgof" class="measurements-section">
+                    <div class="rank-title" data-ar="قياسات الأسقف" data-en="Bishop Measurements">قياسات الأسقف</div>
+                    <div class="measurements-grid">
+                        <div class="measurement-group">
+                            <label data-ar="الطول" data-en="Height">الطول</label>
+                            <input type="number" step="0.1" name="osgof_height" placeholder="سم">
+                        </div>
+                        <div class="measurement-group">
+                            <label data-ar="العرض" data-en="Width">العرض</label>
+                            <input type="number" step="0.1" name="osgof_width" placeholder="سم">
+                        </div>
+                        <div class="measurement-group">
+                            <label data-ar="الوسع فوق" data-en="Upper Chest">الوسع فوق</label>
+                            <input type="number" step="0.1" name="osgof_chest_upper" placeholder="سم">
+                        </div>
+                        <div class="measurement-group">
+                            <label data-ar="الوسع تحت" data-en="Lower Chest">الوسع تحت</label>
+                            <input type="number" step="0.1" name="osgof_chest_lower" placeholder="سم">
+                        </div>
+                        <div class="measurement-group">
+                            <label data-ar="طول الكم" data-en="Sleeve Length">طول الكم</label>
+                            <input type="number" step="0.1" name="osgof_sleeve" placeholder="سم">
+                        </div>
+                        <div class="measurement-group">
+                            <label data-ar="القلنسوة" data-en="Cap">القلنسوة</label>
+                            <input type="number" step="0.1" name="osgof_cap" placeholder="سم">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" class="btn-submit" id="submitBtn" data-ar="حفظ العميل" data-en="Save Client">
+                    حفظ العميل
+                </button>
+
+                <!-- Back to Dashboard Link -->
+                <div class="create-account">
+                    <a href="/dashboard" data-ar="العودة للوحة التحكم" data-en="Back to Dashboard">
+                        العودة للوحة التحكم
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="/js/toast.js"></script>
+    <script src="/js/language.js"></script>
+    <script src="/js/theme.js"></script>
+    <script src="/js/utils.js"></script>
+    <script src="/js/add-client.js"></script>
+</body>
+</html>

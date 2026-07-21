@@ -1,0 +1,123 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e8]:
+    - link [ref=e12] [cursor=pointer]:
+      - /url: https://partner.yandex.com/
+    - navigation [ref=e15]:
+      - list
+    - link "Join" [ref=e18] [cursor=pointer]:
+      - /url: https://passport.yandex.com/auth/list?origin=rsy_ligth_in&retpath=https%3A%2F%2Fpartner.yandex.com%2Fform%2F%3Froles%5B%5D%3D9%26utm_referrer%3Dhttps%253A%252F%252Fpartner.yandex.com%252F
+  - generic [ref=e28]:
+    - generic [ref=e39]:
+      - generic [ref=e48]:
+        - link "For websites" [ref=e49] [cursor=pointer]:
+          - /url: "#"
+        - link "For apps" [ref=e50] [cursor=pointer]:
+          - /url: https://ads.yandex.com/monetization
+        - link [ref=e51] [cursor=pointer]:
+          - /url: https://partner.yandex.com/tgads
+          - text: For Telegram channels
+          - superscript [ref=e52]: β
+      - generic [ref=e59]:
+        - heading "Make money from your website" [level=1] [ref=e63]
+        - generic [ref=e64]: with relevant and verified ads
+        - generic [ref=e72]:
+          - link "Join" [ref=e74] [cursor=pointer]:
+            - /url: https://passport.yandex.com/auth/list?origin=rsy_ligth_in&retpath=https%3A%2F%2Fpartner.yandex.com%2Fform%2F%3Froles%5B%5D%3D9%26utm_referrer%3Dhttps%253A%252F%252Fpartner.yandex.com%252F
+          - link "Log in" [ref=e79] [cursor=pointer]:
+            - /url: https://passport.yandex.com/auth?retpath=https%3A%2F%2Fpartner2.yandex.com%2F%3Futm_referrer%3Dhttps%253A%252F%252Fpartner.yandex.com%252F
+    - generic [ref=e100]:
+      - generic [ref=e101]: Personalized advertising and competitive bidding for each impression
+      - generic [ref=e108]:
+        - generic [ref=e110]:
+          - generic [ref=e116]: 10+
+          - generic [ref=e123]: advertising systems participate in an auction where the highest bid wins
+        - generic [ref=e130]:
+          - generic [ref=e136]: 1000+
+          - generic [ref=e143]: factors are used to match ads to users
+        - generic [ref=e150]:
+          - generic [ref=e156]: 400 000+
+          - generic [ref=e163]: advertisers compete to display ads on YAN sites
+    - generic [ref=e179]:
+      - generic [ref=e180]: Multiple formats — one universal ad block
+      - generic [ref=e188]: "The ad block supports all formats: text & image, media ads, and video ads. Our algorithm selects the ideal format, design, and content for each impression. See Help to view the full set of advertising formats"
+      - generic [ref=e202]:
+        - generic [ref=e204]:
+          - generic [ref=e205]: Video Ads
+          - generic [ref=e226]: Text & image
+          - generic [ref=e249]: Media ads
+        - generic:
+          - button "Предыдущий слайд" [disabled]
+          - button "Следующий слайд" [ref=e272] [cursor=pointer]
+      - generic [ref=e282]:
+        - text: See
+        - link "Help" [ref=e283] [cursor=pointer]:
+          - /url: https://yandex.ru/support/partner2/web/products-rtb/types.html
+        - text: to view the full set of advertising formats
+    - generic [ref=e292]:
+      - generic [ref=e299]:
+        - generic [ref=e300]: Use advanced monetization features
+        - generic [ref=e307]:
+          - generic [ref=e309] [cursor=pointer]:
+            - generic [ref=e310]: Maximize the revenue from each advertising space
+            - generic [ref=e316]: Adfox dynamic monetization combines direct campaigns YAN, and multiple ad networks into a single auction and shows the highest-bidding ads
+            - link [ref=e323]:
+              - /url: https://adfox.yandex.ru/promo?utm_source=yan_main
+            - link "Go to page" [ref=e327]:
+              - /url: https://adfox.yandex.ru/promo/en?utm_source=yan_main
+          - generic [ref=e329] [cursor=pointer]:
+            - generic [ref=e330]: Offer relevant content to your audience
+            - generic [ref=e336]: "Offer relevant content to your audience. Use a widget with site content recommendations and native blocks to improve user metrics: page depth and time spent on the site"
+            - link [ref=e343]:
+              - /url: https://yandex.ru/adv/news/rekomendatelnyy-vidzhet?utm_source=yan_main
+            - link "Go to page" [ref=e347]:
+              - /url: https://yandex.ru/support/partner/web/recommendation-widget/about.html?lang=en#about__how-to?utm_source=yan_main
+          - generic [ref=e349] [cursor=pointer]:
+            - generic [ref=e350]: Experiment with ad blocks and increase revenue
+            - generic [ref=e356]: Test different block formats and sizes using Varioqub and choose the most effective
+            - link [ref=e363]:
+              - /url: https://yandex.ru/adv/news/eksperimentiruyte-s-reklamnymi-blokami-na-sayte-i-povyshayte-dokhod-ot-monetizatsii-s-varioqub?utm_source=yan_main
+            - link "Go to page" [ref=e367]:
+              - /url: https://yandex.ru/support/varioqub/ads.html?utm_source=yan_main
+          - generic [ref=e369] [cursor=pointer]:
+            - generic [ref=e370]: Evaluate revenue from content and traffic sources
+            - generic [ref=e376]: With Yandex Metrica integration, you can estimate the revenue generated by individual pages and traffic sources
+            - link [ref=e383]:
+              - /url: https://yandex.ru/blog/metrika/kak-v-metrike-analizirovat-dokhod-ploschadki-v-rsya-podrobnoe-rukovodstvo?utm_source=yan_main
+            - link "Go to page" [ref=e387]:
+              - /url: https://yandex.ru/adv/news/kak-v-metrike-analizirovat-dokhod-ploschadki-v-rsya-podrobnoe-rukovodstvo?utm_source=yan_main&tag=metrika
+      - generic [ref=e423]:
+        - generic [ref=e424]: Earn revenue from your site
+        - generic [ref=e428]: Fill out the form and start using the Yandex Advertising Network interface today
+        - link "Sign up" [ref=e438] [cursor=pointer]:
+          - /url: https://passport.yandex.com/auth/list?origin=rsy_ligth_in&retpath=https%3A%2F%2Fpartner.yandex.com%2Fform%2F%3Froles%5B%5D%3D9%26utm_referrer%3Dhttps%253A%252F%252Fpartner.yandex.com%252F
+    - generic [ref=e450]:
+      - navigation [ref=e459]:
+        - list [ref=e460]:
+          - listitem [ref=e461]:
+            - link "EN" [ref=e463] [cursor=pointer]:
+              - /url: https://partner.yandex.com/
+          - listitem [ref=e466]:
+            - link "RU" [ref=e468] [cursor=pointer]:
+              - /url: https://partner.yandex.ru/
+      - generic [ref=e477]:
+        - navigation [ref=e479]:
+          - list [ref=e480]:
+            - listitem [ref=e481]:
+              - link "Terms of participation" [ref=e483] [cursor=pointer]:
+                - /url: https://yandex.com/legal/partner_ch/
+            - listitem [ref=e486]:
+              - link "News" [ref=e488] [cursor=pointer]:
+                - /url: https://yandex.com/adv/news
+            - listitem [ref=e491]:
+              - link "Ask a question" [ref=e493] [cursor=pointer]:
+                - /url: https://yandex.com/support/partner2/support.html
+            - listitem [ref=e496]:
+              - link "App monetization" [ref=e498] [cursor=pointer]:
+                - /url: https://yandex.com/inapp
+            - listitem [ref=e501]:
+              - link "Help" [ref=e503] [cursor=pointer]:
+                - /url: https://yandex.com/support/partner2/index.html
+        - img "©, 2026, Yandex" [ref=e507]:
+          - text: ©
+          - generic [ref=e508]: "2026"
+          - generic [ref=e509]: Yandex

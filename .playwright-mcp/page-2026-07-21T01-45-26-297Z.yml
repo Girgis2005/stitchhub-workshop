@@ -1,0 +1,110 @@
+- generic [ref=f2e1]:
+  - generic [ref=f2e2]:
+    - generic: Help
+    - generic [ref=f2e104]:
+      - generic [ref=f2e106]:
+        - generic [ref=f2e107]: 1/2
+        - generic [ref=f2e124]:
+          - generic [ref=f2e125]: Boost your APP to over 1 billion active users on TikTok and unlock up to $6,000 welcome reward for Developers!
+          - button "Claim now" [ref=f2e133] [cursor=pointer]
+      - generic [ref=f2e134]:
+        - generic [ref=f2e136]:
+          - link [ref=f2e137] [cursor=pointer]:
+            - /url: /publisher/report
+          - generic [ref=f2e152]:
+            - generic [ref=f2e153]: Performance
+            - generic [ref=f2e161]: Applications
+            - generic [ref=f2e168]: Policy Center
+            - generic [ref=f2e175]: Integrations
+            - generic [ref=f2e182]: Blocking Controls
+            - generic [ref=f2e188]: Notification
+            - generic [ref=f2e195]: Knowledge Center
+          - generic [ref=f2e202]:
+            - generic [ref=f2e210] [cursor=pointer]:
+              - generic [ref=f2e211]: Girgis Adel
+              - generic [ref=f2e212]: ID:5041737
+            - generic [ref=f2e215]: English
+        - main [ref=f2e230]:
+          - generic [ref=f2e859]:
+            - generic [ref=f2e860]: Add the apps that you would like to monetize here
+            - button "Add" [ref=f2e861] [cursor=pointer]
+      - generic [ref=f2e818]:
+        - generic [ref=f2e819]: Get Started with Pangle
+        - generic [ref=f2e826]:
+          - generic [ref=f2e827]: New User Guidance
+          - list [ref=f2e828]:
+            - listitem [ref=f2e829] [cursor=pointer]:
+              - generic [ref=f2e830]: Complete your company info.
+            - listitem [ref=f2e834] [cursor=pointer]:
+              - generic [ref=f2e835]: Add your first app.
+            - listitem [ref=f2e839] [cursor=pointer]:
+              - generic [ref=f2e840]: Add your first ad placement.
+            - listitem [ref=f2e844] [cursor=pointer]:
+              - generic [ref=f2e845]: Earn more than $1 from ads.
+  - generic [ref=f2e871]:
+    - generic [ref=f2e872]: Batch add
+    - generic [ref=f2e875]:
+      - button "Add more" [ref=f2e882] [cursor=pointer]
+      - table [ref=f2e889]:
+        - rowgroup [ref=f2e898]:
+          - row [ref=f2e899]:
+            - columnheader "App Status" [ref=f2e900]
+            - columnheader "Operating System" [ref=f2e903]
+            - columnheader [ref=f2e906]
+            - columnheader "App Name" [ref=f2e917]
+            - columnheader "Category" [ref=f2e920]
+            - columnheader "Blocking (Optional)" [ref=f2e923]:
+              - generic [ref=f2e926]:
+                - text: Blocking
+                - generic [ref=f2e927]: (Optional)
+            - columnheader "Actions" [ref=f2e928]
+        - rowgroup [ref=f2e931]:
+          - row [ref=f2e1015]:
+            - cell [ref=f2e933]:
+              - generic [ref=f2e941]:
+                - textbox [disabled]:
+                  - /placeholder: Please select
+                  - text: Test
+            - cell [ref=f2e948]:
+              - generic [ref=f2e954] [cursor=pointer]:
+                - textbox:
+                  - /placeholder: Please select
+                  - text: Android
+            - cell [ref=f2e961]:
+              - textbox [disabled] [ref=f2e964]:
+                - /placeholder: Please enter
+                - text: "-"
+            - cell "Lu Flow 7 / 50" [ref=f2e1016]:
+              - generic [ref=f2e969]:
+                - textbox "7 / 50" [ref=f2e1017]:
+                  - /placeholder: ""
+                  - text: Lu Flow
+                - generic [ref=f2e971]: 7 / 50
+            - cell [ref=f2e973]:
+              - generic [ref=f2e979] [cursor=pointer]:
+                - textbox [active]:
+                  - /placeholder: Select (please be consistent with store page)
+            - cell [ref=f2e986]:
+              - textbox "No available rule" [ref=f2e997] [cursor=pointer]
+            - cell [ref=f2e1004]
+    - generic [ref=f2e1012]:
+      - button "Cancel" [ref=f2e1013] [cursor=pointer]
+      - button "Submit" [ref=f2e1014] [cursor=pointer]
+  - grid "grid" [ref=f2e1030]:
+    - rowgroup [ref=f2e1031]:
+      - generic [ref=f2e1032] [cursor=pointer]: Business
+      - generic [ref=f2e1040] [cursor=pointer]: Travel and Transportation
+      - generic [ref=f2e1048] [cursor=pointer]: Shopping/E-commerce
+      - generic [ref=f2e1056] [cursor=pointer]: Health
+      - generic [ref=f2e1064] [cursor=pointer]: Education
+      - generic [ref=f2e1072] [cursor=pointer]: Finance
+      - generic [ref=f2e1080] [cursor=pointer]: Social Game
+      - generic [ref=f2e1088] [cursor=pointer]: Lifestyle
+      - generic [ref=f2e1096] [cursor=pointer]: Videos
+      - generic [ref=f2e1104] [cursor=pointer]: Images
+      - generic [ref=f2e1112] [cursor=pointer]: Tools
+      - generic [ref=f2e1120] [cursor=pointer]: Music Games
+      - generic [ref=f2e1128] [cursor=pointer]: Games
+      - generic [ref=f2e1136] [cursor=pointer]: Reading
+      - generic [ref=f2e1144] [cursor=pointer]: Government
+      - generic [ref=f2e1152] [cursor=pointer]: Smart Devices

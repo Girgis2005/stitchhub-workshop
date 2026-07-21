@@ -1,0 +1,152 @@
+- generic [ref=f18e3]:
+  - link "Skip to main content" [ref=f18e4] [cursor=pointer]:
+    - /url: "#main"
+  - generic [ref=f18e6]:
+    - generic [ref=f18e7]:
+      - navigation "Firebase Console products" [ref=f18e9]:
+        - heading [level=2] [ref=f18e10]:
+          - link "Firebase console (Go to project list)" [ref=f18e11] [cursor=pointer]:
+            - /url: "#"
+            - img "Firebase logo" [ref=f18e14]
+        - img [ref=f18e19]: search
+        - link "Project Overview" [ref=f18e21] [cursor=pointer]:
+          - /url: "#"
+          - img [ref=f18e22]: gmp_nav20_overview
+        - menu [ref=f18e23]:
+          - menuitem "Settings" [ref=f18e24]:
+            - img [ref=f18e26] [cursor=pointer]: settings
+      - separator [ref=f18e27]
+      - group [ref=f18e29]:
+        - link "Authentication" [ref=f18e31] [cursor=pointer]:
+          - /url: "#"
+          - img [ref=f18e32]: gmp_nav20_auth
+      - separator [ref=f18e33]
+    - button "Toggle navigation sidebar" [ref=f18e36] [cursor=pointer]:
+      - img [ref=f18e37]: chevron_left
+  - banner:
+    - button "LU Store (Open select project menu)" [ref=f18e163] [cursor=pointer]:
+      - text: LU Store
+      - img [ref=f18e164]: arrow_drop_down
+  - main [active] [ref=f18e42]:
+    - generic [ref=f18e46]:
+      - generic [ref=f18e48]:
+        - generic [ref=f18e49]:
+          - generic [ref=f18e50]: LU Store
+          - button "Spark plan" [ref=f18e52] [cursor=pointer]
+        - generic [ref=f18e58]:
+          - button "3 apps Configure apps shown on overview page" [ref=f18e59]:
+            - generic [ref=f18e60]:
+              - generic [ref=f18e61]:
+                - img [ref=f18e62]: apps
+                - generic [ref=f18e63]: 3 apps
+              - generic [ref=f18e64]: Configure apps shown on overview page
+          - img [ref=f18e67]: filter_list
+          - button "Apple iOS lu_store (ios)" [ref=f18e68]:
+            - generic [ref=f18e71]:
+              - img "Apple iOS" [ref=f18e73]:
+                - generic [ref=f18e74]: plat_ios
+              - generic [ref=f18e75]: lu_store (ios)
+          - button "Add app" [ref=f18e78]:
+            - generic [ref=f18e80]:
+              - generic [ref=f18e81]: add
+              - generic [ref=f18e82]: Add app
+      - generic [ref=f18e167]:
+        - heading "Build" [level=2] [ref=f18e168]
+        - img [ref=f18e169]: drag_handle
+        - generic [ref=f18e173]:
+          - link "Hosting (Go to page)" [ref=f18e174] [cursor=pointer]:
+            - generic [ref=f18e175]: gmp_hosting
+            - heading "Hosting" [level=3] [ref=f18e176]
+          - generic [ref=f18e179]:
+            - generic [ref=f18e180]:
+              - link "Downloads (7d total) 29.8KB" [ref=f18e181] [cursor=pointer]:
+                - generic [ref=f18e183]:
+                  - heading "Downloads" [level=4] [ref=f18e184]
+                  - generic [ref=f18e185]: (7d total)
+                - generic [ref=f18e186]: 29.8KB
+              - generic "Bytes downloaded" [ref=f18e188]:
+                - generic [ref=f18e191]:
+                  - figure "Bytes downloaded":
+                    - paragraph [ref=f18e193]: Bytes downloaded
+                    - paragraph [ref=f18e195]: This chart is described by one or more grids. A grid row represents a time series. A grid column corresponds to a timestamp. By default, charts hide most columns. To display the hidden columns next to the activated column, use the Read previous item (up arrow) key until you access the column header, and then use the Activate button (enter) key.
+                    - generic [ref=f18e196]:
+                      - paragraph [ref=f18e198]: Data in this chart spans a time range from Tuesday, July 14, 2026 at 12:00:00 AM UTC+3 to Monday, July 20, 2026 at 12:00:00 AM UTC+3.
+                      - paragraph [ref=f18e199]: Unpinning the X axis cursor allows the cursor to follow the mouse while hovering over the chart. The X axis cursor will always be pinned while using keyboard navigation to indicate that the values reflected in the tooltip or the legend are associated with the position of the X axis cursor.
+                    - paragraph [ref=f18e203]: Data values on this chart range from a minimum of 0 to a maximum of 30.515k.
+                    - generic [ref=f18e207]:
+                      - button "Populate data for table, \"Line Last week\", on chart, \"Bytes downloaded\"" [ref=f18e208]
+                      - grid "No data available for table, Line Last week, on chart, Bytes downloaded" [ref=f18e209]:
+                        - rowgroup:
+                          - row "Grid for data, \"Line Last week\", on chart, \"Bytes downloaded\". Navigate this grid using arrow keys. Page Up and Page Down moves focus up and down by 10 rows. Home and End moves focus to the first and last cell in the current row. Ctrl+Home and Ctrl+End moves focus to the first and last cell of the grid. Audio":
+                            - columnheader "Grid for data, \"Line Last week\", on chart, \"Bytes downloaded\". Navigate this grid using arrow keys. Page Up and Page Down moves focus up and down by 10 rows. Home and End moves focus to the first and last cell in the current row. Ctrl+Home and Ctrl+End moves focus to the first and last cell of the grid."
+                            - columnheader "Audio"
+                        - rowgroup [ref=f18e212]:
+                          - row [ref=f18e213]:
+                            - gridcell "To save memory, this table is inactive by default. To populate this table, click the \"Populate data for table, \"Line Last week\", on chart, \"Bytes downloaded\"\" button just prior to this table." [ref=f18e214]
+                      - paragraph [ref=f18e216]: If subsequent columns are omitted, activating a column header will reveal all subsequent columns up to the next revealed column.
+                      - paragraph [ref=f18e217]: If subsequent rows are omitted, activating a row header will reveal all subsequent rows up to the next revealed row.
+                      - paragraph [ref=f18e218]: Activating a grid cell will open the tooltip at this data point.
+                      - status [ref=f18e219]
+                    - generic [ref=f18e223]:
+                      - button "Populate data for table, \"Line This week\", on chart, \"Bytes downloaded\"" [ref=f18e224]
+                      - grid "No data available for table, Line This week, on chart, Bytes downloaded" [ref=f18e225]:
+                        - rowgroup:
+                          - row "Grid for data, \"Line This week\", on chart, \"Bytes downloaded\". Navigate this grid using arrow keys. Page Up and Page Down moves focus up and down by 10 rows. Home and End moves focus to the first and last cell in the current row. Ctrl+Home and Ctrl+End moves focus to the first and last cell of the grid. Audio":
+                            - columnheader "Grid for data, \"Line This week\", on chart, \"Bytes downloaded\". Navigate this grid using arrow keys. Page Up and Page Down moves focus up and down by 10 rows. Home and End moves focus to the first and last cell in the current row. Ctrl+Home and Ctrl+End moves focus to the first and last cell of the grid."
+                            - columnheader "Audio"
+                        - rowgroup [ref=f18e228]:
+                          - row [ref=f18e229]:
+                            - gridcell "To save memory, this table is inactive by default. To populate this table, click the \"Populate data for table, \"Line This week\", on chart, \"Bytes downloaded\"\" button just prior to this table." [ref=f18e230]
+                      - paragraph [ref=f18e232]: If subsequent columns are omitted, activating a column header will reveal all subsequent columns up to the next revealed column.
+                      - paragraph [ref=f18e233]: If subsequent rows are omitted, activating a row header will reveal all subsequent rows up to the next revealed row.
+                      - paragraph [ref=f18e234]: Activating a grid cell will open the tooltip at this data point.
+                      - status [ref=f18e235]
+              - generic [ref=f18e237]:
+                - generic [ref=f18e238]: This week
+                - generic [ref=f18e241]: Last week
+            - link "history Deployment history Deployed Jun 17, 2026 1:12 AM Deployed by gogy.bairy@gmail.com" [ref=f18e245] [cursor=pointer]:
+              - generic [ref=f18e246]:
+                - generic [ref=f18e247]: history
+                - heading "Deployment history" [level=4] [ref=f18e248]
+              - generic [ref=f18e250]:
+                - generic [ref=f18e251]:
+                  - generic [ref=f18e252]: Deployed
+                  - generic [ref=f18e253]: Jun 17, 2026 1:12 AM
+                - generic [ref=f18e254]: Deployed by
+                - generic [ref=f18e255]: gogy.bairy@gmail.com
+      - generic [ref=f18e256]:
+        - generic [ref=f18e257]:
+          - generic [ref=f18e258]: Next steps with Gemini
+          - link "View docs (opens Firebase documentation in new tab)" [ref=f18e259] [cursor=pointer]:
+            - /url: https://firebase.google.com/docs?hl=en-US&authuser=0
+            - text: View docs open_in_new
+        - generic [ref=f18e260]:
+          - button "Tell us more about your app" [ref=f18e263] [cursor=pointer]:
+            - generic [ref=f18e266]: Describe your app, and Gemini will suggest additional products to help you refine your app
+          - button "Add Analytics and monitoring" [ref=f18e269] [cursor=pointer]:
+            - generic [ref=f18e272]: Learn more about Google Analytics and Firebase monitoring products
+          - button "Add AI to your app" [ref=f18e275] [cursor=pointer]:
+            - generic [ref=f18e278]: Learn more about integrating AI into your app
+          - button "Monetize your app" [ref=f18e281] [cursor=pointer]:
+            - generic [ref=f18e284]: Learn more about AdMob, personalizing user experience, and increasing revenue
+          - button "Engage end users" [ref=f18e287] [cursor=pointer]:
+            - generic [ref=f18e290]: Deliver targeted and customized messaging campaigns
+          - button "Learn about Firebase dev tools" [ref=f18e293] [cursor=pointer]:
+            - generic [ref=f18e296]: Learn more about the Firebase emulator, and Firebase CLI for building your app
+  - generic "Gemini in Firebase" [ref=f18e101]:
+    - generic [ref=f18e102]:
+      - generic [ref=f18e103]:
+        - 'button "Google Account: Girgis Adel (gogy.bairy@gmail.com)" [ref=f18e111] [cursor=pointer]'
+        - button "Open alerts" [ref=f18e121] [cursor=pointer]:
+          - img [ref=f18e122]: notifications
+        - button "Chat with Gemini (Alt+G)" [ref=f18e130] [cursor=pointer]:
+          - img [ref=f18e132]: spark
+        - button "Help" [ref=f18e135] [cursor=pointer]:
+          - img [ref=f18e136]: contact_support
+        - separator [ref=f18e139]
+        - button "Activate Cloud Shell" [ref=f18e140] [cursor=pointer]:
+          - tooltip "Supercharge your development! Try Cloud Shell to access the built-in Firebase CLI and run Firebase emulators directly in a virtual machine." [ref=f18e146]
+        - button "Toggle Learn Panel" [ref=f18e149] [cursor=pointer]:
+          - img [ref=f18e150]: school
+      - 'button "Current theme: Light, adjust theme" [ref=f18e154] [cursor=pointer]':
+        - img [ref=f18e155]: dark_mode

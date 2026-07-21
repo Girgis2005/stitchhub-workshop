@@ -1,0 +1,61 @@
+- generic [active] [ref=f167e1]:
+  - generic [ref=f167e3]:
+    - generic [ref=f167e4]:
+      - generic [ref=f167e6]:
+        - img "AppLovin" [ref=f167e10]
+        - generic [ref=f167e11]:
+          - generic [ref=f167e12]: Monetize
+          - generic [ref=f167e13]: your app
+      - generic [ref=f167e16]:
+        - generic [ref=f167e17]: Sign in
+        - alert [ref=f167e19]:
+          - generic [ref=f167e20]: info
+          - generic [ref=f167e26]:
+            - text: If you’re a consumer brand looking to advertise with AppLovin, please visit
+            - link "this site" [ref=f167e27] [cursor=pointer]:
+              - /url: https://ads.applovin.com
+            - text: instead.
+        - generic [ref=f167e28]:
+          - generic [ref=f167e29]:
+            - generic [ref=f167e30]: Email
+            - generic [ref=f167e34]:
+              - textbox "Please enter an email address" [ref=f167e35]: gogy.bairy@gmail.com
+              - group
+          - generic [ref=f167e36]:
+            - generic [ref=f167e37]:
+              - generic [ref=f167e38]: Password
+              - generic [ref=f167e42]:
+                - textbox "Please enter a password" [ref=f167e43]: GAdel@2212
+                - button "visibility" [ref=f167e46] [cursor=pointer]
+                - group
+            - link "Forgot password?" [ref=f167e48] [cursor=pointer]:
+              - /url: /forgot
+          - button "Sign in" [ref=f167e49] [cursor=pointer]
+        - generic [ref=f167e52]:
+          - text: New to AppLovin Max?
+          - link "Sign up first" [ref=f167e53] [cursor=pointer]:
+            - /url: /signup
+    - generic [ref=f167e54]:
+      - generic [ref=f167e55]:
+        - img "AppLovin Logo" [ref=f167e56]
+        - generic [ref=f167e57]: © 2026 AppLovin. All rights reserved.
+      - generic [ref=f167e58]:
+        - link "Policy Center" [ref=f167e59] [cursor=pointer]:
+          - /url: https://legal.applovin.com/
+        - link "Terms of Use" [ref=f167e60] [cursor=pointer]:
+          - /url: https://legal.applovin.com/terms/
+        - link "Publisher Policies" [ref=f167e61] [cursor=pointer]:
+          - /url: https://legal.applovin.com/policies-publishers/
+        - link "Demand Partner Policies" [ref=f167e62] [cursor=pointer]:
+          - /url: https://legal.applovin.com/policies-demand-partners/
+        - link "Platform Enforcement" [ref=f167e63] [cursor=pointer]:
+          - /url: https://applovin.com/platform-enforcement
+        - link "Privacy" [ref=f167e64] [cursor=pointer]:
+          - /url: https://legal.applovin.com/privacy/
+        - link "Your Privacy Choices" [ref=f167e65] [cursor=pointer]:
+          - /url: https://legal.applovin.com/multistate-privacy-notice/
+        - generic [ref=f167e70] [cursor=pointer]: Cookies Settings
+  - iframe [ref=f167e73]:
+    - generic [ref=f171e6]:
+      - text: protected by
+      - strong [ref=f171e7]: reCAPTCHA

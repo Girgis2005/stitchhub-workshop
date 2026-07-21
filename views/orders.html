@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-ar="الطلبات" data-en="Orders">الطلبات</title>
+    <link rel="stylesheet" href="/css/modern-style.css">
+    <link rel="stylesheet" href="/css/toast.css">
+    <style>
+        /* Stats Bar */
+        .stats-bar {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+            gap: 8px;
+            margin-bottom: 20px;
+        }
+
+        .stats-bar .stat-item {
+            background: white;
+            padding: 12px 8px;
+            border-radius: 12px;
+            text-align: center;
+            border: 2px solid #e2e8f0;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .stats-bar .stat-item:hover {
+            border-color: var(--primary-color);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(91, 95, 227, 0.15);
+        }
+
+        .stats-bar .stat-item.active {
+            border-color: var(--primary-color);
+            background: rgba(91, 95, 227, 0.05);
+        }
+
+        .stats-bar .stat-number {
+            font-size: 22px;
+            font-weight: 800;
+            line-height: 1;
+            margin-bottom: 4px;
+        }
+
+        .stats-bar .stat-label {
+            font-size: 10px;
+            color: var(--text-light);
+            font-weight: 600;
+        }
+
+        .stat-all .stat-number { color: var(--primary-color); }
+        .stat-new .stat-number { color: #f59e0b; }
+        .stat-in_progress .stat-number { color: #6366f1; }
+        .stat-ready .stat-number { color: #10b981; }
+        .stat-delivered .stat-number { color: #14b8a6; }
+        .stat-overdue .stat-number { color: #ef4444; }
+
+        /* Filters */
+        .filters-section {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .filters-section input,
+        .filters-section select {
+            flex: 1;
+            min-width: 140px;
+            padding: 12px 14px;
+            border: 2px solid #e2e8f0;
+            border-radius: 10px;
+            font-size: 14px;
+            background: white;
+            transition: all 0.3s ease;
+        }
+
+        .filters-section input:focus,
+        .filters-section select:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(91, 95, 227, 0.1);
+        }
+
+        .btn-add-order {
+            padding: 12px 20px;
+            background: var(--primary-color);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+        }
+
+        .btn-add-order:hover {
+            background: var(--primary-hover);
+            transform: scale(1.05);
+        }
+
+        /* Orders List */
+        .orders-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .order-card {
+            background: white;
+            padding: 16px;
+            border-radius: 14px;
+            border: 2px solid #e2e8f0;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .order-card:hover {
+            border-color: var(--primary-color);
+            box-shadow: 0 4px 12px rgba(91, 95, 227, 0.15);
+            transform: translateY(-1px);
+        }
+
+        .order-card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .order-card-badges {
+            display: flex;
+            gap: 6px;
+            align-items: center;
+        }
+
+        .status-badge {
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: 700;
+        }
+
+        .status-badge.new { background: rgba(245, 158, 11, 0.15); color: #f59e0b; }
+        .status-badge.in_progress { background: rgba(99, 102, 241, 0.15); color: #6366f1; }
+        .status-badge.ready { background: rgba(16, 185, 129, 0.15); color: #10b981; }
+        .status-badge.delivered { background: rgba(20, 184, 166, 0.15); color: #14b8a6; }
+        .status-badge.cancelled { background: rgba(148, 163, 184, 0.15); color: #94a3b8; }
+
+        .priority-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+
+        .priority-dot.normal { background: #94a3b8; }
+        .priority-dot.high { background: #f59e0b; }
+        .priority-dot.urgent { background: #ef4444; animation: pulse-dot 1.5s infinite; }
+
+        @keyframes pulse-dot {
+            0%, 100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.6; transform: scale(1.3); }
+        }
+
+        .order-description {
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 8px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .order-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            font-size: 12px;
+            color: var(--text-light);
+            margin-bottom: 8px;
+        }
+
+        .order-meta span {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .order-deadline {
+            font-size: 12px;
+            font-weight: 600;
+            padding: 3px 8px;
+            border-radius: 6px;
+        }
+
+        .deadline-overdue { background: rgba(239, 68, 68, 0.1); color: #ef4444; }
+        .deadline-soon { background: rgba(245, 158, 11, 0.1); color: #f59e0b; }
+        .deadline-ok { background: rgba(16, 185, 129, 0.1); color: #10b981; }
+        .deadline-none { background: #f1f5f9; color: #94a3b8; }
+
+        .order-price-row {
+            display: flex;
+            gap: 12px;
+            font-size: 12px;
+            align-items: center;
+        }
+
+        .order-price-row .price-total { color: var(--text-dark); font-weight: 700; }
+        .order-price-row .price-paid { color: #10b981; font-weight: 600; }
+        .order-price-row .price-remaining { color: #ef4444; font-weight: 600; }
+
+        /* No Orders State */
+        .no-orders {
+            text-align: center;
+            padding: 60px 20px;
+            color: var(--text-light);
+        }
+
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: var(--text-light);
+        }
+
+        /* Modal Overlay (same as clients.html) */
+        .order-modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 10000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            animation: fadeInOverlay 0.25s ease;
+            backdrop-filter: blur(4px);
+        }
+
+        @keyframes fadeInOverlay {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .order-modal {
+            background: white;
+            border-radius: 24px;
+            max-width: 520px;
+            width: 100%;
+            max-height: 85vh;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            box-shadow: 0 25px 70px rgba(0, 0, 0, 0.25), 0 0 0 1px rgba(0, 0, 0, 0.05);
+            animation: modalSlideUp 0.3s ease;
+        }
+
+        @keyframes modalSlideUp {
+            from { transform: translateY(30px) scale(0.97); opacity: 0; }
+            to { transform: translateY(0) scale(1); opacity: 1; }
+        }
+
+        .order-modal-scroll {
+            overflow-y: auto;
+            flex: 1;
+            scrollbar-width: thin;
+            scrollbar-color: #d1d5db transparent;
+        }
+
+        .order-modal-scroll::-webkit-scrollbar { width: 4px; }
+        .order-modal-scroll::-webkit-scrollbar-track { background: transparent; }
+        .order-modal-scroll::-webkit-scrollbar-thumb { background: #d1d5db; border-radius: 4px; }
+
+        .order-modal-header {
+            padding: 28px 24px 20px;
+            text-align: center;
+            border-bottom: 1px solid #e2e8f0;
+            position: relative;
+            background: linear-gradient(135deg, #f8fafc 0%, #eef2ff 100%);
+        }
+
+        .order-modal-close-x {
+            position: absolute;
+            top: 14px;
+            left: 14px;
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            border: none;
+            background: rgba(0, 0, 0, 0.06);
+            color: #64748b;
+            font-size: 18px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s ease;
+            line-height: 1;
+        }
+
+        .order-modal-close-x:hover {
+            background: rgba(0, 0, 0, 0.12);
+            color: #1e293b;
+        }
+
+        .order-modal-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--primary-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 12px;
+            font-size: 26px;
+            box-shadow: 0 4px 14px rgba(91, 95, 227, 0.35);
+        }
+
+        .order-modal-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 8px;
+        }
+
+        .order-modal-body {
+            padding: 20px 24px;
+        }
+
+        .detail-section {
+            margin-bottom: 20px;
+        }
+
+        .detail-section:last-child {
+            margin-bottom: 0;
+        }
+
+        .detail-section-title {
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--text-light);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #e2e8f0;
+        }
+
+        .detail-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 11px 0;
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        .detail-row:last-child {
+            border-bottom: none;
+        }
+
+        .detail-label {
+            font-size: 13px;
+            color: var(--text-light);
+            font-weight: 500;
+        }
+
+        .detail-value {
+            font-size: 14px;
+            color: var(--text-dark);
+            font-weight: 600;
+        }
+
+        .order-modal-actions {
+            display: flex;
+            gap: 10px;
+            padding: 16px 24px 24px;
+            border-top: 1px solid #f1f5f9;
+            flex-wrap: wrap;
+        }
+
+        .order-modal-actions button {
+            flex: 1;
+            padding: 12px;
+            border: none;
+            border-radius: 12px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            min-width: 80px;
+        }
+
+        .btn-modal-status {
+            background: rgba(99, 102, 241, 0.1);
+            color: #6366f1;
+        }
+
+        .btn-modal-status:hover {
+            background: #6366f1;
+            color: white;
+        }
+
+        .btn-modal-edit {
+            background: var(--primary-color);
+            color: white;
+        }
+
+        .btn-modal-edit:hover {
+            background: var(--primary-dark);
+        }
+
+        .btn-modal-delete {
+            background: rgba(239, 68, 68, 0.1);
+            color: #ef4444;
+        }
+
+        .btn-modal-delete:hover {
+            background: #ef4444;
+            color: white;
+        }
+
+        .btn-modal-close {
+            background: #f1f5f9;
+            color: var(--text-dark);
+        }
+
+        .btn-modal-close:hover {
+            background: #e2e8f0;
+        }
+
+        /* Form Modal (same as products.html) */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 10000;
+            align-items: center;
+            justify-content: center;
+            backdrop-filter: blur(4px);
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            max-width: 550px;
+            width: 92%;
+            max-height: 90vh;
+            overflow-y: auto;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            animation: modalSlideUp 0.3s ease;
+        }
+
+        .modal-header {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 24px;
+            color: var(--text-dark);
+            text-align: center;
+        }
+
+        .form-group textarea {
+            width: 100%;
+            padding: 14px 16px;
+            border: 1.5px solid #e2e8f0;
+            background: #f8fafc;
+            border-radius: 12px;
+            font-size: 15px;
+            color: var(--text-dark);
+            transition: all 0.3s ease;
+            font-family: inherit;
+            resize: vertical;
+            min-height: 80px;
+        }
+
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            background: white;
+        }
+
+        /* Status Change Modal */
+        .status-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .status-btn {
+            padding: 16px 12px;
+            border: 2px solid #e2e8f0;
+            border-radius: 12px;
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-align: center;
+            background: white;
+        }
+
+        .status-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .status-btn.new { border-color: #f59e0b; color: #f59e0b; }
+        .status-btn.new:hover, .status-btn.new.active { background: #f59e0b; color: white; }
+        .status-btn.in_progress { border-color: #6366f1; color: #6366f1; }
+        .status-btn.in_progress:hover, .status-btn.in_progress.active { background: #6366f1; color: white; }
+        .status-btn.ready { border-color: #10b981; color: #10b981; }
+        .status-btn.ready:hover, .status-btn.ready.active { background: #10b981; color: white; }
+        .status-btn.delivered { border-color: #14b8a6; color: #14b8a6; }
+        .status-btn.delivered:hover, .status-btn.delivered.active { background: #14b8a6; color: white; }
+        .status-btn.cancelled { border-color: #94a3b8; color: #94a3b8; }
+        .status-btn.cancelled:hover, .status-btn.cancelled.active { background: #94a3b8; color: white; }
+
+        .notes-text {
+            white-space: pre-wrap;
+            font-size: 13px;
+            color: var(--text-dark);
+            background: #f8fafc;
+            padding: 12px;
+            border-radius: 10px;
+            border: 1px solid #e2e8f0;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 500px) {
+            .filters-section {
+                flex-direction: column;
+            }
+            .stats-bar {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            .order-modal-actions {
+                flex-wrap: wrap;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating Shapes -->
+    <div class="floating-shape shape-1"></div>
+    <div class="floating-shape shape-2"></div>
+    <div class="floating-shape shape-3"></div>
+
+    <!-- Language Switcher -->
+    <div class="language-switcher">
+        <button onclick="switchLanguage('ar')" id="btn-ar" class="active">العربية</button>
+        <button onclick="switchLanguage('en')" id="btn-en">English</button>
+    </div>
+
+    <div class="container" style="max-width: 900px;">
+        <div class="login-box">
+            <div class="app-icon">📋</div>
+            <h1 data-ar="الطلبات" data-en="Orders">الطلبات</h1>
+            <p class="subtitle" data-ar="إدارة الطلبات والمتابعة" data-en="Manage and track orders">إدارة الطلبات والمتابعة</p>
+
+            <!-- Stats Bar -->
+            <div class="stats-bar">
+                <div class="stat-item stat-all active" onclick="filterByStat('')">
+                    <div class="stat-number" id="statAll">-</div>
+                    <div class="stat-label" data-ar="الكل" data-en="All">الكل</div>
+                </div>
+                <div class="stat-item stat-new" onclick="filterByStat('new')">
+                    <div class="stat-number" id="statNew">-</div>
+                    <div class="stat-label" data-ar="جديد" data-en="New">جديد</div>
+                </div>
+                <div class="stat-item stat-in_progress" onclick="filterByStat('in_progress')">
+                    <div class="stat-number" id="statInProgress">-</div>
+                    <div class="stat-label" data-ar="قيد التنفيذ" data-en="In Progress">قيد التنفيذ</div>
+                </div>
+                <div class="stat-item stat-ready" onclick="filterByStat('ready')">
+                    <div class="stat-number" id="statReady">-</div>
+                    <div class="stat-label" data-ar="جاهز" data-en="Ready">جاهز</div>
+                </div>
+                <div class="stat-item stat-delivered" onclick="filterByStat('delivered')">
+                    <div class="stat-number" id="statDelivered">-</div>
+                    <div class="stat-label" data-ar="تم التسليم" data-en="Delivered">تم التسليم</div>
+                </div>
+                <div class="stat-item stat-overdue" onclick="filterByStat('overdue')">
+                    <div class="stat-number" id="statOverdue">-</div>
+                    <div class="stat-label" data-ar="متأخر" data-en="Overdue">متأخر</div>
+                </div>
+            </div>
+
+            <!-- Filters -->
+            <div class="filters-section">
+                <input type="text" id="searchInput"
+                    placeholder="ابحث في الطلبات..."
+                    data-placeholder-ar="ابحث في الطلبات..."
+                    data-placeholder-en="Search orders..."
+                    oninput="applyFilters()">
+                <select id="statusFilter" onchange="applyFilters()">
+                    <option value="" data-ar="كل الحالات" data-en="All Statuses">كل الحالات</option>
+                    <option value="new" data-ar="جديد" data-en="New">جديد</option>
+                    <option value="in_progress" data-ar="قيد التنفيذ" data-en="In Progress">قيد التنفيذ</option>
+                    <option value="ready" data-ar="جاهز" data-en="Ready">جاهز</option>
+                    <option value="delivered" data-ar="تم التسليم" data-en="Delivered">تم التسليم</option>
+                    <option value="cancelled" data-ar="ملغي" data-en="Cancelled">ملغي</option>
+                </select>
+                <select id="priorityFilter" onchange="applyFilters()">
+                    <option value="" data-ar="كل الأولويات" data-en="All Priorities">كل الأولويات</option>
+                    <option value="normal" data-ar="عادي" data-en="Normal">عادي</option>
+                    <option value="high" data-ar="عالي" data-en="High">عالي</option>
+                    <option value="urgent" data-ar="عاجل" data-en="Urgent">عاجل</option>
+                </select>
+                <button class="btn-add-order" onclick="openAddOrderModal()">
+                    <span data-ar="➕ طلب جديد" data-en="➕ New Order">➕ طلب جديد</span>
+                </button>
+            </div>
+
+            <!-- Loading State -->
+            <div id="loadingState" class="loading">
+                <p data-ar="جاري التحميل..." data-en="Loading...">جاري التحميل...</p>
+            </div>
+
+            <!-- Orders List -->
+            <div id="ordersList" class="orders-list" style="display: none;">
+                <!-- Orders will be loaded here -->
+            </div>
+
+            <!-- No Orders State -->
+            <div id="noOrdersState" class="no-orders" style="display: none;">
+                <div style="font-size: 48px; margin-bottom: 15px;">📋</div>
+                <p data-ar="لا يوجد طلبات" data-en="No orders yet">لا يوجد طلبات</p>
+                <p data-ar="ابدأ بإضافة طلب جديد" data-en="Start by adding a new order">ابدأ بإضافة طلب جديد</p>
+            </div>
+
+            <!-- Back to Dashboard Link -->
+            <div class="create-account" style="margin-top: 30px;">
+                <a href="/dashboard" data-ar="العودة للوحة التحكم" data-en="Back to Dashboard">
+                    العودة للوحة التحكم
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Add/Edit Order Modal -->
+    <div id="orderFormModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header" id="orderFormTitle" data-ar="إضافة طلب جديد" data-en="Add New Order">إضافة طلب جديد</div>
+            <form id="orderForm">
+                <div class="form-group">
+                    <label data-ar="الوصف *" data-en="Description *">الوصف *</label>
+                    <textarea id="orderDescription" required rows="3"
+                        placeholder="وصف الطلب..."
+                        data-placeholder-ar="وصف الطلب..."
+                        data-placeholder-en="Order description..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label data-ar="العميل" data-en="Client">العميل</label>
+                    <select id="orderClient">
+                        <option value="" data-ar="-- بدون عميل --" data-en="-- No Client --">-- بدون عميل --</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label data-ar="المكان" data-en="Place">المكان</label>
+                    <select id="orderPlace">
+                        <option value="" data-ar="-- بدون مكان --" data-en="-- No Place --">-- بدون مكان --</option>
+                    </select>
+                </div>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+                    <div class="form-group">
+                        <label data-ar="السعر" data-en="Price">السعر</label>
+                        <input type="number" id="orderPrice" min="0" step="0.01" value="0"
+                            placeholder="0"
+                            data-placeholder-ar="0"
+                            data-placeholder-en="0">
+                    </div>
+                    <div class="form-group">
+                        <label data-ar="المدفوع" data-en="Paid">المدفوع</label>
+                        <input type="number" id="orderPaid" min="0" step="0.01" value="0"
+                            placeholder="0"
+                            data-placeholder-ar="0"
+                            data-placeholder-en="0">
+                    </div>
+                </div>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+                    <div class="form-group">
+                        <label data-ar="الأولوية" data-en="Priority">الأولوية</label>
+                        <select id="orderPriority">
+                            <option value="normal" data-ar="عادي" data-en="Normal">عادي</option>
+                            <option value="high" data-ar="عالي" data-en="High">عالي</option>
+                            <option value="urgent" data-ar="عاجل" data-en="Urgent">عاجل</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label data-ar="الموعد النهائي" data-en="Deadline">الموعد النهائي</label>
+                        <input type="date" id="orderDeadline">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label data-ar="ملاحظات" data-en="Notes">ملاحظات</label>
+                    <textarea id="orderNotes" rows="2"
+                        placeholder="ملاحظات إضافية..."
+                        data-placeholder-ar="ملاحظات إضافية..."
+                        data-placeholder-en="Additional notes..."></textarea>
+                </div>
+                <div style="display: flex; gap: 10px;">
+                    <button type="submit" class="btn-submit" id="submitOrderBtn" style="flex: 1;">
+                        <span data-ar="حفظ" data-en="Save">حفظ</span>
+                    </button>
+                    <button type="button" class="btn-submit" onclick="closeOrderFormModal()" style="background: #94a3b8; flex: 1;">
+                        <span data-ar="إلغاء" data-en="Cancel">إلغاء</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Change Status Modal -->
+    <div id="statusModal" class="modal">
+        <div class="modal-content" style="max-width: 400px;">
+            <div class="modal-header" data-ar="تغيير الحالة" data-en="Change Status">تغيير الحالة</div>
+            <div class="status-grid" id="statusGrid">
+                <button class="status-btn new" onclick="updateStatus('new')">
+                    <span data-ar="جديد" data-en="New">جديد</span>
+                </button>
+                <button class="status-btn in_progress" onclick="updateStatus('in_progress')">
+                    <span data-ar="قيد التنفيذ" data-en="In Progress">قيد التنفيذ</span>
+                </button>
+                <button class="status-btn ready" onclick="updateStatus('ready')">
+                    <span data-ar="جاهز" data-en="Ready">جاهز</span>
+                </button>
+                <button class="status-btn delivered" onclick="updateStatus('delivered')">
+                    <span data-ar="تم التسليم" data-en="Delivered">تم التسليم</span>
+                </button>
+                <button class="status-btn cancelled" style="grid-column: 1 / -1;" onclick="updateStatus('cancelled')">
+                    <span data-ar="ملغي" data-en="Cancelled">ملغي</span>
+                </button>
+            </div>
+            <button onclick="closeStatusModal()" class="btn-submit" style="background: #94a3b8; width: 100%;">
+                <span data-ar="إلغاء" data-en="Cancel">إلغاء</span>
+            </button>
+        </div>
+    </div>
+
+    <script src="/js/toast.js"></script>
+    <script src="/js/language.js"></script>
+    <script src="/js/theme.js"></script>
+    <script src="/js/utils.js"></script>
+    <script src="/js/orders.js"></script>
+</body>
+</html>

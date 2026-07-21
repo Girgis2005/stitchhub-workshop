@@ -1,0 +1,166 @@
+- generic [ref=f2e1]:
+  - generic [ref=f2e2]:
+    - generic: Help
+    - generic [ref=f2e104]:
+      - generic [ref=f2e106]:
+        - generic [ref=f2e107]: 1/2
+        - generic [ref=f2e124]:
+          - generic [ref=f2e125]: Boost your APP to over 1 billion active users on TikTok and unlock up to $6,000 welcome reward for Developers!
+          - button "Claim now" [ref=f2e133] [cursor=pointer]
+      - generic [ref=f2e134]:
+        - generic [ref=f2e136]:
+          - link [ref=f2e137] [cursor=pointer]:
+            - /url: /publisher/report
+          - generic [ref=f2e152]:
+            - generic [ref=f2e153]: Performance
+            - generic [ref=f2e161]: Applications
+            - generic [ref=f2e168]: Policy Center
+            - generic [ref=f2e175]: Integrations
+            - generic [ref=f2e182]: Blocking Controls
+            - generic [ref=f2e188]: Notification
+            - generic [ref=f2e195]: Knowledge Center
+          - generic [ref=f2e202]:
+            - generic [ref=f2e210] [cursor=pointer]:
+              - generic [ref=f2e211]: Girgis Adel
+              - generic [ref=f2e212]: ID:5041737
+            - generic [ref=f2e215]: English
+        - main [ref=f2e230]:
+          - generic [ref=f2e1294]:
+            - generic [ref=f2e1295]:
+              - generic [ref=f2e1296]:
+                - text: Applications
+                - button "Add" [ref=f2e1298] [cursor=pointer]
+              - generic [ref=f2e1302]:
+                - generic [ref=f2e1318]:
+                  - text: Complete your company info to active applications
+                  - link "Go to" [ref=f2e1319] [cursor=pointer]:
+                    - /url: /publisher/companyInfo
+                - textbox [ref=f2e1329]:
+                  - /placeholder: Search by App Name/Package Name/ID
+              - generic [ref=f2e1346] [cursor=pointer]:
+                - generic [ref=f2e1347]: Lu Flow
+                - generic [ref=f2e1348]: "ID: 8864715"
+            - generic [ref=f2e1350]:
+              - generic [ref=f2e1352]:
+                - generic [ref=f2e1366]:
+                  - generic [ref=f2e1367]:
+                    - generic [ref=f2e1368]: Lu Flow
+                    - generic [ref=f2e1369]: Testing
+                  - generic [ref=f2e1377]: "ID: 8864715"
+                - generic [ref=f2e1380]:
+                  - generic [ref=f2e1381]:
+                    - generic [ref=f2e1382]: Category
+                    - generic [ref=f2e1383]: Games / Puzzle Game
+                  - generic [ref=f2e1385]:
+                    - generic [ref=f2e1386]: Package Name
+                    - generic [ref=f2e1387]: "-"
+                  - generic [ref=f2e1389]:
+                    - generic [ref=f2e1390]: App URL
+                    - generic [ref=f2e1391]: "-"
+                  - generic [ref=f2e1393]:
+                    - generic [ref=f2e1394]: Blocking
+                    - generic [ref=f2e1395]: "-"
+              - generic [ref=f2e1515]:
+                - generic [ref=f2e1517]:
+                  - generic [ref=f2e1518]: Ad Placements
+                  - generic [ref=f2e1520]:
+                    - generic [ref=f2e1521]:
+                      - textbox [ref=f2e1524]:
+                        - /placeholder: Search for name or ID
+                      - generic [ref=f2e1525]:
+                        - generic [ref=f2e1526] [cursor=pointer]: Filter
+                        - button "Add" [ref=f2e1532] [cursor=pointer]
+                    - generic [ref=f2e1536]:
+                      - generic [ref=f2e1537]: Status
+                      - generic [ref=f2e1550]: Bidding Type
+                      - generic [ref=f2e1560]: Country or Region
+                - generic [ref=f2e1570]:
+                  - generic [ref=f2e1571]:
+                    - generic [ref=f2e1572] [cursor=pointer]: Interstitial
+                    - generic [ref=f2e1575] [cursor=pointer]: Rewarded
+                    - generic [ref=f2e1578] [cursor=pointer]: Banner
+                    - generic [ref=f2e1581] [cursor=pointer]: Native
+                    - generic [ref=f2e1584] [cursor=pointer]: App Open Ad
+                  - generic [ref=f2e1588]:
+                    - generic [ref=f2e1830]:
+                      - generic [ref=f2e1831]: Name and ID
+                      - generic [ref=f2e1832]: Pricing Type
+                      - generic [ref=f2e1833]: Status
+                    - generic [ref=f2e1590]:
+                      - generic [ref=f2e1834] [cursor=pointer]:
+                        - generic [ref=f2e1835]:
+                          - generic [ref=f2e1836]: Lu Flow Rewarded
+                          - generic [ref=f2e1845]:
+                            - text: "ID:"
+                            - generic [ref=f2e1846]: "983422723"
+                        - generic [ref=f2e1847]: In-App Bidding
+                        - generic [ref=f2e1848]: Testing
+                      - generic [ref=f2e1854]: End of Page
+      - generic [ref=f2e818]:
+        - generic [ref=f2e819]: Get Started with Pangle
+        - generic [ref=f2e826]:
+          - generic [ref=f2e827]: New User Guidance
+          - list [ref=f2e828]:
+            - listitem [ref=f2e829] [cursor=pointer]:
+              - generic [ref=f2e830]: Complete your company info.
+            - listitem [ref=f2e834] [cursor=pointer]:
+              - generic [ref=f2e835]: Add your first app.
+            - listitem [ref=f2e839] [cursor=pointer]:
+              - generic [ref=f2e840]: Add your first ad placement.
+            - listitem [ref=f2e844] [cursor=pointer]:
+              - generic [ref=f2e845]: Earn more than $1 from ads.
+  - generic [ref=f2e1857]:
+    - generic [ref=f2e1858]: Add
+    - generic [ref=f2e1869]:
+      - generic [ref=f2e1870]:
+        - generic [ref=f2e1871]: Ad Formats
+        - generic [ref=f2e1880]:
+          - generic [ref=f2e1881] [cursor=pointer]: Interstitial
+          - generic [ref=f2e1882] [cursor=pointer]: Rewarded
+          - generic [ref=f2e1883] [cursor=pointer]: Banner
+          - generic [ref=f2e1884] [cursor=pointer]: Native
+          - generic [ref=f2e1885] [cursor=pointer]: App Open Ad
+      - generic [ref=f2e1886]:
+        - generic [ref=f2e1887]: Ad Placement Name
+        - generic [ref=f2e1890]:
+          - textbox "0 / 60" [ref=f2e1891]:
+            - /placeholder: Enter
+          - generic [ref=f2e1892]: 0 / 60
+      - generic [ref=f2e1894]:
+        - generic [ref=f2e1895]: Orientation
+        - generic [ref=f2e1897]:
+          - generic [ref=f2e1898] [cursor=pointer]: Vertical
+          - generic [ref=f2e1899] [cursor=pointer]: Horizontal
+      - generic [ref=f2e1900]:
+        - generic [ref=f2e1901]: Pricing Type
+        - generic [ref=f2e1910]:
+          - generic [ref=f2e1911] [cursor=pointer]: In-App Bidding
+          - generic [ref=f2e1912] [cursor=pointer]: Global CPM
+      - generic [ref=f2e1913]:
+        - generic [ref=f2e1914]: Advanced Settings
+        - generic:
+          - generic [ref=f2e1920]:
+            - generic [ref=f2e1921]: Reward Name
+            - generic [ref=f2e1923]:
+              - textbox [ref=f2e1926]:
+                - /placeholder: Enter
+                - text: Reward
+              - generic [ref=f2e1927]: 6/50
+          - generic [ref=f2e1928]:
+            - generic [ref=f2e1929]: Reward Quantity
+            - textbox [ref=f2e1933]:
+              - /placeholder: Enter
+              - text: "1"
+          - generic [ref=f2e1934]:
+            - generic [ref=f2e1935]: Reward Delivery Setting
+            - generic [ref=f2e1937]:
+              - generic [ref=f2e1938] [cursor=pointer]: No Server Callback
+              - generic [ref=f2e1939] [cursor=pointer]: Need Server Callback
+          - generic [ref=f2e1941]:
+            - generic [ref=f2e1942]: Blocking
+            - generic [ref=f2e1943]:
+              - textbox "No available rule" [ref=f2e1950] [cursor=pointer]
+              - generic [ref=f2e1957]: Add New Rule
+    - generic [ref=f2e1964]:
+      - button "Cancel" [ref=f2e1965] [cursor=pointer]
+      - button "Submit" [ref=f2e1966] [cursor=pointer]

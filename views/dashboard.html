@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-ar="لوحة التحكم" data-en="Dashboard">لوحة التحكم</title>
+    <link rel="stylesheet" href="/css/modern-style.css">
+    <link rel="stylesheet" href="/css/toast.css">
+    <style>
+        /* Cover Section */
+        .welcome-cover-wrapper {
+            width: calc(100% + 80px);
+            margin: -50px -40px 0;
+            border-radius: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+        }
+
+        .welcome-cover-wrapper img.cover-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+
+        .welcome-cover-hint {
+            position: absolute;
+            top: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(0,0,0,0.5);
+            color: white;
+            font-size: 11px;
+            padding: 4px 14px;
+            border-radius: 20px;
+            opacity: 0;
+            transition: opacity 0.3s;
+            z-index: 2;
+        }
+
+        .welcome-cover-wrapper:hover .welcome-cover-hint {
+            opacity: 1;
+        }
+
+        .welcome-section {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 140px 30px 0;
+            position: relative;
+            z-index: 1;
+        }
+
+        .welcome-avatar {
+            width: 100px;
+            height: 100px;
+            background: var(--primary-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+            flex-shrink: 0;
+            border: 4px solid white;
+        }
+
+        .welcome-info {
+            padding-top: 0;
+        }
+
+        .welcome-greeting {
+            font-size: 13px;
+            color: rgba(255,255,255,0.85);
+            margin-bottom: 2px;
+        }
+
+        .welcome-name {
+            font-size: 22px;
+            font-weight: 700;
+            color: white;
+        }
+
+        .welcome-shop-cover {
+            color: white !important;
+            text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+        }
+
+        /* Shop name below cover */
+        .welcome-name-section {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .welcome-name-section .shop-title {
+            font-size: 24px;
+            font-weight: 800;
+            color: var(--primary-color);
+        }
+
+        .welcome-name-section .greeting-text {
+            font-size: 13px;
+            color: var(--text-light);
+            margin-bottom: 4px;
+        }
+
+        /* Stats Cards */
+        .stats-row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            margin-bottom: 28px;
+        }
+
+        .stat-card {
+            background: white;
+            border-radius: 16px;
+            padding: 16px 12px;
+            text-align: center;
+            border: 1px solid #e2e8f0;
+            transition: all 0.2s ease;
+        }
+
+
+        .stat-number {
+            font-size: 28px;
+            font-weight: 800;
+            color: var(--primary-color);
+            line-height: 1;
+            margin-bottom: 6px;
+        }
+
+        .stat-label {
+            font-size: 11px;
+            color: var(--text-light);
+            font-weight: 600;
+        }
+
+        /* Quick Actions */
+        .section-title {
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--text-light);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #e2e8f0;
+        }
+
+        .quick-actions {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-bottom: 24px;
+        }
+
+        .quick-btn {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background: white;
+            border: 1px solid #e2e8f0;
+            border-radius: 14px;
+            padding: 14px 16px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .quick-btn:hover {
+            border-color: var(--primary-color);
+            background: rgba(91, 95, 227, 0.04);
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(91, 95, 227, 0.1);
+        }
+
+        .quick-btn:active {
+            transform: translateY(0);
+        }
+
+        .quick-btn-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            flex-shrink: 0;
+        }
+
+        .quick-btn-icon.blue { background: rgba(59, 130, 246, 0.1); }
+        .quick-btn-icon.purple { background: rgba(139, 92, 246, 0.1); }
+        .quick-btn-icon.green { background: rgba(34, 197, 94, 0.1); }
+        .quick-btn-icon.orange { background: rgba(249, 115, 22, 0.1); }
+
+        .quick-btn-text {
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        /* Menu List */
+        .menu-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+            margin-bottom: 24px;
+        }
+
+        .menu-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 16px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        .menu-item:first-child {
+            border-radius: 12px 12px 0 0;
+        }
+
+        .menu-item:last-child {
+            border-bottom: none;
+            border-radius: 0 0 12px 12px;
+        }
+
+
+        .menu-item-right {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .menu-item-icon {
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            background: #f1f5f9;
+        }
+
+        .menu-item-text {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .menu-item-arrow {
+            font-size: 18px;
+            color: #cbd5e1;
+        }
+
+        [dir="rtl"] .menu-item-arrow {
+            transform: scaleX(-1);
+        }
+
+        .menu-item:hover {
+            background: rgba(91, 95, 227, 0.06);
+        }
+
+        .menu-item:hover .menu-item-arrow {
+            color: var(--primary-color);
+        }
+
+        .menu-item.logout-item:hover {
+            background: rgba(239, 68, 68, 0.06);
+        }
+
+        .menu-item.logout-item .menu-item-text {
+            color: #ef4444;
+        }
+
+        .menu-item.logout-item .menu-item-icon {
+            background: rgba(239, 68, 68, 0.1);
+        }
+
+        @media (max-width: 500px) {
+            .welcome-cover-wrapper {
+                width: calc(100% + 80px);
+                margin: -50px -40px 0;
+                margin-bottom: 16px;
+            }
+            .welcome-section {
+                padding: 100px 20px 0;
+            }
+            .welcome-avatar {
+                width: 80px;
+                height: 80px;
+            }
+            .quick-actions {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating Shapes -->
+    <div class="floating-shape shape-1"></div>
+    <div class="floating-shape shape-2"></div>
+    <div class="floating-shape shape-3"></div>
+
+    <!-- Language Switcher -->
+    <div class="language-switcher">
+        <button onclick="switchLanguage('ar')" id="btn-ar" class="active">العربية</button>
+        <button onclick="switchLanguage('en')" id="btn-en">English</button>
+    </div>
+
+    <div class="container" style="max-width: 100%; padding: 0 20px;">
+        <div class="login-box" style="max-width: 1000px; margin: 0 auto; padding: 50px 40px;">
+            <!-- Cover + Logo -->
+            <div class="welcome-cover-wrapper" id="welcomeCover" onclick="window.location.href='/profile'">
+                <span class="welcome-cover-hint" data-ar="تغيير الغلاف من الملف الشخصي" data-en="Change cover from profile">تغيير الغلاف من الملف الشخصي</span>
+                <div class="welcome-section">
+                    <div class="welcome-avatar" id="welcomeAvatar">👋</div>
+                </div>
+            </div>
+
+            <!-- Shop Name / Username below cover -->
+            <div class="welcome-name-section">
+                <div class="greeting-text" id="greetingText2"></div>
+                <div class="shop-title" id="welcomeShop" style="display: none;"></div>
+                <div class="shop-title" id="welcomeName" style="display: none; font-size: 20px;"></div>
+            </div>
+
+            <!-- Stats -->
+            <div class="stats-row">
+                <div class="stat-card">
+                    <div class="stat-number" id="statClients">-</div>
+                    <div class="stat-label" data-ar="عملاء" data-en="Clients">عملاء</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="statPlaces">-</div>
+                    <div class="stat-label" data-ar="أماكن" data-en="Places">أماكن</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" id="statProducts">-</div>
+                    <div class="stat-label" data-ar="منتجات" data-en="Products">منتجات</div>
+                </div>
+                <div class="stat-card" style="position: relative; cursor: pointer;" onclick="window.location.href='/orders'">
+                    <div class="stat-number" id="statOrders">-</div>
+                    <div class="stat-label" data-ar="طلبات" data-en="Orders">طلبات</div>
+                    <span id="overdueBadge" style="display: none; position: absolute; top: 8px; right: 8px; background: #ef4444; color: white; font-size: 10px; font-weight: 700; padding: 2px 6px; border-radius: 10px; min-width: 18px; text-align: center;"></span>
+                </div>
+            </div>
+
+            <!-- Quick Actions -->
+            <div class="section-title" data-ar="إضافة سريعة" data-en="Quick Actions">إضافة سريعة</div>
+            <div class="quick-actions">
+                <div class="quick-btn" onclick="window.location.href='/add-client'">
+                    <div class="quick-btn-icon blue">👤</div>
+                    <span class="quick-btn-text" data-ar="عميل جديد" data-en="New Client">عميل جديد</span>
+                </div>
+                <div class="quick-btn" onclick="window.location.href='/add-place'">
+                    <div class="quick-btn-icon purple">📍</div>
+                    <span class="quick-btn-text" data-ar="مكان جديد" data-en="New Place">مكان جديد</span>
+                </div>
+                <div class="quick-btn" onclick="window.location.href='/orders'">
+                    <div class="quick-btn-icon orange">📋</div>
+                    <span class="quick-btn-text" data-ar="طلب جديد" data-en="New Order">طلب جديد</span>
+                </div>
+            </div>
+
+            <!-- Menu -->
+            <div class="section-title" data-ar="القائمة" data-en="Menu">القائمة</div>
+            <div class="menu-list">
+                <div class="menu-item" onclick="window.location.href='/clients'">
+                    <div class="menu-item-right">
+                        <div class="menu-item-icon">👥</div>
+                        <span class="menu-item-text" data-ar="العملاء" data-en="Clients">العملاء</span>
+                    </div>
+                    <span class="menu-item-arrow">›</span>
+                </div>
+                <div class="menu-item" onclick="window.location.href='/places'">
+                    <div class="menu-item-right">
+                        <div class="menu-item-icon">📍</div>
+                        <span class="menu-item-text" data-ar="الأماكن" data-en="Places">الأماكن</span>
+                    </div>
+                    <span class="menu-item-arrow">›</span>
+                </div>
+                <div class="menu-item" onclick="window.location.href='/products'">
+                    <div class="menu-item-right">
+                        <div class="menu-item-icon">📦</div>
+                        <span class="menu-item-text" data-ar="المنتجات" data-en="Products">المنتجات</span>
+                    </div>
+                    <span class="menu-item-arrow">›</span>
+                </div>
+                <div class="menu-item" onclick="window.location.href='/orders'" style="position: relative;">
+                    <div class="menu-item-right">
+                        <div class="menu-item-icon">📋</div>
+                        <span class="menu-item-text" data-ar="الطلبات" data-en="Orders">الطلبات</span>
+                    </div>
+                    <div style="display: flex; align-items: center; gap: 8px;">
+                        <span id="menuOverdueBadge" style="display: none; background: #ef4444; color: white; font-size: 10px; font-weight: 700; padding: 2px 8px; border-radius: 10px;"></span>
+                        <span class="menu-item-arrow">›</span>
+                    </div>
+                </div>
+                <div class="menu-item" onclick="window.location.href='/profile'">
+                    <div class="menu-item-right">
+                        <div class="menu-item-icon">⚙️</div>
+                        <span class="menu-item-text" data-ar="الملف الشخصي" data-en="Profile">الملف الشخصي</span>
+                    </div>
+                    <span class="menu-item-arrow">›</span>
+                </div>
+                <div class="menu-item logout-item" onclick="logout()">
+                    <div class="menu-item-right">
+                        <div class="menu-item-icon">🚪</div>
+                        <span class="menu-item-text" data-ar="تسجيل الخروج" data-en="Logout">تسجيل الخروج</span>
+                    </div>
+                    <span class="menu-item-arrow">›</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/js/toast.js"></script>
+    <script src="/js/language.js"></script>
+    <script src="/js/theme.js"></script>
+    <script src="/js/utils.js"></script>
+    <script>
+        const token = localStorage.getItem('token');
+        if (!token) {
+            window.location.href = '/login';
+        }
+
+        // Greeting based on time
+        function getGreeting() {
+            const hour = new Date().getHours();
+            if (hour < 12) return currentLang === 'ar' ? 'صباح الخير' : 'Good Morning';
+            if (hour < 18) return currentLang === 'ar' ? 'مساء الخير' : 'Good Afternoon';
+            return currentLang === 'ar' ? 'مساء الخير' : 'Good Evening';
+        }
+
+        // Load stats
+        async function loadDashboard() {
+            try {
+                const response = await fetch('/api/stats', {
+                    headers: { 'Authorization': `Bearer ${token}` }
+                });
+
+                if (response.ok) {
+                    const data = await response.json();
+                    const stats = data.stats;
+
+                    document.getElementById('greetingText2').textContent = getGreeting();
+                    document.getElementById('statClients').textContent = stats.clients;
+                    document.getElementById('statPlaces').textContent = stats.places;
+                    document.getElementById('statProducts').textContent = stats.products;
+
+                    // Load orders stats
+                    try {
+                        const ordersRes = await fetch('/api/orders/stats/summary', {
+                            headers: { 'Authorization': `Bearer ${token}` }
+                        });
+                        if (ordersRes.ok) {
+                            const ordersData = await ordersRes.json();
+                            const oStats = ordersData.stats;
+                            document.getElementById('statOrders').textContent = oStats.total;
+                            if (oStats.overdue > 0) {
+                                const badge = document.getElementById('overdueBadge');
+                                badge.textContent = oStats.overdue;
+                                badge.style.display = 'block';
+                                const menuBadge = document.getElementById('menuOverdueBadge');
+                                menuBadge.textContent = oStats.overdue + (currentLang === 'ar' ? ' متأخر' : ' overdue');
+                                menuBadge.style.display = 'inline-block';
+                            }
+                        }
+                    } catch (e) { console.error('Error loading orders stats:', e); }
+
+                    // Show shop cover if exists
+                    if (stats.shopCover) {
+                        const coverEl = document.getElementById('welcomeCover');
+                        const img = document.createElement('img');
+                        img.src = stats.shopCover;
+                        img.className = 'cover-img';
+                        coverEl.insertBefore(img, coverEl.firstChild);
+                    }
+
+                    // Show shop logo if exists
+                    if (stats.shopLogo) {
+                        const avatarEl = document.getElementById('welcomeAvatar');
+                        avatarEl.innerHTML = `<img src="${stats.shopLogo}" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;">`;
+                    }
+
+                    // Show shop name (big) or username as fallback
+                    if (stats.shopName) {
+                        const shopEl = document.getElementById('welcomeShop');
+                        shopEl.textContent = stats.shopName;
+                        shopEl.style.display = 'block';
+                    } else {
+                        const nameEl = document.getElementById('welcomeName');
+                        nameEl.textContent = stats.username || (currentLang === 'ar' ? 'مستخدم' : 'User');
+                        nameEl.style.display = 'block';
+                    }
+                }
+            } catch (error) {
+                console.error('Error:', error);
+            }
+        }
+
+        function logout() {
+            localStorage.removeItem('token');
+            toast.success(
+                currentLang === 'ar' ? 'تم تسجيل الخروج بنجاح' : 'Logged out successfully',
+                currentLang === 'ar' ? 'وداعاً' : 'Goodbye'
+            );
+            setTimeout(() => {
+                window.location.href = '/login';
+            }, 1000);
+        }
+
+        document.addEventListener('DOMContentLoaded', loadDashboard);
+    </script>
+</body>
+</html>

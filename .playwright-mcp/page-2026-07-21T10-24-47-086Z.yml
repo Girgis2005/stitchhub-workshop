@@ -1,0 +1,181 @@
+- generic [ref=f11e2]:
+  - generic [ref=f11e3]:
+    - link "Skip to content" [ref=f11e4] [cursor=pointer]:
+      - /url: "#start-of-content"
+    - banner "Global navigation menu" [ref=f11e8]:
+      - generic [ref=f11e9]:
+        - generic [ref=f11e10]:
+          - button "Open menu" [ref=f11e12] [cursor=pointer]
+          - link "Homepage (g then d)" [ref=f11e15] [cursor=pointer]:
+            - /url: /
+        - generic [ref=f11e18]:
+          - navigation "Breadcrumbs" [ref=f11e19]:
+            - list [ref=f11e20]:
+              - listitem [ref=f11e21]:
+                - link "Girgis2005" [ref=f11e22] [cursor=pointer]:
+                  - /url: /Girgis2005
+          - button "Search or jump to…" [ref=f11e26] [cursor=pointer]:
+            - generic [ref=f11e28]:
+              - generic:
+                - text: Type
+                - generic: /
+                - text: to search
+        - generic [ref=f11e29]:
+          - generic [ref=f11e30]:
+            - generic [ref=f11e33]:
+              - link "Chat with Copilot" [ref=f11e35] [cursor=pointer]:
+                - /url: /copilot
+              - button "Open Copilot…" [ref=f11e40] [cursor=pointer]
+            - button "Create new..." [ref=f11e42] [cursor=pointer]
+            - generic [ref=f11e44]:
+              - link "All issues (g then i)" [ref=f11e45] [cursor=pointer]:
+                - /url: /issues
+              - link "All pull requests (g then p)" [ref=f11e49] [cursor=pointer]:
+                - /url: /pulls
+              - link "All repositories" [ref=f11e52] [cursor=pointer]:
+                - /url: /repos
+          - link "You have no unread notifications (g then n)" [ref=f11e55] [cursor=pointer]:
+            - /url: /notifications
+          - button "Open user navigation menu" [ref=f11e59] [cursor=pointer]:
+            - img "User avatar" [ref=f11e60]
+      - heading "User navigation" [level=2] [ref=f11e61]
+      - navigation "User" [ref=f11e62]:
+        - list [ref=f11e63]:
+          - listitem [ref=f11e64]:
+            - link "Overview" [ref=f11e65] [cursor=pointer]:
+              - /url: /Girgis2005
+          - listitem [ref=f11e70]:
+            - link "Repositories (11)" [ref=f11e71] [cursor=pointer]:
+              - /url: /Girgis2005?tab=repositories
+              - generic [ref=f11e75]: Repositories
+              - generic [ref=f11e76]:
+                - generic [ref=f11e77]: "11"
+                - generic [ref=f11e78]: (11)
+          - listitem [ref=f11e79]:
+            - link "Projects" [ref=f11e80] [cursor=pointer]:
+              - /url: /Girgis2005?tab=projects
+          - listitem [ref=f11e85]:
+            - link "Packages" [ref=f11e86] [cursor=pointer]:
+              - /url: /Girgis2005?tab=packages
+          - listitem [ref=f11e91]:
+            - link "Stars (3)" [ref=f11e92] [cursor=pointer]:
+              - /url: /Girgis2005?tab=stars
+              - generic [ref=f11e96]: Stars
+              - generic [ref=f11e97]:
+                - generic [ref=f11e98]: "3"
+                - generic [ref=f11e99]: (3)
+  - main [ref=f11e102]:
+    - generic [ref=f11e104]:
+      - generic [ref=f11e107]:
+        - generic [ref=f11e108]:
+          - generic [ref=f11e109]:
+            - link "Change your avatar" [ref=f11e111] [cursor=pointer]:
+              - /url: https://github.com/account
+            - button [ref=f11e116] [cursor=pointer]
+          - heading "Girgis2005" [level=1] [ref=f11e125]
+        - generic [ref=f11e128]:
+          - button "Edit profile" [ref=f11e130] [cursor=pointer]
+          - generic [ref=f11e132]:
+            - link "0 followers" [ref=f11e133] [cursor=pointer]:
+              - /url: https://github.com/Girgis2005?tab=followers
+            - text: ·
+            - link "1 following" [ref=f11e136] [cursor=pointer]:
+              - /url: https://github.com/Girgis2005?tab=following
+          - list
+      - generic [ref=f11e139]:
+        - generic [ref=f11e141]:
+          - button "Customize your pins" [ref=f11e143] [cursor=pointer]
+          - heading "Popular repositories Loading" [level=2] [ref=f11e146]:
+            - text: Popular repositories
+            - generic: Loading
+            - status
+          - list [ref=f11e148]:
+            - listitem [ref=f11e149]:
+              - generic [ref=f11e151]:
+                - generic [ref=f11e152]:
+                  - link "structure-erp" [ref=f11e154] [cursor=pointer]:
+                    - /url: /Girgis2005/structure-erp
+                  - generic [ref=f11e155]: Public
+                - paragraph [ref=f11e157]: Multi-Tenant SaaS ERP System - Laravel 11 + Bootstrap 5
+                - paragraph [ref=f11e158]:
+                  - generic [ref=f11e159]: Blade
+            - listitem [ref=f11e161]:
+              - generic [ref=f11e163]:
+                - generic [ref=f11e164]:
+                  - link "lu-flow" [ref=f11e166] [cursor=pointer]:
+                    - /url: /Girgis2005/lu-flow
+                  - generic [ref=f11e167]: Public
+                - paragraph [ref=f11e169]: "**Connect colorful dots, beat puzzles, and solve fun flow paths with Lu! 💧**"
+                - paragraph [ref=f11e170]:
+                  - generic [ref=f11e171]: HTML
+            - listitem [ref=f11e173]:
+              - generic [ref=f11e175]:
+                - generic [ref=f11e176]:
+                  - link "smartsip-web" [ref=f11e178] [cursor=pointer]:
+                    - /url: /Girgis2005/smartsip-web
+                  - generic [ref=f11e179]: Public
+                - paragraph [ref=f11e181]: Lu Aqua - Landing page and privacy policy
+                - paragraph [ref=f11e182]:
+                  - generic [ref=f11e183]: HTML
+            - listitem [ref=f11e185]:
+              - generic [ref=f11e187]:
+                - generic [ref=f11e188]:
+                  - link "lu-peek" [ref=f11e190] [cursor=pointer]:
+                    - /url: /Girgis2005/lu-peek
+                  - generic [ref=f11e191]: Public
+                - paragraph [ref=f11e193]: Lu Peek - Kids learning game (letters, numbers, shapes) built with Flutter
+                - paragraph [ref=f11e194]:
+                  - generic [ref=f11e195]: Dart
+            - listitem [ref=f11e197]:
+              - generic [ref=f11e199]:
+                - generic [ref=f11e200]:
+                  - link "girgis2005.github.io" [ref=f11e202] [cursor=pointer]:
+                    - /url: /Girgis2005/girgis2005.github.io
+                  - generic [ref=f11e203]: Public
+                - paragraph [ref=f11e205]
+                - paragraph
+            - listitem [ref=f11e206]:
+              - generic [ref=f11e208]:
+                - generic [ref=f11e209]:
+                  - link "currency-converter" [ref=f11e211] [cursor=pointer]:
+                    - /url: /Girgis2005/currency-converter
+                  - generic [ref=f11e212]: Public
+                - paragraph
+                - paragraph [ref=f11e214]:
+                  - generic [ref=f11e215]: HTML
+        - img "Loading" [ref=f11e221]
+  - contentinfo [ref=f11e224]:
+    - heading "Footer" [level=2] [ref=f11e225]
+    - generic [ref=f11e226]:
+      - generic [ref=f11e227]:
+        - link "GitHub Homepage" [ref=f11e228] [cursor=pointer]:
+          - /url: https://github.com
+        - generic [ref=f11e231]: © 2026 GitHub, Inc.
+      - navigation "Footer" [ref=f11e232]:
+        - heading "Footer navigation" [level=3] [ref=f11e233]
+        - list "Footer navigation" [ref=f11e234]:
+          - listitem [ref=f11e235]:
+            - link "Terms" [ref=f11e236] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/github-terms/github-terms-of-service
+          - listitem [ref=f11e237]:
+            - link "Privacy" [ref=f11e238] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
+          - listitem [ref=f11e239]:
+            - link "Security" [ref=f11e240] [cursor=pointer]:
+              - /url: https://github.com/security
+          - listitem [ref=f11e241]:
+            - link "Status" [ref=f11e242] [cursor=pointer]:
+              - /url: https://www.githubstatus.com/
+          - listitem [ref=f11e243]:
+            - link "Community" [ref=f11e244] [cursor=pointer]:
+              - /url: https://github.community/
+          - listitem [ref=f11e245]:
+            - link "Docs" [ref=f11e246] [cursor=pointer]:
+              - /url: https://docs.github.com/
+          - listitem [ref=f11e247]:
+            - link "Contact" [ref=f11e248] [cursor=pointer]:
+              - /url: https://support.github.com?tags=dotcom-footer
+          - listitem [ref=f11e249]:
+            - button "Manage cookies" [ref=f11e251] [cursor=pointer]
+          - listitem [ref=f11e252]:
+            - button "Do not share my personal information" [ref=f11e254] [cursor=pointer]

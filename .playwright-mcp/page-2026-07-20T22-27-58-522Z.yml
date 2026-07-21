@@ -1,0 +1,148 @@
+- generic [ref=f47e1]:
+  - generic [ref=f47e7]:
+    - banner [ref=f47e8]:
+      - alert [ref=f47e13]:
+        - generic [ref=f47e17]: Enable Developer Data collection and usage to unlock advanced optimization, insights and full product capabilities
+        - generic [ref=f47e19]:
+          - button [ref=f47e216] [cursor=pointer]: Configure Developer Data Settings
+          - button [ref=f47e217] [cursor=pointer]
+      - banner [ref=f47e24]:
+        - generic [ref=f47e25]:
+          - generic [ref=f47e26]:
+            - button [ref=f47e218] [cursor=pointer]
+            - link [ref=f47e30] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789
+            - generic [ref=f47e33]:
+              - separator [ref=f47e34]
+              - button [ref=f47e219] [cursor=pointer]
+          - generic [ref=f47e41]:
+            - button [ref=f47e220] [cursor=pointer]
+            - button [ref=f47e221] [cursor=pointer]
+            - button [ref=f47e222] [cursor=pointer]:
+              - generic [ref=f47e50]:
+                - generic [ref=f47e51]: unity_DE3F97A1DD2BCE849827
+                - generic [ref=f47e52]: GA
+    - main [ref=f47e55]:
+      - generic [ref=f47e57]:
+        - generic [ref=f47e58]:
+          - generic [ref=f47e59]:
+            - button [ref=f47e223] [cursor=pointer]
+            - generic [ref=f47e64]:
+              - generic [ref=f47e65]:
+                - generic [ref=f47e66]: Grow
+                - generic [ref=f47e67]: "|"
+                - generic [ref=f47e68]: Monetization
+              - heading [level=1] [ref=f47e224]: Unity Ads Monetization
+          - button [ref=f47e225] [cursor=pointer]: Get started
+        - generic [ref=f47e73]:
+          - generic [ref=f47e75]:
+            - button [ref=f47e231] [cursor=pointer]
+            - button [ref=f47e232] [cursor=pointer]
+          - tablist [ref=f47e96]:
+            - tab [selected] [ref=f47e233] [cursor=pointer]: OVERVIEW
+            - tab [ref=f47e234] [cursor=pointer]: SUCCESS STORIES
+            - tab [ref=f47e235] [cursor=pointer]: USE WITH
+          - generic [ref=f47e102]:
+            - paragraph [ref=f47e104]: "Maximize your earning opportunities by integrating the Unity Ads network into your mediation setup through Unity LevelPlay or another mediation partner. You can also integrate Unity Ads on its own and use this dashboard for:"
+            - generic [ref=f47e109]:
+              - paragraph [ref=f47e110]: • Using engaging ad formats - select the right ad formats to enhance your players’ experience. Rewarded, interstitial and banner ads are supported.
+              - paragraph [ref=f47e111]: • Creating and managing placements - connect an ad unit to its specific settings and configurations.
+              - paragraph [ref=f47e112]: • Reporting on performance - review revenue, impressions, eCPM, and fill rate data. Filter by date range, time, platform, country, placement and content type.
+              - paragraph [ref=f47e113]: • Controlling ad quality and experiences - protect your brand safety by managing the advertisers and ad content shown in your game.
+          - generic [ref=f47e116]:
+            - heading [level=2] [ref=f47e236]: Resources
+            - link [ref=f47e237] [cursor=pointer]:
+              - /url: https://docs.unity.com/ads/en-us/manual/UnityAdsHome
+              - text: Documentation
+            - link [ref=f47e238] [cursor=pointer]:
+              - /url: https://forum.unity.com/forums/unity-ads-user-acquisition.67/
+              - text: Discussions
+            - link [ref=f47e239] [cursor=pointer]:
+              - /url: https://learn.unity.com/search?k=%5B%22q%3AUnity%20Ads%22%5D
+              - text: Course Work
+            - link [ref=f47e240] [cursor=pointer]:
+              - /url: https://developers.is.com/ironsource-mobile/unity/levelplay-starter-kit/#step-1
+              - text: LevelPlay Guide
+          - generic [ref=f47e146]:
+            - heading [level=2] [ref=f47e241]: SUCCESS STORIES
+            - generic [ref=f47e152]:
+              - generic [ref=f47e154]:
+                - heading [level=3] [ref=f47e242]: Qcplay increases ad ARPDAU with bidding
+                - paragraph [ref=f47e156]: Discover how Qcplay boosted ad ARPDAU 29% for their idle-RPG Super Snail using the Unity Ads bidder.
+                - paragraph [ref=f47e157]:
+                  - link [ref=f47e243] [cursor=pointer]:
+                    - /url: https://unity.com/resources/qcplay
+                    - text: Read the case study
+              - generic [ref=f47e163]:
+                - heading [level=3] [ref=f47e245]: Lihuhu increases ARPDAU by 10% by using the Unity Ads bidder
+                - paragraph [ref=f47e165]: Find out how Lihuhu used the Unity Ads bidder to improve efficiency, save resources and drive revenue growth.
+                - paragraph [ref=f47e166]:
+                  - link [ref=f47e246] [cursor=pointer]:
+                    - /url: https://unity.com/resources/lihuhu-games
+                    - text: Read the case study
+              - generic [ref=f47e172]:
+                - heading [level=3] [ref=f47e248]: Discover how Gametion achieved global reach
+                - paragraph [ref=f47e174]: Gametion used Unity ads to achieve 475 million installs since launch – the most of any Indian game developer to date. Find out how they did it.
+                - paragraph [ref=f47e175]:
+                  - link [ref=f47e249] [cursor=pointer]:
+                    - /url: https://unity.com/case-study/ludoking
+                    - text: Read the case study
+          - generic [ref=f47e180]:
+            - heading [level=2] [ref=f47e251]: USE WITH
+            - list [ref=f47e182]:
+              - listitem [ref=f47e183]:
+                - generic [ref=f47e184]:
+                  - generic [ref=f47e188]:
+                    - generic [ref=f47e189]: Gaming Services
+                    - heading [level=3] [ref=f47e252]: Analytics
+                  - paragraph [ref=f47e193]: Make data driven decisions about your game
+                  - generic [ref=f47e195]:
+                    - link [ref=f47e253] [cursor=pointer]:
+                      - /url: /home/organizations/11270659403789/projects/593a1d94-1074-4786-a05b-b11e6445996f/environments/584620d2-6ca3-434b-a97a-5fa2dc7f9280/analytics/v2/about
+                      - text: Learn more
+                    - link [ref=f47e254] [cursor=pointer]:
+                      - /url: /home/organizations/11270659403789/projects/593a1d94-1074-4786-a05b-b11e6445996f/environments/584620d2-6ca3-434b-a97a-5fa2dc7f9280/analytics/v2/dashboards/game-performance
+                      - text: Launch
+              - listitem [ref=f47e199]:
+                - generic [ref=f47e200]:
+                  - generic [ref=f47e204]:
+                    - generic [ref=f47e205]: Grow
+                    - heading [level=3] [ref=f47e255]: Unity Ads User Acquisition
+                  - paragraph [ref=f47e209]: Acquire new users for your game
+                  - generic [ref=f47e211]:
+                    - link [ref=f47e256] [cursor=pointer]:
+                      - /url: /home/organizations/11270659403789/acquire/about
+                      - text: Learn more
+                    - link [ref=f47e257] [cursor=pointer]:
+                      - /url: /home/organizations/11270659403789/acquire/campaign-sets
+                      - text: Launch
+  - iframe [ref=f47e215]:
+    
+  - dialog [ref=f47e260]:
+    - generic [ref=f47e261]:
+      - generic [ref=f47e263]:
+        - heading "New project" [level=2] [ref=f47e265]
+        - button "close" [ref=f47e266] [cursor=pointer]
+      - generic [ref=f47e269]:
+        - generic [ref=f47e270]: Mediation partner
+        - generic [ref=f47e281]:
+          - img [ref=f47e283]:
+            - generic [ref=f47e285]: "2"
+          - generic [ref=f47e286]: Project info
+        - generic [ref=f47e291]:
+          - img [ref=f47e293]:
+            - generic [ref=f47e295]: "3"
+          - generic [ref=f47e296]: Store ID
+      - generic [ref=f47e406]:
+        - heading "Do you want to use ad settings from an existing project?" [level=4] [ref=f47e408]
+        - radiogroup [ref=f47e410]:
+          - generic [ref=f47e411] [cursor=pointer]:
+            - radio "No, I want to start fresh" [checked] [ref=f47e413]
+            - generic [ref=f47e415]: No, I want to start fresh
+          - generic [ref=f47e416] [cursor=pointer]:
+            - radio "Yes, I want to copy ad settings from an existing project" [ref=f47e418]
+            - generic [ref=f47e420]: Yes, I want to copy ad settings from an existing project
+      - generic [ref=f47e398]:
+        - button "Cancel" [ref=f47e399] [cursor=pointer]
+        - button "Back" [ref=f47e421] [cursor=pointer]
+        - button "Next" [active] [ref=f47e400] [cursor=pointer]

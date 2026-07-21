@@ -1,0 +1,53 @@
+- generic [ref=f193e272]:
+  - link [ref=f193e276] [cursor=pointer]:
+    - /url: /
+  - generic [ref=f193e283]:
+    - generic [ref=f193e284]: English
+    - generic [ref=f193e293]:
+      - heading "Become a Publisher on Pangle!" [level=1] [ref=f193e294]
+      - generic [ref=f193e296]:
+        - textbox [ref=f193e301]:
+          - /placeholder: Email
+          - text: gogy.bairy@gmail.com
+        - textbox [ref=f193e307]:
+          - /placeholder: Password
+        - textbox [ref=f193e313]:
+          - /placeholder: Confirm password
+        - generic [ref=f193e314]:
+          - textbox [ref=f193e320]:
+            - /placeholder: Account name
+            - text: Girgis Adel
+          - textbox [ref=f193e325]:
+            - /placeholder: Company name
+            - text: Lu Games
+          - generic [ref=f193e329]:
+            - combobox [ref=f193e331]
+            - generic "Egypt"
+          - generic [ref=f193e334]:
+            - generic: Games
+            - generic [ref=f193e335]:
+              - combobox [active] [ref=f193e337]
+              - generic "Games"
+        - paragraph [ref=f193e342] [cursor=pointer]:
+          - generic [ref=f193e343]:
+            - text: I agree with
+            - link "Pangle Publisher Agreement" [ref=f193e344]:
+              - /url: https://www.pangleglobal.com/terms/partner-services-agreement-en
+            - text: and
+            - link "Pangle Partner Data Privacy Policy" [ref=f193e345]:
+              - /url: https://www.pangleglobal.com/privacy/partner-en
+        - paragraph [ref=f193e350] [cursor=pointer]:
+          - generic [ref=f193e351]:
+            - text: I agree with
+            - link "TikTok Pangle Publisher Agreement" [ref=f193e352]:
+              - /url: https://www.pangleglobal.com/terms/28147
+            - text: and
+            - link "TikTok Partner Privacy Policy" [ref=f193e353]:
+              - /url: https://www.tiktok.com/legal/page/global/partner-privacy-policy/en
+        - paragraph [ref=f193e362] [cursor=pointer]: Subscribe to emails with news, events, promotions, and updates.
+        - button "Sign Up" [ref=f193e363] [cursor=pointer]
+        - paragraph [ref=f193e366]:
+          - generic [ref=f193e367]:
+            - text: Already have a Pangle account?
+            - link "Log in" [ref=f193e368] [cursor=pointer]:
+              - /url: /media/login

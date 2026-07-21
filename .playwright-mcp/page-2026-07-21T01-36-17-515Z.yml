@@ -1,0 +1,90 @@
+- generic [ref=f6e1]:
+  - generic [ref=f6e7]:
+    - banner [ref=f6e8]:
+      - alert [ref=f6e13]:
+        - generic [ref=f6e17]: Enable Developer Data collection and usage to unlock advanced optimization, insights and full product capabilities
+        - generic [ref=f6e19]:
+          - button [ref=f6e121] [cursor=pointer]: Configure Developer Data Settings
+          - button [ref=f6e122] [cursor=pointer]
+      - banner [ref=f6e24]:
+        - generic [ref=f6e25]:
+          - generic [ref=f6e26]:
+            - button [ref=f6e123] [cursor=pointer]
+            - link [ref=f6e30] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789
+          - generic [ref=f6e33]:
+            - button [ref=f6e124] [cursor=pointer]
+            - button [ref=f6e125] [cursor=pointer]
+            - button [ref=f6e126] [cursor=pointer]:
+              - generic [ref=f6e42]:
+                - generic [ref=f6e43]: unity_DE3F97A1DD2BCE849827
+                - generic [ref=f6e44]: GA
+    - contentinfo [ref=f6e47]:
+      - generic [ref=f6e48]:
+        - generic [ref=f6e50]:
+          - generic [ref=f6e51]:
+            - heading [level=1] [ref=f6e127]: Projects
+            - button [ref=f6e128] [cursor=pointer]: New
+          - generic [ref=f6e56]: unity_DE3F97A1DD2BCE849827
+        - tablist [ref=f6e64]:
+          - tab [selected] [ref=f6e129] [cursor=pointer]: Active (3)
+          - tab [ref=f6e130] [cursor=pointer]: Archived (0)
+        - generic [ref=f6e68]:
+          - generic [ref=f6e70]:
+            - textbox [ref=f6e132]:
+              - /placeholder: Search projects
+            - group
+          - generic [ref=f6e75]:
+            - group [ref=f6e76]:
+              - button [pressed] [ref=f6e133] [cursor=pointer]
+              - button [ref=f6e134] [cursor=pointer]
+            - generic [ref=f6e84]:
+              - combobox [ref=f6e136] [cursor=pointer]: Last created
+              - textbox: createdAt
+              - group
+        - navigation [ref=f6e137]:
+          - list [ref=f6e88]:
+            - link [ref=f6e138] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789/projects/593a1d94-1074-4786-a05b-b11e6445996f
+              - listitem [ref=f6e90]:
+                - button [ref=f6e139]
+                - paragraph [ref=f6e98]: Lu Flow
+            - link [ref=f6e141] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789/projects/af169707-dc66-4e63-8fe1-0c8f576c81ae
+              - listitem [ref=f6e100]:
+                - button [ref=f6e142]
+                - paragraph [ref=f6e108]: Lu Aqua
+            - link [ref=f6e144] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789/projects/100850e9-4cec-412f-a1b4-f7d26a42bb1f
+              - listitem [ref=f6e110]:
+                - button [ref=f6e145]
+                - paragraph [ref=f6e119]: Setup Guide In-Editor Tutorial
+  - iframe [ref=f6e120]:
+    
+  - dialog [ref=f6e176]:
+    - generic [ref=f6e150]:
+      - heading [level=2] [ref=f6e177]: Create project
+      - button [ref=f6e178] [cursor=pointer]
+    - generic [ref=f6e156]:
+      - generic [ref=f6e157]:
+        - generic [ref=f6e158]:
+          - text: Project name
+          - generic [ref=f6e159]: "*"
+        - generic [ref=f6e161]:
+          - textbox [ref=f6e179]: Lu Peek
+          - group
+        - generic [ref=f6e163]:
+          - generic [ref=f6e164]: Will this project be primarily targeted to children as defined by applicable laws?
+          - generic [ref=f6e166]:
+            - combobox [expanded] [ref=f6e180] [cursor=pointer]: "No"
+            - textbox: not_compliant
+            - group
+          - link [ref=f6e181] [cursor=pointer]:
+            - /url: https://docs.unity.com/en-us/grow/ads/privacy/coppa-compliance
+            - text: Learn more about COPPA
+      - generic [ref=f6e172]:
+        - button [ref=f6e182] [cursor=pointer]: Cancel
+        - button [ref=f6e183] [cursor=pointer]: Create
+  - listbox [ref=f6e186]:
+    - option "No" [active] [selected] [ref=f6e187] [cursor=pointer]
+    - option "Yes" [ref=f6e188] [cursor=pointer]

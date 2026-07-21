@@ -1,0 +1,137 @@
+- generic [active] [ref=f59e1]:
+  - generic [ref=f59e2]:
+    - banner [ref=f59e3]:
+      - alert [ref=f59e8]:
+        - generic [ref=f59e12]: Enable Developer Data collection and usage to unlock advanced optimization, insights and full product capabilities
+        - generic [ref=f59e14]:
+          - button "Configure Developer Data Settings" [ref=f59e15] [cursor=pointer]
+          - button "Dismiss" [ref=f59e16] [cursor=pointer]
+      - banner [ref=f59e19]:
+        - generic [ref=f59e20]:
+          - generic [ref=f59e21]:
+            - button "Menu" [ref=f59e22] [cursor=pointer]
+            - link [ref=f59e25] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789
+            - generic [ref=f59e28]:
+              - separator [ref=f59e29]
+              - button "Switch project" [ref=f59e30] [cursor=pointer]:
+                - img "Project icon" [ref=f59e32]
+          - generic [ref=f59e35]:
+            - button "Quick access" [ref=f59e36] [cursor=pointer]
+            - button "Open menu" [ref=f59e39] [cursor=pointer]
+            - button "Open user menu" [ref=f59e43] [cursor=pointer]:
+              - generic [ref=f59e44]:
+                - generic [ref=f59e45]: unity_DE3F97A1DD2BCE849827
+                - generic [ref=f59e46]: GA
+      - complementary
+    - main [ref=f59e49]:
+      - heading "Project Settings" [level=1] [ref=f59e50]
+      - generic [ref=f59e51]:
+        - generic [ref=f59e52]:
+          - generic [ref=f59e53]:
+            - generic [ref=f59e54]: Project info
+            - generic [ref=f59e59]:
+              - generic [ref=f59e60]:
+                - generic [ref=f59e61]: Project name
+                - generic [ref=f59e62]: Lu Flow
+                - button "Copy to clipboard" [ref=f59e65] [cursor=pointer]
+              - generic [ref=f59e68]:
+                - generic [ref=f59e69]: Project ID
+                - generic [ref=f59e70]: 593a1d94-1074-4786-a05b-b11e6445996f
+                - button "Copy to clipboard" [ref=f59e73] [cursor=pointer]
+          - generic [ref=f59e76]:
+            - generic [ref=f59e77]: Game IDs
+            - generic [ref=f59e82]:
+              - generic [ref=f59e83]:
+                - generic [ref=f59e84]: Apple App Store
+                - generic [ref=f59e85]: "6159154"
+                - button "Copy to clipboard" [ref=f59e88] [cursor=pointer]
+              - generic [ref=f59e91]:
+                - generic [ref=f59e92]: Google Play Store
+                - generic [ref=f59e93]: "6159155"
+                - button "Copy to clipboard" [ref=f59e96] [cursor=pointer]
+          - generic [ref=f59e99]:
+            - generic [ref=f59e100]: Store IDs
+            - generic [ref=f59e105]:
+              - generic [ref=f59e106]:
+                - generic [ref=f59e107]: Apple App Store
+                - generic [ref=f59e108]: Not configured
+                - button "Add Store Id" [ref=f59e111] [cursor=pointer]
+              - generic [ref=f59e112]:
+                - generic [ref=f59e113]: Google Play Store
+                - generic [ref=f59e114]: com.luflow.app
+                - generic [ref=f59e122]:
+                  - generic [ref=f59e124]:
+                    - button [disabled]
+                  - button "Copy to clipboard" [ref=f59e125] [cursor=pointer]
+          - generic [ref=f59e128]:
+            - generic [ref=f59e129]: Mediation partner
+            - generic [ref=f59e135]:
+              - generic [ref=f59e136]: Mediation partner
+              - generic [ref=f59e137]: Unity (not mediated)
+              - button "Edit" [ref=f59e140] [cursor=pointer]
+          - generic [ref=f59e143]:
+            - generic [ref=f59e146]:
+              - text: Privacy settings
+              - img "Manage your project’s contextual or personalized ad setting for applicable compliance with child data laws. You may set a single age verification designation for your entire game, or implement user-specific age verification designations for mixed audiences." [ref=f59e147]
+            - generic [ref=f59e150]:
+              - generic [ref=f59e153]:
+                - text: Game-level age designation
+                - img "In accordance with child data laws including but not limited to the Children’s Online Privacy Protection Act (COPPA), we require all products that use Unity Ads to identify whether or not they are directed at children as defined by applicable child data laws." [ref=f59e154]
+              - generic [ref=f59e156]: This app is NOT primarily targeting children as defined by applicable laws.
+              - button "Edit" [ref=f59e160] [cursor=pointer]
+          - generic [ref=f59e163]:
+            - generic [ref=f59e164]: App Store compliance
+            - generic [ref=f59e169]:
+              - generic [ref=f59e170]:
+                - generic [ref=f59e171]: Apple Kids Category
+                - generic [ref=f59e172]: Disabled
+                - button "Edit" [ref=f59e175] [cursor=pointer]
+              - generic [ref=f59e178]:
+                - generic [ref=f59e179]: Google Designed for Families
+                - generic [ref=f59e180]: Disabled
+                - button "Edit" [ref=f59e183] [cursor=pointer]
+          - generic [ref=f59e188]:
+            - generic [ref=f59e189]:
+              - text: SKAdNetwork IDs for Unity Ads SDK 3.5.1 or above
+              - img "Plist keys are needed for buyers of your ad inventory to receive attribution for the networks that serve ads. Not having a full list means you can miss out on revenue." [ref=f59e190]
+            - generic [ref=f59e192]: Please check this list monthly as it might change.
+          - generic [ref=f59e198]:
+            - generic [ref=f59e200]:
+              - generic [ref=f59e201]: Acquire optimization
+              - generic [ref=f59e204]: Your project must be on Ads SDK 3.7.1 and above.
+            - generic [ref=f59e206]:
+              - generic [ref=f59e207]: Google Play Store
+              - generic [ref=f59e208]: Empty
+              - generic "Edit" [ref=f59e211]:
+                - button "Edit" [ref=f59e212] [cursor=pointer]
+          - generic [ref=f59e218]:
+            - text: Ad delivery status
+            - img "You can start and stop ad delivery to your application at any point. Keep in mind that by pausing it you stop your application's monetization." [ref=f59e219]
+          - generic [ref=f59e226]:
+            - generic [ref=f59e229]:
+              - text: Test mode
+              - img "Allows you to force Test Mode regardless of the mode programmatically set on a device. The mode does not affect test devices configured for the organization." [ref=f59e230]
+            - generic [ref=f59e232]:
+              - generic [ref=f59e233]:
+                - generic [ref=f59e234]: Apple App Store
+                - generic [ref=f59e235]: Client test mode not overridden
+                - button "Edit" [ref=f59e238] [cursor=pointer]
+              - generic [ref=f59e241]:
+                - generic [ref=f59e242]: Google Play Store
+                - generic [ref=f59e243]: Client test mode not overridden
+                - button "Edit" [ref=f59e246] [cursor=pointer]
+        - list [ref=f59e251]:
+          - listitem [ref=f59e252]: Project Info
+          - listitem [ref=f59e253]: Game IDs
+          - listitem [ref=f59e254]: Store IDs
+          - listitem [ref=f59e255]: Mediation partner
+          - listitem [ref=f59e256]: Privacy settings
+          - listitem [ref=f59e257]: App Store compliance
+          - listitem [ref=f59e258]: SKAdNetwork IDs
+          - listitem [ref=f59e259]: Acquire optimization
+          - listitem [ref=f59e260]: Ad delivery status
+          - listitem [ref=f59e261]: Test mode
+  - iframe
+  - iframe [ref=f59e262]:
+    

@@ -1,0 +1,527 @@
+- generic [ref=f28e2]:
+  - generic [ref=f28e3]:
+    - link "Skip to content" [ref=f28e4] [cursor=pointer]:
+      - /url: "#start-of-content"
+    - banner "Global navigation menu" [ref=f28e8]:
+      - generic [ref=f28e9]:
+        - generic [ref=f28e10]:
+          - button "Open menu" [ref=f28e12] [cursor=pointer]
+          - link "Homepage (g then d)" [ref=f28e15] [cursor=pointer]:
+            - /url: /
+        - generic [ref=f28e18]:
+          - navigation "Breadcrumbs" [ref=f28e19]:
+            - list [ref=f28e20]:
+              - listitem [ref=f28e21]:
+                - link "Settings" [ref=f28e22] [cursor=pointer]:
+                  - /url: /settings
+          - button "Search or jump to…" [ref=f28e26] [cursor=pointer]:
+            - generic [ref=f28e28]:
+              - generic:
+                - text: Type
+                - generic: /
+                - text: to search
+        - generic [ref=f28e29]:
+          - generic [ref=f28e30]:
+            - generic [ref=f28e33]:
+              - link "Chat with Copilot" [ref=f28e35] [cursor=pointer]:
+                - /url: /copilot
+              - button "Open Copilot…" [ref=f28e40] [cursor=pointer]
+            - button "Create new..." [ref=f28e42] [cursor=pointer]
+            - generic [ref=f28e44]:
+              - link "All issues (g then i)" [ref=f28e45] [cursor=pointer]:
+                - /url: /issues
+              - link "All pull requests (g then p)" [ref=f28e49] [cursor=pointer]:
+                - /url: /pulls
+              - link "All repositories" [ref=f28e52] [cursor=pointer]:
+                - /url: /repos
+          - link "You have no unread notifications (g then n)" [ref=f28e55] [cursor=pointer]:
+            - /url: /notifications
+          - button "Open user navigation menu" [ref=f28e59] [cursor=pointer]:
+            - img "User avatar" [ref=f28e60]
+  - main [ref=f28e63]:
+    - generic [ref=f28e64]:
+      - generic [ref=f28e65]:
+        - generic [ref=f28e66]:
+          - img "@Girgis2005" [ref=f28e67]
+          - generic [ref=f28e68]:
+            - heading "Girgis2005 (Girgis2005) settings" [level=1] [ref=f28e69]:
+              - link "Girgis2005 (Girgis2005)" [ref=f28e70] [cursor=pointer]:
+                - /url: /Girgis2005
+              - generic [ref=f28e71]: settings
+            - paragraph [ref=f28e73]: Your personal account
+        - link "Go to your personal profile" [ref=f28e75] [cursor=pointer]:
+          - /url: /Girgis2005
+      - generic [ref=f28e76]:
+        - navigation "User settings" [ref=f28e80]:
+          - list [ref=f28e82]:
+            - listitem [ref=f28e83]:
+              - link "Public profile" [ref=f28e84] [cursor=pointer]:
+                - /url: /settings/profile
+            - listitem [ref=f28e86]:
+              - link "Account" [ref=f28e87] [cursor=pointer]:
+                - /url: /settings/admin
+            - listitem [ref=f28e89]:
+              - link "Appearance" [ref=f28e90] [cursor=pointer]:
+                - /url: /settings/appearance
+            - listitem [ref=f28e92]:
+              - link "Accessibility" [ref=f28e93] [cursor=pointer]:
+                - /url: /settings/accessibility
+            - listitem [ref=f28e95]:
+              - link "Notifications" [ref=f28e96] [cursor=pointer]:
+                - /url: /settings/notifications
+            - listitem [ref=f28e98]
+            - listitem [ref=f28e99]:
+              - generic [ref=f28e102]:
+                - heading "Access" [level=2] [ref=f28e104]
+                - list "Access" [ref=f28e105]:
+                  - listitem [ref=f28e106]:
+                    - button "Billing and licensing" [ref=f28e107] [cursor=pointer]
+                  - listitem [ref=f28e109]:
+                    - link "Emails" [ref=f28e110] [cursor=pointer]:
+                      - /url: /settings/emails
+                  - listitem [ref=f28e112]:
+                    - link "Password and authentication" [ref=f28e113] [cursor=pointer]:
+                      - /url: /settings/security
+                  - listitem [ref=f28e115]:
+                    - link "Sessions" [ref=f28e116] [cursor=pointer]:
+                      - /url: /settings/sessions
+                  - listitem [ref=f28e118]:
+                    - link "SSH and GPG keys" [ref=f28e119] [cursor=pointer]:
+                      - /url: /settings/keys
+                  - listitem [ref=f28e121]:
+                    - link "Credentials" [ref=f28e122] [cursor=pointer]:
+                      - /url: /settings/credentials
+                  - listitem [ref=f28e124]:
+                    - link "Organizations" [ref=f28e125] [cursor=pointer]:
+                      - /url: /settings/organizations
+                  - listitem [ref=f28e127]:
+                    - link "Enterprises" [ref=f28e128] [cursor=pointer]:
+                      - /url: /settings/enterprises
+                  - listitem [ref=f28e130]:
+                    - button "Moderation" [ref=f28e131] [cursor=pointer]
+            - listitem [ref=f28e133]
+            - listitem [ref=f28e134]:
+              - generic [ref=f28e137]:
+                - heading "Code, planning, and automation" [level=2] [ref=f28e139]
+                - list "Code, planning, and automation" [ref=f28e140]:
+                  - listitem [ref=f28e141]:
+                    - link "Repositories" [ref=f28e142] [cursor=pointer]:
+                      - /url: /settings/repositories
+                  - listitem [ref=f28e144]:
+                    - link "Codespaces" [ref=f28e145] [cursor=pointer]:
+                      - /url: /settings/codespaces
+                  - listitem [ref=f28e147]:
+                    - link "Packages" [ref=f28e148] [cursor=pointer]:
+                      - /url: /settings/packages
+                  - listitem [ref=f28e150]:
+                    - button "Copilot" [ref=f28e151] [cursor=pointer]
+                  - listitem [ref=f28e153]:
+                    - link "Pages" [ref=f28e154] [cursor=pointer]:
+                      - /url: /settings/pages
+                  - listitem [ref=f28e156]:
+                    - link "Saved replies" [ref=f28e157] [cursor=pointer]:
+                      - /url: /settings/replies
+            - listitem [ref=f28e159]
+            - listitem [ref=f28e160]:
+              - generic [ref=f28e163]:
+                - heading "Security" [level=2] [ref=f28e165]
+                - list "Security" [ref=f28e166]:
+                  - listitem [ref=f28e167]:
+                    - link "Code security" [ref=f28e168] [cursor=pointer]:
+                      - /url: /settings/security_analysis
+            - listitem [ref=f28e170]
+            - listitem [ref=f28e171]:
+              - generic [ref=f28e174]:
+                - heading "Integrations" [level=3] [ref=f28e176]
+                - list "Integrations" [ref=f28e177]:
+                  - listitem [ref=f28e178]:
+                    - link "Applications" [ref=f28e179] [cursor=pointer]:
+                      - /url: /settings/installations
+                  - listitem [ref=f28e181]:
+                    - link "Scheduled reminders" [ref=f28e182] [cursor=pointer]:
+                      - /url: /settings/reminders
+            - listitem [ref=f28e184]
+            - listitem [ref=f28e185]:
+              - generic [ref=f28e188]:
+                - heading "Archives" [level=2] [ref=f28e190]
+                - list "Archives" [ref=f28e191]:
+                  - listitem [ref=f28e192]:
+                    - link "Security log" [ref=f28e193] [cursor=pointer]:
+                      - /url: /settings/security-log
+                  - listitem [ref=f28e195]:
+                    - link "Sponsorship log" [ref=f28e196] [cursor=pointer]:
+                      - /url: /settings/sponsors-log
+            - listitem [ref=f28e198]
+            - listitem [ref=f28e199]:
+              - link "Developer settings" [ref=f28e200] [cursor=pointer]:
+                - /url: /settings/apps
+        - generic [ref=f28e205]:
+          - heading "Public profile" [level=2] [ref=f28e207]
+          - generic [ref=f28e208]:
+            - form "Public profile" [ref=f28e211]:
+              - generic [ref=f28e212]:
+                - generic [ref=f28e213]:
+                  - generic [ref=f28e214]: Name
+                  - generic [ref=f28e215]:
+                    - textbox "Name" [ref=f28e216]
+                    - generic [ref=f28e217]: Your name may appear around GitHub where you contribute or are mentioned. You can remove it at any time.
+                - generic [ref=f28e218]:
+                  - generic [ref=f28e219]: Public email
+                  - generic [ref=f28e221]:
+                    - combobox "Public email" [disabled] [ref=f28e222]:
+                      - option "Select a verified email to display" [selected]
+                    - paragraph [ref=f28e223]:
+                      - text: You have set your email address to private. To toggle email privacy, go to
+                      - link "email settings" [ref=f28e224] [cursor=pointer]:
+                        - /url: /settings/emails
+                      - text: and uncheck "Keep my email address private."
+                - generic [ref=f28e225]:
+                  - generic [ref=f28e226]: Bio
+                  - generic [ref=f28e227]:
+                    - textbox "Bio" [ref=f28e229]:
+                      - /placeholder: Tell us a little bit about yourself
+                    - paragraph [ref=f28e230]:
+                      - text: You can
+                      - strong [ref=f28e231]: "@mention"
+                      - text: other users and organizations to link to them.
+                - generic [ref=f28e232]:
+                  - generic [ref=f28e233]: Pronouns
+                  - combobox "Pronouns" [ref=f28e235]:
+                    - option "Don't specify" [selected]
+                    - option "they/them"
+                    - option "she/her"
+                    - option "he/him"
+                    - option "Custom"
+                - generic [ref=f28e236]:
+                  - generic [ref=f28e237]: URL
+                  - textbox "URL" [ref=f28e239]
+                - generic [ref=f28e240]:
+                  - text: Social accounts
+                  - generic [ref=f28e242]:
+                    - img "Social account" [ref=f28e244]
+                    - textbox "Link to social profile 1" [ref=f28e246]
+                  - generic [ref=f28e248]:
+                    - img "Social account" [ref=f28e250]
+                    - textbox "Link to social profile 2" [ref=f28e252]
+                  - generic [ref=f28e254]:
+                    - img "Social account" [ref=f28e256]
+                    - textbox "Link to social profile 3" [ref=f28e258]
+                  - generic [ref=f28e260]:
+                    - img "Social account" [ref=f28e262]
+                    - textbox "Link to social profile 4" [ref=f28e264]
+                - generic [ref=f28e265]:
+                  - generic [ref=f28e266]: Company
+                  - generic [ref=f28e267]:
+                    - textbox "Company" [ref=f28e269]
+                    - paragraph [ref=f28e270]:
+                      - text: You can
+                      - strong [ref=f28e271]: "@mention"
+                      - text: your company’s GitHub organization to link it.
+                - separator [ref=f28e272]
+                - generic [ref=f28e273]:
+                  - generic [ref=f28e274]: Location
+                  - textbox "Location" [ref=f28e276]
+                - generic [ref=f28e277]:
+                  - checkbox "Display current local time" [ref=f28e278]
+                  - text: Display current local time
+                  - paragraph [ref=f28e279]: Other users will see the time difference from their local time.
+                - generic [ref=f28e280]:
+                  - generic [ref=f28e281]: ORCID iD
+                  - generic [ref=f28e282]:
+                    - paragraph [ref=f28e283]:
+                      - text: ORCID provides a persistent identifier - an ORCID iD - that distinguishes you from other researchers. Learn more at
+                      - link "ORCID.org" [ref=f28e284] [cursor=pointer]:
+                        - /url: https://orcid.org
+                      - text: .
+                    - link "Connect your ORCID iD" [ref=f28e285] [cursor=pointer]:
+                      - /url: /settings/orcid_connection/new
+                - paragraph [ref=f28e288]:
+                  - text: All of the fields on this page are optional and can be deleted at any time, and by filling them out, you're giving us consent to share this data wherever your user profile appears. Please see our
+                  - link "privacy statement" [ref=f28e289] [cursor=pointer]:
+                    - /url: https://github.com/site/privacy
+                  - text: to learn more about how we use this information.
+                - paragraph [ref=f28e290]:
+                  - button "Update profile" [ref=f28e291] [cursor=pointer]
+            - generic [ref=f28e295]:
+              - term [ref=f28e296]:
+                - generic [ref=f28e297]: Profile picture
+              - definition [ref=f28e298]:
+                - form "Profile picture"
+                - group [ref=f28e300]:
+                  - button [ref=f28e301] [cursor=pointer]:
+                    - img "@Girgis2005" [ref=f28e302]
+                    - generic [ref=f28e303]: Edit
+          - generic [ref=f28e306]:
+            - heading "Contributions & activity" [level=2] [ref=f28e308]
+            - form "Contributions & activity" [ref=f28e309]:
+              - generic [ref=f28e310]:
+                - checkbox "Make profile private and hide activity" [ref=f28e311]
+                - text: Make profile private and hide activity
+                - generic [ref=f28e312]: Enabling this will hide your contributions and activity from your GitHub profile and from social features like followers, stars, feeds, leaderboards and releases.
+              - generic [ref=f28e313]:
+                - checkbox "Include private contributions on my profile" [ref=f28e314]
+                - text: Include private contributions on my profile
+                - generic [ref=f28e315]:
+                  - text: Your contribution graph, achievements, and activity overview will show your private contributions without revealing any repository or organization information.
+                  - link "Read more about viewing contributions on your profile" [ref=f28e316] [cursor=pointer]:
+                    - /url: https://docs.github.com/account-and-profile/setting-up-and-managing-your-github-profile/managing-contribution-settings-on-your-profile/viewing-contributions-on-your-profile
+                    - text: Read more
+                  - text: .
+              - button "Update preferences" [ref=f28e317] [cursor=pointer]
+          - heading "Profile settings" [level=2] [ref=f28e319]
+          - form "Profile settings" [ref=f28e320]:
+            - generic [ref=f28e321]:
+              - checkbox "Show Achievements on my profile" [checked] [ref=f28e322]
+              - text: Show Achievements on my profile
+              - generic [ref=f28e323]: Your achievements will be shown on your profile.
+            - button "Update preferences" [ref=f28e324] [cursor=pointer]
+          - generic [ref=f28e325]:
+            - heading "GitHub Developer Program" [level=2] [ref=f28e327]
+            - paragraph [ref=f28e329]:
+              - text: Building an application, service, or tool that integrates with GitHub?
+              - link "Join the GitHub Developer Program" [ref=f28e330] [cursor=pointer]:
+                - /url: /developer/register?account=Girgis2005
+              - text: ", or read more about it at our"
+              - link "GitHub developer program" [ref=f28e331] [cursor=pointer]:
+                - /url: https://docs.github.com/get-started/exploring-integrations/github-developer-program
+              - text: .
+            - heading "Jobs profile" [level=2] [ref=f28e333]
+            - form "Jobs profile" [ref=f28e334]:
+              - paragraph [ref=f28e335]:
+                - checkbox "Available for hire" [ref=f28e336]
+                - text: Available for hire
+              - button "Save jobs profile" [ref=f28e337] [cursor=pointer]
+            - heading "Trending settings" [level=2] [ref=f28e339]
+            - form "Trending settings" [ref=f28e340]:
+              - generic [ref=f28e341]:
+                - generic [ref=f28e342]: Preferred spoken language
+                - combobox "Preferred spoken language" [ref=f28e345]:
+                  - option "No Preference" [selected]
+                  - option "Abkhazian"
+                  - option "Afar"
+                  - option "Afrikaans"
+                  - option "Akan"
+                  - option "Albanian"
+                  - option "Amharic"
+                  - option "Arabic"
+                  - option "Aragonese"
+                  - option "Armenian"
+                  - option "Assamese"
+                  - option "Avaric"
+                  - option "Avestan"
+                  - option "Aymara"
+                  - option "Azerbaijani"
+                  - option "Bambara"
+                  - option "Bashkir"
+                  - option "Basque"
+                  - option "Belarusian"
+                  - option "Bengali"
+                  - option "Bihari languages"
+                  - option "Bislama"
+                  - option "Bosnian"
+                  - option "Breton"
+                  - option "Bulgarian"
+                  - option "Burmese"
+                  - option "Catalan, Valencian"
+                  - option "Chamorro"
+                  - option "Chechen"
+                  - option "Chichewa, Chewa, Nyanja"
+                  - option "Chinese"
+                  - option "Chuvash"
+                  - option "Cornish"
+                  - option "Corsican"
+                  - option "Cree"
+                  - option "Croatian"
+                  - option "Czech"
+                  - option "Danish"
+                  - option "Divehi, Dhivehi, Maldivian"
+                  - option "Dutch, Flemish"
+                  - option "Dzongkha"
+                  - option "English"
+                  - option "Esperanto"
+                  - option "Estonian"
+                  - option "Ewe"
+                  - option "Faroese"
+                  - option "Fijian"
+                  - option "Finnish"
+                  - option "French"
+                  - option "Fulah"
+                  - option "Galician"
+                  - option "Georgian"
+                  - option "German"
+                  - option "Greek, Modern"
+                  - option "Guarani"
+                  - option "Gujarati"
+                  - option "Haitian, Haitian Creole"
+                  - option "Hausa"
+                  - option "Hebrew"
+                  - option "Herero"
+                  - option "Hindi"
+                  - option "Hiri Motu"
+                  - option "Hungarian"
+                  - option "Interlingua (International Auxil..."
+                  - option "Indonesian"
+                  - option "Interlingue, Occidental"
+                  - option "Irish"
+                  - option "Igbo"
+                  - option "Inupiaq"
+                  - option "Ido"
+                  - option "Icelandic"
+                  - option "Italian"
+                  - option "Inuktitut"
+                  - option "Japanese"
+                  - option "Javanese"
+                  - option "Kalaallisut, Greenlandic"
+                  - option "Kannada"
+                  - option "Kanuri"
+                  - option "Kashmiri"
+                  - option "Kazakh"
+                  - option "Central Khmer"
+                  - option "Kikuyu, Gikuyu"
+                  - option "Kinyarwanda"
+                  - option "Kirghiz, Kyrgyz"
+                  - option "Komi"
+                  - option "Kongo"
+                  - option "Korean"
+                  - option "Kurdish"
+                  - option "Kuanyama, Kwanyama"
+                  - option "Latin"
+                  - option "Luxembourgish, Letzeburgesch"
+                  - option "Ganda"
+                  - option "Limburgan, Limburger, Limburgish"
+                  - option "Lingala"
+                  - option "Lao"
+                  - option "Lithuanian"
+                  - option "Luba-Katanga"
+                  - option "Latvian"
+                  - option "Manx"
+                  - option "Macedonian"
+                  - option "Malagasy"
+                  - option "Malay"
+                  - option "Malayalam"
+                  - option "Maltese"
+                  - option "Maori"
+                  - option "Marathi"
+                  - option "Marshallese"
+                  - option "Mongolian"
+                  - option "Nauru"
+                  - option "Navajo, Navaho"
+                  - option "North Ndebele"
+                  - option "Nepali"
+                  - option "Ndonga"
+                  - option "Norwegian Bokmål"
+                  - option "Norwegian Nynorsk"
+                  - option "Norwegian"
+                  - option "Sichuan Yi, Nuosu"
+                  - option "South Ndebele"
+                  - option "Occitan"
+                  - option "Ojibwa"
+                  - option "Church Slavic, Old Slavonic, Chu..."
+                  - option "Oromo"
+                  - option "Oriya"
+                  - option "Ossetian, Ossetic"
+                  - option "Punjabi, Panjabi"
+                  - option "Pali"
+                  - option "Persian"
+                  - option "Polish"
+                  - option "Pashto, Pushto"
+                  - option "Portuguese"
+                  - option "Quechua"
+                  - option "Romansh"
+                  - option "Rundi"
+                  - option "Romanian, Moldavian, Moldovan"
+                  - option "Russian"
+                  - option "Sanskrit"
+                  - option "Sardinian"
+                  - option "Sindhi"
+                  - option "Northern Sami"
+                  - option "Samoan"
+                  - option "Sango"
+                  - option "Serbian"
+                  - option "Gaelic, Scottish Gaelic"
+                  - option "Shona"
+                  - option "Sinhala, Sinhalese"
+                  - option "Slovak"
+                  - option "Slovenian"
+                  - option "Somali"
+                  - option "Southern Sotho"
+                  - option "Spanish, Castilian"
+                  - option "Sundanese"
+                  - option "Swahili"
+                  - option "Swati"
+                  - option "Swedish"
+                  - option "Tamil"
+                  - option "Telugu"
+                  - option "Tajik"
+                  - option "Thai"
+                  - option "Tigrinya"
+                  - option "Tibetan"
+                  - option "Turkmen"
+                  - option "Tagalog"
+                  - option "Tswana"
+                  - option "Tonga (Tonga Islands)"
+                  - option "Turkish"
+                  - option "Tsonga"
+                  - option "Tatar"
+                  - option "Twi"
+                  - option "Tahitian"
+                  - option "Uighur, Uyghur"
+                  - option "Ukrainian"
+                  - option "Urdu"
+                  - option "Uzbek"
+                  - option "Venda"
+                  - option "Vietnamese"
+                  - option "Volapük"
+                  - option "Walloon"
+                  - option "Welsh"
+                  - option "Wolof"
+                  - option "Western Frisian"
+                  - option "Xhosa"
+                  - option "Yiddish"
+                  - option "Yoruba"
+                  - option "Zhuang, Chuang"
+                  - option "Zulu"
+              - paragraph [ref=f28e346]:
+                - text: We'll use this language preference to filter the trending repository lists on
+                - link "Explore" [ref=f28e347] [cursor=pointer]:
+                  - /url: /explore
+                - text: our
+                - link "Trending Repositories" [ref=f28e348] [cursor=pointer]:
+                  - /url: /trending
+                - text: page.
+              - button "Save Trending settings" [ref=f28e349] [cursor=pointer]
+  - contentinfo [ref=f28e350]:
+    - heading "Footer" [level=2] [ref=f28e351]
+    - generic [ref=f28e352]:
+      - generic [ref=f28e353]:
+        - link "GitHub Homepage" [ref=f28e354] [cursor=pointer]:
+          - /url: https://github.com
+        - generic [ref=f28e357]: © 2026 GitHub, Inc.
+      - navigation "Footer" [ref=f28e358]:
+        - heading "Footer navigation" [level=3] [ref=f28e359]
+        - list "Footer navigation" [ref=f28e360]:
+          - listitem [ref=f28e361]:
+            - link "Terms" [ref=f28e362] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/github-terms/github-terms-of-service
+          - listitem [ref=f28e363]:
+            - link "Privacy" [ref=f28e364] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
+          - listitem [ref=f28e365]:
+            - link "Security" [ref=f28e366] [cursor=pointer]:
+              - /url: https://github.com/security
+          - listitem [ref=f28e367]:
+            - link "Status" [ref=f28e368] [cursor=pointer]:
+              - /url: https://www.githubstatus.com/
+          - listitem [ref=f28e369]:
+            - link "Community" [ref=f28e370] [cursor=pointer]:
+              - /url: https://github.community/
+          - listitem [ref=f28e371]:
+            - link "Docs" [ref=f28e372] [cursor=pointer]:
+              - /url: https://docs.github.com/
+          - listitem [ref=f28e373]:
+            - link "Contact" [ref=f28e374] [cursor=pointer]:
+              - /url: https://support.github.com?tags=dotcom-footer
+          - listitem [ref=f28e375]:
+            - button "Manage cookies" [ref=f28e377] [cursor=pointer]
+          - listitem [ref=f28e378]:
+            - button "Do not share my personal information" [ref=f28e380] [cursor=pointer]

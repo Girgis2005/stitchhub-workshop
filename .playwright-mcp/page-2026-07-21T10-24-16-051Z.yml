@@ -1,0 +1,332 @@
+- generic [active] [ref=f22e1]:
+  - generic:
+    - generic:
+      - progressbar
+      - generic: Loading Google Play Console
+  - generic [ref=f22e3]:
+    - banner [ref=f22e4]:
+      - generic [ref=f22e6]:
+        - link [ref=f22e7] [cursor=pointer]:
+          - /url: /console/u/0/developers/9012274585951257870/app-list
+          - button "Google Play Console logo" [ref=f22e8]
+        - generic [ref=f22e9]:
+          - button "Unread notifications Open notification center" [ref=f22e15]:
+            - img [ref=f22e19]: notifications_unread
+            - generic [ref=f22e20]: Unread notifications
+          - button [ref=f22e26] [cursor=pointer]:
+            - img "Switch developer accounts" [ref=f22e28]
+    - navigation [ref=f22e34]:
+      - list [ref=f22e35]:
+        - listitem "Home" [ref=f22e38]:
+          - button "Home" [ref=f22e39] [cursor=pointer]:
+            - img [ref=f22e42]: features
+        - listitem "Policy status" [ref=f22e46]:
+          - button "Policy status" [ref=f22e47] [cursor=pointer]:
+            - img [ref=f22e50]: android_security_privacy_safe
+        - listitem "Users and permissions" [ref=f22e54]:
+          - button "Users and permissions" [ref=f22e55] [cursor=pointer]:
+            - img [ref=f22e58]: user_attributes
+        - listitem "Order management" [ref=f22e62]:
+          - button "Order management" [ref=f22e63] [cursor=pointer]:
+            - img [ref=f22e66]: credit_card
+        - listitem "Download reports" [ref=f22e70]:
+          - button "Download reports" [ref=f22e71] [cursor=pointer]:
+            - img [ref=f22e73]: arrow_right
+            - img [ref=f22e76]: download
+        - listitem "Developer account" [ref=f22e80]:
+          - button "Developer account" [ref=f22e81] [cursor=pointer]:
+            - img [ref=f22e84]: badge
+        - listitem "Activity log" [ref=f22e88]:
+          - button "Activity log" [ref=f22e89] [cursor=pointer]:
+            - img [ref=f22e92]: description
+        - listitem "Settings" [ref=f22e96]:
+          - button "Settings" [ref=f22e97] [cursor=pointer]:
+            - img [ref=f22e100]: settings
+        - listitem "Help" [ref=f22e104]:
+          - button "Help" [ref=f22e105] [cursor=pointer]:
+            - img [ref=f22e108]: contact_support
+        - listitem "Android developer verification" [ref=f22e112]:
+          - button "Android developer verification" [ref=f22e113] [cursor=pointer]:
+            - img [ref=f22e116]: app_promotion
+    - generic [ref=f22e119]:
+      - generic [ref=f22e126]:
+        - generic [ref=f22e135]:
+          - heading "Lu Games Cy" [level=1] [ref=f22e141]
+          - generic [ref=f22e148]:
+            - generic [ref=f22e149]: Personal account
+            - img [ref=f22e151]: brightness_1
+            - generic [ref=f22e152]: "Account ID: 9012274585951257870"
+        - generic [ref=f22e157]:
+          - generic [ref=f22e161]:
+            - generic [ref=f22e162]:
+              - heading "Pinned apps" [level=2] [ref=f22e166]
+              - button "More information about \"Pinned apps\"" [ref=f22e169] [cursor=pointer]:
+                - img [ref=f22e170]: help
+            - generic [ref=f22e172]:
+              - button "Manage pinned apps" [ref=f22e173]:
+                - img [ref=f22e177]: keep
+              - 'button "Hide content: Pinned apps" [expanded] [ref=f22e179]':
+                - generic [ref=f22e182]: Hide
+                - img [ref=f22e184]: expand_less
+          - generic [ref=f22e185]:
+            - generic [ref=f22e186]:
+              - generic [ref=f22e191]:
+                - button [ref=f22e193] [cursor=pointer]
+                - generic [ref=f22e194]:
+                  - generic [ref=f22e195]:
+                    - button [ref=f22e198] [cursor=pointer]:
+                      - heading "Lu Flow" [level=3] [ref=f22e199]
+                    - link "View Lu Flow" [ref=f22e203] [cursor=pointer]:
+                      - /url: /console/u/0/developers/9012274585951257870/app/4975823509112774929/app-dashboard
+                      - generic [ref=f22e206]: View app
+                      - img [ref=f22e208]: arrow_right_alt
+                  - generic [ref=f22e210]:
+                    - generic [ref=f22e211]: com.luflow.app
+                    - img [ref=f22e213]: brightness_1
+                    - generic [ref=f22e214]: Last updated Jun 16, 2026
+                    - img [ref=f22e216]: brightness_1
+                    - generic [ref=f22e217]: Production
+              - generic [ref=f22e218]:
+                - generic [ref=f22e221]:
+                  - button "Installed audience" [ref=f22e225]
+                  - generic [ref=f22e226]:
+                    - generic [ref=f22e227]: "22"
+                    - generic [ref=f22e229]:
+                      - generic [ref=f22e230]:
+                        - img [ref=f22e232]: arrow_left_alt
+                        - generic [ref=f22e233]: "-26.7%"
+                      - generic [ref=f22e234]: vs. previous 30 days
+                - generic [ref=f22e237]:
+                  - button "User acquisition" [ref=f22e241]
+                  - generic [ref=f22e242]:
+                    - generic [ref=f22e243]: "6"
+                    - generic [ref=f22e245]:
+                      - generic [ref=f22e246]:
+                        - img [ref=f22e248]: arrow_left_alt
+                        - generic [ref=f22e249]: "-84.6%"
+                      - generic [ref=f22e250]: vs. previous 30 days
+                - generic [ref=f22e253]:
+                  - button "Google Play rating" [ref=f22e257]
+                  - generic [ref=f22e259]:
+                    - generic [ref=f22e260]: "5.000"
+                    - img [ref=f22e263]: star
+                - generic [ref=f22e266]:
+                  - button "Gross revenue" [ref=f22e270]
+                  - generic [ref=f22e271]:
+                    - generic [ref=f22e272]: "-"
+                    - generic [ref=f22e274]: vs. previous 30 days
+            - generic [ref=f22e276]:
+              - generic [ref=f22e281]:
+                - button [ref=f22e283] [cursor=pointer]
+                - generic [ref=f22e284]:
+                  - generic [ref=f22e285]:
+                    - button [ref=f22e288] [cursor=pointer]:
+                      - heading "Lu Aqua" [level=3] [ref=f22e289]
+                    - link "View Lu Aqua" [ref=f22e293] [cursor=pointer]:
+                      - /url: /console/u/0/developers/9012274585951257870/app/4975304212381482457/app-dashboard
+                      - generic [ref=f22e296]: View app
+                      - img [ref=f22e298]: arrow_right_alt
+                  - generic [ref=f22e300]:
+                    - generic [ref=f22e301]: com.smartsip.smartsip
+                    - img [ref=f22e303]: brightness_1
+                    - generic [ref=f22e304]: Last updated Jun 19, 2026
+                    - img [ref=f22e306]: brightness_1
+                    - generic [ref=f22e307]: Production
+              - generic [ref=f22e308]:
+                - generic [ref=f22e311]:
+                  - button "Installed audience" [ref=f22e315]
+                  - generic [ref=f22e316]:
+                    - generic [ref=f22e317]: "9"
+                    - generic [ref=f22e319]:
+                      - generic [ref=f22e320]:
+                        - img [ref=f22e322]: arrow_right_alt
+                        - generic [ref=f22e323]: 28.6%
+                      - generic [ref=f22e324]: vs. previous 30 days
+                - generic [ref=f22e327]:
+                  - button "User acquisition" [ref=f22e331]
+                  - generic [ref=f22e332]:
+                    - generic [ref=f22e333]: "25"
+                    - generic [ref=f22e335]:
+                      - generic [ref=f22e336]:
+                        - img [ref=f22e338]: arrow_right_alt
+                        - generic [ref=f22e339]: 150.0%
+                      - generic [ref=f22e340]: vs. previous 30 days
+                - generic [ref=f22e343]:
+                  - button "Google Play rating" [ref=f22e347]
+                  - generic [ref=f22e349]:
+                    - generic [ref=f22e350]: "5.000"
+                    - img [ref=f22e353]: star
+                - generic [ref=f22e356]:
+                  - button "Gross revenue" [ref=f22e360]
+                  - generic [ref=f22e361]:
+                    - generic [ref=f22e362]: "-"
+                    - generic [ref=f22e364]: vs. previous 30 days
+            - generic [ref=f22e366]:
+              - generic [ref=f22e371]:
+                - button [ref=f22e373] [cursor=pointer]
+                - generic [ref=f22e374]:
+                  - generic [ref=f22e375]:
+                    - button [ref=f22e378] [cursor=pointer]:
+                      - heading "Lu Peek - Kids Learn ABC" [level=3] [ref=f22e379]
+                    - link "View Lu Peek - Kids Learn ABC" [ref=f22e383] [cursor=pointer]:
+                      - /url: /console/u/0/developers/9012274585951257870/app/4974382738718264285/app-dashboard
+                      - generic [ref=f22e386]: View app
+                      - img [ref=f22e388]: arrow_right_alt
+                  - generic [ref=f22e390]:
+                    - generic [ref=f22e391]: com.lupeek.app
+                    - img [ref=f22e393]: brightness_1
+                    - generic [ref=f22e394]: Last updated Jun 16, 2026
+                    - img [ref=f22e396]: brightness_1
+                    - generic [ref=f22e397]: Production
+              - generic [ref=f22e398]:
+                - generic [ref=f22e401]:
+                  - button "Installed audience" [ref=f22e405]
+                  - generic [ref=f22e406]:
+                    - generic [ref=f22e407]: "8"
+                    - generic [ref=f22e409]:
+                      - generic [ref=f22e410]:
+                        - img [ref=f22e412]: arrow_left_alt
+                        - generic [ref=f22e413]: "-11.1%"
+                      - generic [ref=f22e414]: vs. previous 30 days
+                - generic [ref=f22e417]:
+                  - button "User acquisition" [ref=f22e421]
+                  - generic [ref=f22e422]:
+                    - generic [ref=f22e423]: "5"
+                    - generic [ref=f22e425]:
+                      - generic [ref=f22e426]:
+                        - img [ref=f22e428]: arrow_left_alt
+                        - generic [ref=f22e429]: "-58.3%"
+                      - generic [ref=f22e430]: vs. previous 30 days
+                - generic [ref=f22e433]:
+                  - button "Google Play rating" [ref=f22e437]
+                  - generic [ref=f22e438]: "-"
+                - generic [ref=f22e446]:
+                  - button "Gross revenue" [ref=f22e450]
+                  - generic [ref=f22e451]: "-"
+        - generic [ref=f22e455]:
+          - generic [ref=f22e459]:
+            - heading "3 apps" [level=2] [ref=f22e464]
+            - link "Create app" [ref=f22e470] [cursor=pointer]:
+              - /url: /console/u/0/developers/9012274585951257870/create-new-app
+          - generic [ref=f22e474]:
+            - generic [ref=f22e475]:
+              - generic [ref=f22e478]:
+                - generic [ref=f22e479]: Filter by
+                - button "Filter by All" [ref=f22e482] [cursor=pointer]:
+                  - generic [ref=f22e483]: All
+                  - img [ref=f22e487]: arrow_drop_down
+              - generic [ref=f22e491]:
+                - search "Search by app or package name":
+                  - generic [ref=f22e493]:
+                    - generic:
+                      - img: search
+                    - generic: Search by app or package name
+                    - textbox "Search by app or package name" [ref=f22e494]
+            - generic [ref=f22e499]:
+              - grid "All apps" [ref=f22e504]:
+                - row [ref=f22e505]:
+                  - columnheader "App" [ref=f22e506] [cursor=pointer]
+                  - columnheader "Installed audience" [ref=f22e507] [cursor=pointer]:
+                    - text: Installed audience
+                    - img [ref=f22e509]: help_outline
+                  - columnheader "App status" [ref=f22e510] [cursor=pointer]
+                  - columnheader "Update status" [ref=f22e511] [cursor=pointer]
+                  - columnheader "Last updated" [ref=f22e512] [cursor=pointer]
+                  - cell [ref=f22e513]
+                  - cell [ref=f22e514]
+                  - cell [ref=f22e515]
+                - row [ref=f22e516]:
+                  - gridcell "Lu Aqua com.smartsip.smartsip" [ref=f22e517]:
+                    - generic [ref=f22e524]:
+                      - generic [ref=f22e525]: Lu Aqua
+                      - generic [ref=f22e528]: com.smartsip.smartsip
+                  - gridcell "9" [ref=f22e532]
+                  - gridcell "Production" [ref=f22e537]
+                  - gridcell [ref=f22e542]
+                  - gridcell "Jun 19, 2026" [ref=f22e543]
+                  - gridcell [ref=f22e545]
+                  - gridcell [ref=f22e546]:
+                    - button "Unpin Lu Aqua" [ref=f22e548] [cursor=pointer]:
+                      - img [ref=f22e552]: keep
+                  - gridcell [ref=f22e553]:
+                    - link "View Lu Aqua" [ref=f22e555] [cursor=pointer]:
+                      - /url: /console/u/0/developers/9012274585951257870/app/4975304212381482457/app-dashboard
+                      - generic [ref=f22e558]: View app
+                      - img [ref=f22e560]: arrow_right_alt
+                - row [ref=f22e561]:
+                  - gridcell "Lu Flow com.luflow.app" [ref=f22e562]:
+                    - generic [ref=f22e569]:
+                      - generic [ref=f22e570]: Lu Flow
+                      - generic [ref=f22e573]: com.luflow.app
+                  - gridcell "22" [ref=f22e577]
+                  - gridcell "Production" [ref=f22e582]
+                  - gridcell [ref=f22e587]
+                  - gridcell "Jun 16, 2026" [ref=f22e588]
+                  - gridcell [ref=f22e590]
+                  - gridcell [ref=f22e591]:
+                    - button "Unpin Lu Flow" [ref=f22e593] [cursor=pointer]:
+                      - img [ref=f22e597]: keep
+                  - gridcell [ref=f22e598]:
+                    - link "View Lu Flow" [ref=f22e600] [cursor=pointer]:
+                      - /url: /console/u/0/developers/9012274585951257870/app/4975823509112774929/app-dashboard
+                      - generic [ref=f22e603]: View app
+                      - img [ref=f22e605]: arrow_right_alt
+                - row [ref=f22e606]:
+                  - gridcell "Lu Peek - Kids Learn ABC com.lupeek.app" [ref=f22e607]:
+                    - generic [ref=f22e614]:
+                      - generic [ref=f22e615]: Lu Peek - Kids Learn ABC
+                      - generic [ref=f22e618]: com.lupeek.app
+                  - gridcell "8" [ref=f22e622]
+                  - gridcell "Production" [ref=f22e627]
+                  - gridcell [ref=f22e632]
+                  - gridcell "Jun 16, 2026" [ref=f22e633]
+                  - gridcell [ref=f22e635]
+                  - gridcell [ref=f22e636]:
+                    - button "Unpin Lu Peek - Kids Learn ABC" [ref=f22e638] [cursor=pointer]:
+                      - img [ref=f22e642]: keep
+                  - gridcell [ref=f22e643]:
+                    - link "View Lu Peek - Kids Learn ABC" [ref=f22e645] [cursor=pointer]:
+                      - /url: /console/u/0/developers/9012274585951257870/app/4974382738718264285/app-dashboard
+                      - generic [ref=f22e648]: View app
+                      - img [ref=f22e650]: arrow_right_alt
+              - generic [ref=f22e653]:
+                - generic [ref=f22e654]:
+                  - generic [ref=f22e655]: "Show rows:"
+                  - 'button "Show rows: 10 selected." [ref=f22e658] [cursor=pointer]':
+                    - generic [ref=f22e659]: "10"
+                    - img [ref=f22e661]: arrow_drop_down
+                - generic [ref=f22e662]:
+                  - generic [ref=f22e663]: 1 - 3 of 3
+                  - generic [ref=f22e665]:
+                    - button "Go to the first page" [disabled] [ref=f22e666]:
+                      - generic:
+                        - generic:
+                          - img: first_page
+                    - button "Go to the previous page" [disabled] [ref=f22e667]:
+                      - generic:
+                        - generic:
+                          - img: chevron_left
+                    - button "Go to the next page" [disabled] [ref=f22e668]:
+                      - generic:
+                        - generic:
+                          - img: chevron_right
+                    - button "Go to the last page" [disabled] [ref=f22e669]:
+                      - generic:
+                        - generic:
+                          - img: last_page
+      - generic [ref=f22e674]:
+        - generic [ref=f22e675]:
+          - link "Product updates" [ref=f22e676] [cursor=pointer]:
+            - /url: https://play.google.com/console/about/whats-new/
+          - link "Status dashboard" [ref=f22e677] [cursor=pointer]:
+            - /url: https://status.play.google.com/
+          - link "Help" [ref=f22e678] [cursor=pointer]:
+            - /url: /console/u/0/developers/9012274585951257870/help-and-support
+        - generic [ref=f22e679]:
+          - generic [ref=f22e680]: © 2026 Google
+          - link "Privacy" [ref=f22e681] [cursor=pointer]:
+            - /url: https://www.google.com/policies/privacy/
+          - link "Developer Distribution Agreement" [ref=f22e682] [cursor=pointer]:
+            - /url: https://play.google.com/about/developer-distribution-agreement.html
+          - link "Terms of Service" [ref=f22e683] [cursor=pointer]:
+            - /url: https://play.google.com/about/console/terms-of-service/

@@ -1,0 +1,10 @@
+{
+  "_comment": "Placeholder. Create a Firebase project, add an Android app, and download the real google-services.json into this directory. Only Cloud Messaging (push notifications) is used.",
+  "project_info": {
+    "project_number": "000000000000",
+    "project_id": "your-firebase-project-id",
+    "storage_bucket": "your-firebase-project-id.appspot.com"
+  },
+  "client": [],
+  "configuration_version": "1"
+}

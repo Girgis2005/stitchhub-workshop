@@ -1,0 +1,20 @@
+- generic [active] [ref=f2e1]:
+  - generic [ref=f2e5]:
+    - generic [ref=f2e7]:
+      - generic [ref=f2e9]:
+        - generic [ref=f2e10]: Increased product functionality
+        - generic [ref=f2e17]: Pangle's update is here, check out our new features!
+        - generic [ref=f2e24]: Improved design and messaging
+        - generic [ref=f2e31]: Simplified and accessible layout
+        - generic [ref=f2e38]: Increased product functionality
+        - generic [ref=f2e45]: Pangle's update is here, check out our new features!
+        - generic [ref=f2e52]: Improved design and messaging
+        - generic [ref=f2e59]: Simplified and accessible layout
+        - generic [ref=f2e66]: Increased product functionality
+      - list [ref=f2e73]:
+        - listitem [ref=f2e74] [cursor=pointer]
+        - listitem [ref=f2e76] [cursor=pointer]
+        - listitem [ref=f2e78] [cursor=pointer]
+        - listitem [ref=f2e80] [cursor=pointer]
+    - button "Get Started" [ref=f2e84] [cursor=pointer]
+  - generic: Loading

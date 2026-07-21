@@ -1,0 +1,32 @@
+- generic [active] [ref=f53e1]:
+  - generic [ref=f53e2]:
+    - banner [ref=f53e3]:
+      - alert [ref=f53e8]:
+        - generic [ref=f53e12]: Enable Developer Data collection and usage to unlock advanced optimization, insights and full product capabilities
+        - generic [ref=f53e14]:
+          - button "Configure Developer Data Settings" [ref=f53e15] [cursor=pointer]
+          - button "Dismiss" [ref=f53e16] [cursor=pointer]
+      - banner [ref=f53e19]:
+        - generic [ref=f53e20]:
+          - generic [ref=f53e21]:
+            - button "Menu" [ref=f53e22] [cursor=pointer]
+            - link [ref=f53e25] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789
+            - generic [ref=f53e28]:
+              - separator [ref=f53e29]
+              - button "Switch project" [ref=f53e30] [cursor=pointer]:
+                - img "Project icon" [ref=f53e32]
+          - generic [ref=f53e35]:
+            - button "Quick access" [ref=f53e36] [cursor=pointer]
+            - button "Open menu" [ref=f53e39] [cursor=pointer]
+            - button "Open user menu" [ref=f53e43] [cursor=pointer]:
+              - generic [ref=f53e44]:
+                - generic [ref=f53e45]: unity_DE3F97A1DD2BCE849827
+                - generic [ref=f53e46]: GA
+      - complementary
+    - generic [ref=f53e48]:
+      - progressbar [ref=f53e50]
+      - main [ref=f53e52]
+  - iframe
+  - iframe [ref=f53e53]:
+    

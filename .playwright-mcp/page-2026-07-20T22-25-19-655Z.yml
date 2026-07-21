@@ -1,0 +1,32 @@
+- generic [active] [ref=f35e1]:
+  - generic [ref=f35e2]:
+    - banner [ref=f35e3]:
+      - alert [ref=f35e8]:
+        - generic [ref=f35e12]: Enable Developer Data collection and usage to unlock advanced optimization, insights and full product capabilities
+        - generic [ref=f35e14]:
+          - button "Configure Developer Data Settings" [ref=f35e15] [cursor=pointer]
+          - button "Dismiss" [ref=f35e16] [cursor=pointer]
+      - banner [ref=f35e19]:
+        - generic [ref=f35e20]:
+          - generic [ref=f35e21]:
+            - button "Menu" [ref=f35e22] [cursor=pointer]
+            - link [ref=f35e25] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789
+            - generic [ref=f35e28]:
+              - separator [ref=f35e29]
+              - button "Switch project" [ref=f35e30] [cursor=pointer]
+          - generic [ref=f35e36]:
+            - button "Quick access" [ref=f35e37] [cursor=pointer]
+            - button "Open menu" [ref=f35e40] [cursor=pointer]
+            - button "Open user menu" [ref=f35e44] [cursor=pointer]:
+              - generic [ref=f35e45]:
+                - generic [ref=f35e46]: unity_DE3F97A1DD2BCE849827
+                - generic [ref=f35e47]: GA
+      - complementary
+    - generic [ref=f35e52]:
+      - paragraph [ref=f35e57]: Page not found
+      - paragraph [ref=f35e58]: The page you're looking for has been moved or doesn't exist
+      - button "Take me home" [ref=f35e60] [cursor=pointer]
+  - iframe
+  - iframe [ref=f35e61]:
+    

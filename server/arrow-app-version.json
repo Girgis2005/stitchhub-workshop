@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "build": 1,
+  "forceUpdate": false,
+  "downloadUrl": "/api/download-arrow-apk/arrow_escape.apk",
+  "changelog_en": "Initial release",
+  "changelog_ar": "الإصدار الأول"
+}

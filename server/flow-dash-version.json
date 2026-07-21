@@ -1,0 +1,7 @@
+{
+  "version": "3.0.0",
+  "build": 6,
+  "forceUpdate": false,
+  "downloadUrl": "/api/download-flow-dash/flowdash.apk",
+  "changelog": "Big update! Profile, Daily Goals, Levels Map, Events, Music, Nightmare mode + 50 colors!"
+}

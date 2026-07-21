@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-ar="الملف الشخصي" data-en="Profile">الملف الشخصي</title>
+    <link rel="stylesheet" href="/css/modern-style.css">
+    <link rel="stylesheet" href="/css/toast.css">
+    <style>
+        .container {
+            max-width: 100% !important;
+            padding: 0 40px;
+        }
+
+        .login-box {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 50px 40px;
+        }
+
+        .profile-cover {
+            width: calc(100% + 80px);
+            height: 160px;
+            margin: -50px -40px 0;
+            border-radius: 20px 20px 0 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+        }
+
+        .profile-cover img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .profile-cover-btn {
+            position: absolute;
+            bottom: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(0,0,0,0.5);
+            color: white;
+            font-size: 12px;
+            padding: 6px 16px;
+            border-radius: 20px;
+            border: none;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .profile-cover-btn:hover {
+            background: rgba(0,0,0,0.7);
+        }
+
+        .profile-header {
+            text-align: center;
+            padding: 0 24px 24px;
+            margin: 0 -40px 24px;
+        }
+
+        .profile-avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: var(--primary-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: -60px auto 14px;
+            font-size: 38px;
+            box-shadow: 0 8px 24px rgba(91, 95, 227, 0.35);
+            border: 4px solid white;
+            position: relative;
+            z-index: 1;
+        }
+
+        .profile-name {
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 4px;
+        }
+
+        .profile-shop {
+            font-size: 14px;
+            color: var(--primary-color);
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .profile-email {
+            font-size: 13px;
+            color: var(--text-light);
+        }
+
+        /* Stats Row */
+        .profile-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin-bottom: 24px;
+        }
+
+        .profile-stat {
+            text-align: center;
+            padding: 14px 8px;
+            background: #f8fafc;
+            border-radius: 14px;
+            border: 1px solid #e2e8f0;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .profile-stat:hover {
+            border-color: var(--primary-color);
+            box-shadow: 0 4px 12px rgba(91, 95, 227, 0.12);
+        }
+
+        .profile-stat-num {
+            font-size: 24px;
+            font-weight: 800;
+            color: var(--primary-color);
+            line-height: 1;
+            margin-bottom: 4px;
+        }
+
+        .profile-stat-label {
+            font-size: 11px;
+            color: var(--text-light);
+            font-weight: 600;
+        }
+
+        /* Info Section */
+        .info-section-title {
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--text-light);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #e2e8f0;
+        }
+
+        .info-card {
+            margin-bottom: 24px;
+        }
+
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 0;
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        .info-row:last-child {
+            border-bottom: none;
+        }
+
+        .info-label {
+            font-size: 13px;
+            color: var(--text-light);
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .info-value {
+            font-size: 14px;
+            color: var(--text-dark);
+            font-weight: 600;
+        }
+
+        .info-value-editable {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .info-value-editable .edit-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 14px;
+            padding: 4px;
+            border-radius: 6px;
+            transition: background 0.2s;
+            color: var(--text-light);
+        }
+
+        .info-value-editable .edit-btn:hover {
+            background: #f1f5f9;
+            color: var(--primary-color);
+        }
+
+        /* Edit Shop Modal */
+        .edit-shop-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 10000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            animation: fadeInOverlay 0.25s ease;
+            backdrop-filter: blur(4px);
+        }
+
+        @keyframes fadeInOverlay {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .edit-shop-modal {
+            background: white;
+            border-radius: 24px;
+            max-width: 400px;
+            width: 100%;
+            padding: 28px 24px;
+            box-shadow: 0 25px 70px rgba(0, 0, 0, 0.25);
+            animation: modalSlideUp 0.3s ease;
+        }
+
+        @keyframes modalSlideUp {
+            from { transform: translateY(30px) scale(0.97); opacity: 0; }
+            to { transform: translateY(0) scale(1); opacity: 1; }
+        }
+
+        .edit-shop-modal h3 {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 16px;
+            text-align: center;
+        }
+
+        .edit-shop-modal input {
+            width: 100%;
+            padding: 12px 14px;
+            border: 2px solid #e2e8f0;
+            border-radius: 12px;
+            font-size: 15px;
+            margin-bottom: 16px;
+            transition: border-color 0.2s;
+        }
+
+        .edit-shop-modal input:focus {
+            outline: none;
+            border-color: var(--primary-color);
+        }
+
+        .edit-shop-btns {
+            display: flex;
+            gap: 10px;
+        }
+
+        .edit-shop-btns button {
+            flex: 1;
+            padding: 12px;
+            border: none;
+            border-radius: 12px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .btn-save {
+            background: var(--primary-color);
+            color: white;
+        }
+
+        .btn-save:hover {
+            background: var(--primary-dark);
+        }
+
+        .btn-cancel {
+            background: #f1f5f9;
+            color: var(--text-dark);
+        }
+
+        .btn-cancel:hover {
+            background: #e2e8f0;
+        }
+
+        /* Logout Button */
+        .btn-logout {
+            width: 100%;
+            padding: 14px;
+            background: rgba(239, 68, 68, 0.1);
+            color: #ef4444;
+            border: none;
+            border-radius: 14px;
+            font-size: 15px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            margin-bottom: 16px;
+        }
+
+        .btn-logout:hover {
+            background: #ef4444;
+            color: white;
+        }
+
+        @media (max-width: 500px) {
+            .container {
+                padding: 0 16px;
+            }
+            .login-box {
+                padding: 30px 20px;
+            }
+            .profile-cover {
+                width: calc(100% + 40px);
+                margin: -30px -20px 0;
+                height: 120px;
+            }
+            .profile-header {
+                margin: 0 -20px 24px;
+                padding: 0 16px 20px;
+            }
+            .profile-avatar {
+                width: 100px;
+                height: 100px;
+                margin-top: -50px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating Shapes -->
+    <div class="floating-shape shape-1"></div>
+    <div class="floating-shape shape-2"></div>
+    <div class="floating-shape shape-3"></div>
+
+    <!-- Language Switcher -->
+    <div class="language-switcher">
+        <button onclick="switchLanguage('ar')" id="btn-ar" class="active">العربية</button>
+        <button onclick="switchLanguage('en')" id="btn-en">English</button>
+    </div>
+
+    <div class="container">
+        <div class="login-box">
+            <!-- Cover -->
+            <div class="profile-cover" id="profileCover" onclick="document.getElementById('coverInput').click()">
+                <button class="profile-cover-btn" data-ar="تغيير الغلاف" data-en="Change Cover">تغيير الغلاف</button>
+            </div>
+            <input type="file" id="coverInput" accept="image/*" style="display: none;" onchange="uploadCover(this)">
+
+            <!-- Profile Header -->
+            <div class="profile-header">
+                <div class="profile-avatar" id="profileAvatar" onclick="document.getElementById('logoInput').click()" style="cursor: pointer; position: relative; overflow: hidden;">
+                    👤
+                    <div style="position: absolute; bottom: 0; left: 0; right: 0; background: rgba(0,0,0,0.5); color: white; font-size: 10px; padding: 2px 0; text-align: center;">
+                        <span data-ar="تغيير" data-en="Change">تغيير</span>
+                    </div>
+                </div>
+                <input type="file" id="logoInput" accept="image/*" style="display: none;" onchange="uploadLogo(this)">
+                <div class="profile-name" id="profileName">...</div>
+                <div class="profile-shop" id="profileShop" style="display: none;"></div>
+                <div class="profile-email" id="profileEmail">...</div>
+            </div>
+
+            <!-- Stats -->
+            <div class="profile-stats">
+                <div class="profile-stat" onclick="window.location.href='/clients'">
+                    <div class="profile-stat-num" id="statClients">-</div>
+                    <div class="profile-stat-label" data-ar="عملاء" data-en="Clients">عملاء</div>
+                </div>
+                <div class="profile-stat" onclick="window.location.href='/places'">
+                    <div class="profile-stat-num" id="statPlaces">-</div>
+                    <div class="profile-stat-label" data-ar="أماكن" data-en="Places">أماكن</div>
+                </div>
+                <div class="profile-stat" onclick="window.location.href='/products'">
+                    <div class="profile-stat-num" id="statProducts">-</div>
+                    <div class="profile-stat-label" data-ar="منتجات" data-en="Products">منتجات</div>
+                </div>
+            </div>
+
+            <!-- Account Info -->
+            <div class="info-card">
+                <div class="info-section-title" data-ar="معلومات الحساب" data-en="Account Info">معلومات الحساب</div>
+                <div class="info-row">
+                    <span class="info-label">👤 <span data-ar="اسم المستخدم" data-en="Username">اسم المستخدم</span></span>
+                    <span class="info-value" id="username">---</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">📧 <span data-ar="البريد / الهاتف" data-en="Email / Phone">البريد / الهاتف</span></span>
+                    <span class="info-value" id="userEmail">---</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">🏪 <span data-ar="اسم المكان" data-en="Shop Name">اسم المكان</span></span>
+                    <div class="info-value-editable">
+                        <span class="info-value" id="shopName">---</span>
+                        <button class="edit-btn" onclick="openEditShop()">✏️</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Activity Info -->
+            <div class="info-card">
+                <div class="info-section-title" data-ar="النشاط" data-en="Activity">النشاط</div>
+                <div class="info-row">
+                    <span class="info-label">📅 <span data-ar="تاريخ الانضمام" data-en="Member Since">تاريخ الانضمام</span></span>
+                    <span class="info-value" id="createdAt">---</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">🕐 <span data-ar="آخر تسجيل دخول" data-en="Last Login">آخر تسجيل دخول</span></span>
+                    <span class="info-value" id="lastLogin">---</span>
+                </div>
+            </div>
+
+            <button onclick="logout()" class="btn-logout" data-ar="🚪 تسجيل الخروج" data-en="🚪 Logout">
+                🚪 تسجيل الخروج
+            </button>
+
+            <div class="create-account" style="margin-top: 8px;">
+                <a href="/dashboard" data-ar="العودة للوحة التحكم" data-en="Back to Dashboard">
+                    العودة للوحة التحكم
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="/js/toast.js"></script>
+    <script src="/js/language.js"></script>
+    <script src="/js/theme.js"></script>
+    <script src="/js/utils.js"></script>
+    <script src="/js/profile.js"></script>
+</body>
+</html>

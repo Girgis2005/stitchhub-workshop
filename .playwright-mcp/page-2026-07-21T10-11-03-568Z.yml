@@ -1,0 +1,8 @@
+- banner [ref=f22e6]:
+  - generic [ref=f22e7]:
+    - link [ref=f22e8] [cursor=pointer]
+    - generic [ref=f22e11]:
+      - button [ref=f22e12] [cursor=pointer]
+      - button [ref=f22e13] [cursor=pointer]
+      - button [ref=f22e17] [cursor=pointer]:
+        - button "Ваш профиль" [ref=f22e20]

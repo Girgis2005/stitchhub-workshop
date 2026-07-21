@@ -1,0 +1,67 @@
+- generic [ref=f18e3]:
+  - link "Skip to main content" [ref=f18e4] [cursor=pointer]:
+    - /url: "#main"
+  - generic [ref=f18e6]:
+    - generic [ref=f18e7]:
+      - navigation "Firebase Console products" [ref=f18e9]:
+        - heading [level=2] [ref=f18e10]:
+          - link "Firebase console (Go to project list)" [ref=f18e11] [cursor=pointer]:
+            - /url: "#"
+            - img "Firebase logo" [ref=f18e14]
+        - img [ref=f18e19]: search
+        - link "Project Overview" [ref=f18e21] [cursor=pointer]:
+          - /url: "#"
+          - img [ref=f18e22]: gmp_nav20_overview
+        - menu [ref=f18e23]:
+          - menuitem "Settings" [ref=f18e24]:
+            - img [ref=f18e26] [cursor=pointer]: settings
+      - separator [ref=f18e27]
+      - group [ref=f18e29]:
+        - link "Authentication" [ref=f18e31] [cursor=pointer]:
+          - /url: "#"
+          - img [ref=f18e32]: gmp_nav20_auth
+      - separator [ref=f18e33]
+    - button "Toggle navigation sidebar" [ref=f18e36] [cursor=pointer]:
+      - img [ref=f18e37]: chevron_left
+  - banner
+  - main [active] [ref=f18e42]:
+    - generic [ref=f18e46]:
+      - generic [ref=f18e48]:
+        - generic [ref=f18e49]:
+          - generic [ref=f18e50]: LU Store
+          - button "Spark plan" [ref=f18e52] [cursor=pointer]
+        - generic [ref=f18e58]:
+          - button "3 apps Configure apps shown on overview page" [ref=f18e59]:
+            - generic [ref=f18e60]:
+              - generic [ref=f18e61]:
+                - img [ref=f18e62]: apps
+                - generic [ref=f18e63]: 3 apps
+              - generic [ref=f18e64]: Configure apps shown on overview page
+          - img [ref=f18e67]: filter_list
+          - button "Apple iOS lu_store (ios)" [ref=f18e68]:
+            - generic [ref=f18e71]:
+              - img "Apple iOS" [ref=f18e73]:
+                - generic [ref=f18e74]: plat_ios
+              - generic [ref=f18e75]: lu_store (ios)
+          - button "Add app" [ref=f18e78]:
+            - generic [ref=f18e80]:
+              - generic [ref=f18e81]: add
+              - generic [ref=f18e82]: Add app
+      - progressbar [ref=f18e86]
+  - generic "Gemini in Firebase" [ref=f18e101]:
+    - generic [ref=f18e102]:
+      - generic [ref=f18e103]:
+        - 'button "Google Account: Girgis Adel (gogy.bairy@gmail.com)" [ref=f18e111] [cursor=pointer]'
+        - button "Open alerts" [ref=f18e121] [cursor=pointer]:
+          - img [ref=f18e122]: notifications
+        - button "Chat with Gemini (Alt+G)" [ref=f18e130] [cursor=pointer]:
+          - img [ref=f18e132]: spark
+        - button "Help" [ref=f18e135] [cursor=pointer]:
+          - img [ref=f18e136]: contact_support
+        - separator [ref=f18e139]
+        - button "Activate Cloud Shell" [ref=f18e140] [cursor=pointer]:
+          - tooltip "Supercharge your development! Try Cloud Shell to access the built-in Firebase CLI and run Firebase emulators directly in a virtual machine." [ref=f18e146]
+        - button "Toggle Learn Panel" [ref=f18e149] [cursor=pointer]:
+          - img [ref=f18e150]: school
+      - 'button "Current theme: Light, adjust theme" [ref=f18e154] [cursor=pointer]':
+        - img [ref=f18e155]: dark_mode

@@ -1,0 +1,81 @@
+- generic [ref=f29e1]:
+  - generic [ref=f29e2]:
+    - banner [ref=f29e3]:
+      - alert [ref=f29e8]:
+        - generic [ref=f29e12]: Enable Developer Data collection and usage to unlock advanced optimization, insights and full product capabilities
+        - generic [ref=f29e14]:
+          - button [ref=f29e198] [cursor=pointer]: Configure Developer Data Settings
+          - button [ref=f29e199] [cursor=pointer]
+      - banner [ref=f29e19]:
+        - generic [ref=f29e20]:
+          - generic [ref=f29e21]:
+            - button [ref=f29e200] [cursor=pointer]
+            - link [ref=f29e25] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789
+          - generic [ref=f29e28]:
+            - button [ref=f29e201] [cursor=pointer]
+            - button [ref=f29e202] [cursor=pointer]
+            - button [ref=f29e203] [cursor=pointer]:
+              - generic [ref=f29e37]:
+                - generic [ref=f29e38]: unity_DE3F97A1DD2BCE849827
+                - generic [ref=f29e39]: GA
+    - contentinfo [ref=f29e42]:
+      - generic [ref=f29e43]:
+        - generic [ref=f29e45]:
+          - generic [ref=f29e46]:
+            - heading [level=1] [ref=f29e204]: Projects
+            - button [ref=f29e205] [cursor=pointer]: New
+          - generic [ref=f29e51]: unity_DE3F97A1DD2BCE849827
+        - tablist [ref=f29e59]:
+          - tab [selected] [ref=f29e206] [cursor=pointer]: Active (2)
+          - tab [ref=f29e207] [cursor=pointer]: Archived (0)
+        - generic [ref=f29e63]:
+          - generic [ref=f29e65]:
+            - textbox [ref=f29e209]:
+              - /placeholder: Search projects
+            - group
+          - generic [ref=f29e70]:
+            - group [ref=f29e71]:
+              - button [pressed] [ref=f29e210] [cursor=pointer]
+              - button [ref=f29e211] [cursor=pointer]
+            - generic [ref=f29e79]:
+              - combobox [ref=f29e213] [cursor=pointer]: Last created
+              - textbox: createdAt
+              - group
+        - navigation [ref=f29e214]:
+          - list [ref=f29e83]:
+            - link [ref=f29e215] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789/projects/af169707-dc66-4e63-8fe1-0c8f576c81ae
+              - listitem [ref=f29e178]:
+                - button [ref=f29e216]
+                - paragraph [ref=f29e186]: Lu Aqua
+            - link [ref=f29e218] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789/projects/100850e9-4cec-412f-a1b4-f7d26a42bb1f
+              - listitem [ref=f29e188]:
+                - button [ref=f29e219]
+                - paragraph [ref=f29e197]: Setup Guide In-Editor Tutorial
+  - iframe [ref=f29e174]:
+    
+  - dialog [ref=f29e222]:
+    - generic [ref=f29e224]:
+      - heading "Create project" [level=2] [ref=f29e226]
+      - button "close" [ref=f29e227] [cursor=pointer]
+    - generic [ref=f29e230]:
+      - generic [ref=f29e231]:
+        - generic [ref=f29e232]:
+          - text: Project name
+          - generic [ref=f29e233]: "*"
+        - generic [ref=f29e235]:
+          - textbox "Project name" [active] [ref=f29e236]
+          - group
+        - generic [ref=f29e237]:
+          - generic [ref=f29e238]: Will this project be primarily targeted to children as defined by applicable laws?
+          - generic [ref=f29e240]:
+            - combobox "Will this project be primarily targeted to children as defined by applicable laws?" [ref=f29e241] [cursor=pointer]: "No"
+            - textbox: not_compliant
+            - group
+          - link "Learn more about COPPA" [ref=f29e243] [cursor=pointer]:
+            - /url: https://docs.unity.com/en-us/grow/ads/privacy/coppa-compliance
+      - generic [ref=f29e246]:
+        - button "Cancel" [ref=f29e247] [cursor=pointer]
+        - button "Create" [disabled]

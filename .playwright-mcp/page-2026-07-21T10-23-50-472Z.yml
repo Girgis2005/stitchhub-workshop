@@ -1,0 +1,10 @@
+- generic [ref=f21e9]:
+  - img "Google Play Console logo" [ref=f21e11]
+  - generic [ref=f21e12]:
+    - button [ref=f21e14] [cursor=pointer]:
+      - generic [ref=f21e16]:
+        - text: gogy.bairy@gmail.com
+        - img [ref=f21e18]: keyboard_arrow_down
+    - heading "Choose developer account" [level=2] [ref=f21e27]
+    - listbox [ref=f21e28]:
+      - option "Lu Games Cy" [ref=f21e29] [cursor=pointer]

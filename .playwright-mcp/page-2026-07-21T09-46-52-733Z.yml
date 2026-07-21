@@ -1,0 +1,47 @@
+- generic [active] [ref=f28e1]:
+  - generic [ref=f28e2]:
+    - banner [ref=f28e3]:
+      - alert [ref=f28e8]:
+        - generic [ref=f28e12]: Enable Developer Data collection and usage to unlock advanced optimization, insights and full product capabilities
+        - generic [ref=f28e14]:
+          - button "Configure Developer Data Settings" [ref=f28e15] [cursor=pointer]
+          - button "Dismiss" [ref=f28e16] [cursor=pointer]
+      - banner [ref=f28e19]:
+        - generic [ref=f28e20]:
+          - generic [ref=f28e21]:
+            - button "Menu" [ref=f28e22] [cursor=pointer]
+            - link [ref=f28e25] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789
+            - generic [ref=f28e28]:
+              - separator [ref=f28e29]
+              - button "Switch project" [ref=f28e30] [cursor=pointer]
+          - generic [ref=f28e36]:
+            - button "Quick access" [ref=f28e37] [cursor=pointer]
+            - button "Open menu" [ref=f28e40] [cursor=pointer]
+            - button "Open user menu" [ref=f28e44] [cursor=pointer]:
+              - generic [ref=f28e45]:
+                - generic [ref=f28e46]: unity_DE3F97A1DD2BCE849827
+                - generic [ref=f28e47]: GA
+      - complementary
+    - generic [ref=f28e50]:
+      - navigation "Project details page breadcrumbs" [ref=f28e52]:
+        - list [ref=f28e53]:
+          - listitem [ref=f28e54]:
+            - link "Projects" [ref=f28e55] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789/projects
+          - listitem [ref=f28e57]
+          - listitem [ref=f28e60]:
+            - link "Lu Peek" [ref=f28e61] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789/projects/e3d9a051-ee3f-4bf8-9ed3-977fb78ffa9d
+      - heading "Lu Peek" [level=1] [ref=f28e69]
+      - tablist [ref=f28e73]:
+        - tab "Overview" [ref=f28e74] [cursor=pointer]
+        - tab "Members" [ref=f28e75] [cursor=pointer]
+        - tab "Services" [selected] [ref=f28e76] [cursor=pointer]
+        - tab "Environments" [ref=f28e77] [cursor=pointer]
+        - tab "Secrets" [ref=f28e78] [cursor=pointer]
+        - tab "Settings" [ref=f28e79] [cursor=pointer]
+        - tab "Apps" [ref=f28e80] [cursor=pointer]
+  - iframe
+  - iframe [ref=f28e86]:
+    

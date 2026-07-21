@@ -1,0 +1,61 @@
+- generic [active] [ref=f65e1]:
+  - generic [ref=f65e3]:
+    - generic [ref=f65e4]:
+      - generic [ref=f65e6]:
+        - img "AppLovin" [ref=f65e10]
+        - generic [ref=f65e11]:
+          - generic [ref=f65e12]: Monetize
+          - generic [ref=f65e13]: your app
+      - generic [ref=f65e16]:
+        - generic [ref=f65e17]: Sign in
+        - alert [ref=f65e19]:
+          - generic [ref=f65e20]: info
+          - generic [ref=f65e26]:
+            - text: If you’re a consumer brand looking to advertise with AppLovin, please visit
+            - link "this site" [ref=f65e27] [cursor=pointer]:
+              - /url: https://ads.applovin.com
+            - text: instead.
+        - generic [ref=f65e28]:
+          - generic [ref=f65e29]:
+            - generic [ref=f65e30]: Email
+            - generic [ref=f65e34]:
+              - textbox "Please enter an email address" [ref=f65e35]
+              - group
+          - generic [ref=f65e36]:
+            - generic [ref=f65e37]:
+              - generic [ref=f65e38]: Password
+              - generic [ref=f65e42]:
+                - textbox "Please enter a password" [ref=f65e43]
+                - button "visibility" [ref=f65e46] [cursor=pointer]
+                - group
+            - link "Forgot password?" [ref=f65e48] [cursor=pointer]:
+              - /url: /forgot
+          - button "Sign in" [ref=f65e49] [cursor=pointer]
+        - generic [ref=f65e52]:
+          - text: New to AppLovin Max?
+          - link "Sign up first" [ref=f65e53] [cursor=pointer]:
+            - /url: /signup
+    - generic [ref=f65e54]:
+      - generic [ref=f65e55]:
+        - img "AppLovin Logo" [ref=f65e56]
+        - generic [ref=f65e57]: © 2026 AppLovin. All rights reserved.
+      - generic [ref=f65e58]:
+        - link "Policy Center" [ref=f65e59] [cursor=pointer]:
+          - /url: https://legal.applovin.com/
+        - link "Terms of Use" [ref=f65e60] [cursor=pointer]:
+          - /url: https://legal.applovin.com/terms/
+        - link "Publisher Policies" [ref=f65e61] [cursor=pointer]:
+          - /url: https://legal.applovin.com/policies-publishers/
+        - link "Demand Partner Policies" [ref=f65e62] [cursor=pointer]:
+          - /url: https://legal.applovin.com/policies-demand-partners/
+        - link "Platform Enforcement" [ref=f65e63] [cursor=pointer]:
+          - /url: https://applovin.com/platform-enforcement
+        - link "Privacy" [ref=f65e64] [cursor=pointer]:
+          - /url: https://legal.applovin.com/privacy/
+        - link "Your Privacy Choices" [ref=f65e65] [cursor=pointer]:
+          - /url: https://legal.applovin.com/multistate-privacy-notice/
+        - generic [ref=f65e70] [cursor=pointer]: Cookies Settings
+  - iframe [ref=f65e73]:
+    - generic [ref=f69e6]:
+      - text: protected by
+      - strong [ref=f69e7]: reCAPTCHA

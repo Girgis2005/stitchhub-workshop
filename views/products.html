@@ -1,0 +1,1273 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-ar="المنتجات" data-en="Products">المنتجات</title>
+    <link rel="stylesheet" href="/css/modern-style.css">
+    <link rel="stylesheet" href="/css/toast.css">
+    <style>
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .category-card {
+            background: white;
+            padding: 20px 15px;
+            border-radius: 12px;
+            border: 2px solid #e2e8f0;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .category-card:hover {
+            border-color: var(--primary-color);
+            box-shadow: 0 4px 12px rgba(91, 95, 227, 0.15);
+            transform: translateY(-2px);
+        }
+
+        .category-card.active {
+            border-color: var(--primary-color);
+            background: rgba(91, 95, 227, 0.05);
+        }
+
+        .category-icon {
+            font-size: 32px;
+            margin-bottom: 8px;
+        }
+
+        .category-name {
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .category-count {
+            font-size: 11px;
+            color: var(--text-light);
+            margin-top: 4px;
+        }
+
+        .products-section {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            border: 2px solid #e2e8f0;
+            margin-bottom: 20px;
+        }
+
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #e2e8f0;
+        }
+
+        .section-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text-dark);
+        }
+
+        .btn-add-product {
+            padding: 10px 20px;
+            background: var(--primary-color);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn-add-product:hover {
+            background: var(--primary-hover);
+            transform: scale(1.05);
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .product-card {
+            background: #f8fafc;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 2px solid #e2e8f0;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .product-card:hover {
+            border-color: var(--primary-color);
+            box-shadow: 0 4px 12px rgba(91, 95, 227, 0.15);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 180px;
+            background: #e2e8f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
+            color: #94a3b8;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .product-info {
+            padding: 12px;
+        }
+
+        .product-name {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 6px;
+        }
+
+        .product-price {
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 8px;
+        }
+
+        .product-actions {
+            display: flex;
+            gap: 6px;
+        }
+
+        .btn-product-action {
+            flex: 1;
+            padding: 6px;
+            border: none;
+            border-radius: 6px;
+            font-size: 11px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn-edit-product {
+            background: rgba(59, 130, 246, 0.1);
+            color: #3b82f6;
+        }
+
+        .btn-edit-product:hover {
+            background: #3b82f6;
+            color: white;
+        }
+
+        .btn-delete-product {
+            background: rgba(239, 68, 68, 0.1);
+            color: #ef4444;
+        }
+
+        .btn-delete-product:hover {
+            background: #ef4444;
+            color: white;
+        }
+
+        .no-products {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--text-light);
+        }
+
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: var(--text-light);
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            background: white;
+            padding: 30px;
+            border-radius: 16px;
+            max-width: 500px;
+            width: 90%;
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+
+        .modal-header {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: var(--text-dark);
+        }
+
+        .image-preview {
+            width: 100%;
+            height: 200px;
+            background: #f8fafc;
+            border: 2px dashed #e2e8f0;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            overflow: hidden;
+        }
+
+        .image-preview img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+
+        .image-preview-placeholder {
+            text-align: center;
+            color: var(--text-light);
+        }
+
+        .gallery-item {
+            position: relative;
+            width: 100%;
+            padding-top: 100%;
+            background: #f8fafc;
+            border: 2px solid #e2e8f0;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .gallery-item img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .gallery-item-remove {
+            position: absolute;
+            top: 5px;
+            right: 5px;
+            background: #ef4444;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 24px;
+            height: 24px;
+            font-size: 14px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 10;
+            transition: all 0.3s ease;
+        }
+
+        .gallery-item-remove:hover {
+            background: #dc2626;
+            transform: scale(1.1);
+        }
+
+        .product-images-carousel {
+            position: relative;
+            width: 100%;
+            height: 180px;
+            overflow: hidden;
+            border-radius: 10px 10px 0 0;
+        }
+
+        .carousel-images {
+            display: flex;
+            transition: transform 0.3s ease;
+            height: 100%;
+        }
+
+        .carousel-image {
+            min-width: 100%;
+            height: 100%;
+            background: #e2e8f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .carousel-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .carousel-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0, 0, 0, 0.5);
+            color: white;
+            border: none;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 10;
+        }
+
+        .carousel-nav:hover {
+            background: rgba(0, 0, 0, 0.7);
+        }
+
+        .carousel-nav.prev {
+            left: 10px;
+        }
+
+        .carousel-nav.next {
+            right: 10px;
+        }
+
+        .carousel-dots {
+            position: absolute;
+            bottom: 10px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 6px;
+            z-index: 10;
+        }
+
+        .carousel-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.5);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .carousel-dot.active {
+            background: white;
+            transform: scale(1.3);
+        }
+
+        /* Dropdown Menu Styles */
+        .product-menu {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            z-index: 20;
+        }
+
+        [dir="ltr"] .product-menu {
+            right: auto;
+            left: 10px;
+        }
+
+        .product-menu-btn {
+            background: rgba(255, 255, 255, 0.9);
+            border: none;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            font-weight: bold;
+            color: var(--text-dark);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+            transition: all 0.3s ease;
+        }
+
+        .product-menu-btn:hover {
+            background: white;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        .product-menu-dropdown {
+            position: absolute;
+            top: 40px;
+            right: 0;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            min-width: 140px;
+            overflow: hidden;
+            display: none;
+            z-index: 100;
+        }
+
+        [dir="ltr"] .product-menu-dropdown {
+            right: auto;
+            left: 0;
+        }
+
+        .product-menu-dropdown.active {
+            display: block;
+        }
+
+        .product-menu-item {
+            padding: 12px 16px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 14px;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            border: none;
+            background: none;
+            width: 100%;
+            text-align: right;
+        }
+
+        [dir="ltr"] .product-menu-item {
+            text-align: left;
+        }
+
+        .product-menu-item:hover {
+            background: #f8fafc;
+        }
+
+        .product-menu-item.view {
+            color: var(--primary-color);
+        }
+
+        .product-menu-item.edit {
+            color: #3b82f6;
+        }
+
+        .product-menu-item.delete {
+            color: #ef4444;
+        }
+
+        .product-menu-item:not(:last-child) {
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        /* Add Menu Dropdown */
+        .add-menu-dropdown {
+            position: absolute;
+            top: 100%;
+            right: 0;
+            margin-top: 8px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            min-width: 160px;
+            overflow: hidden;
+            display: none;
+            z-index: 100;
+        }
+
+        [dir="ltr"] .add-menu-dropdown {
+            right: auto;
+            left: 0;
+        }
+
+        .add-menu-dropdown.active {
+            display: block;
+        }
+
+        .add-menu-item {
+            padding: 14px 16px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 15px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            border: none;
+            background: none;
+            width: 100%;
+            text-align: right;
+            color: var(--text-dark);
+        }
+
+        [dir="ltr"] .add-menu-item {
+            text-align: left;
+        }
+
+        .add-menu-item:hover {
+            background: #f8fafc;
+        }
+
+        .add-menu-item:not(:last-child) {
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        /* Image count badge */
+        .image-count-badge {
+            position: absolute;
+            bottom: 8px;
+            left: 8px;
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            padding: 3px 8px;
+            border-radius: 12px;
+            font-size: 11px;
+            font-weight: 600;
+            z-index: 5;
+        }
+
+        .product-image {
+            position: relative;
+        }
+
+        /* Fullscreen gallery */
+        .fullscreen-gallery {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.95);
+            z-index: 10000;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Custom confirm overlay */
+        .custom-confirm-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 10001;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Full image overlay */
+        .full-image-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.95);
+            z-index: 10002;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+
+        /* Textarea styling */
+        .form-group textarea {
+            width: 100%;
+            padding: 14px 16px;
+            border: 1.5px solid #e2e8f0;
+            background: #f8fafc;
+            border-radius: 12px;
+            font-size: 15px;
+            color: var(--text-dark);
+            transition: all 0.3s ease;
+            font-family: inherit;
+            resize: vertical;
+            min-height: 80px;
+        }
+
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            background: white;
+        }
+
+        /* Better modal */
+        .modal-content {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            max-width: 550px;
+            width: 92%;
+            max-height: 90vh;
+            overflow-y: auto;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        .modal-header {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 24px;
+            color: var(--text-dark);
+            text-align: center;
+        }
+
+        /* Upload area */
+        .upload-area {
+            border: 2px dashed #cbd5e1;
+            border-radius: 16px;
+            padding: 30px 20px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            background: #f8fafc;
+            margin-bottom: 16px;
+        }
+
+        .upload-area:hover {
+            border-color: var(--primary-color);
+            background: rgba(91, 95, 227, 0.03);
+        }
+
+        .upload-area-icon {
+            font-size: 40px;
+            margin-bottom: 8px;
+        }
+
+        .upload-area-text {
+            color: var(--text-light);
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .upload-area-hint {
+            color: #94a3b8;
+            font-size: 12px;
+            margin-top: 4px;
+        }
+
+        /* Better image gallery in modal */
+        .images-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        .images-grid .gallery-item {
+            border-radius: 12px;
+            border: 2px solid #e2e8f0;
+            overflow: hidden;
+            position: relative;
+            padding-top: 100%;
+            background: #f8fafc;
+        }
+
+        .images-grid .gallery-item.is-cover {
+            border: 3px solid var(--primary-color);
+            box-shadow: 0 0 0 2px rgba(91, 95, 227, 0.2);
+        }
+
+        .images-grid .gallery-item img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .gallery-item-remove {
+            position: absolute;
+            top: 6px;
+            right: 6px;
+            background: rgba(239, 68, 68, 0.9);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 26px;
+            height: 26px;
+            font-size: 16px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 10;
+            backdrop-filter: blur(4px);
+        }
+
+        .gallery-item-cover {
+            position: absolute;
+            bottom: 6px;
+            left: 6px;
+            right: 6px;
+            background: rgba(0, 0, 0, 0.6);
+            color: white;
+            border: none;
+            border-radius: 6px;
+            padding: 4px 8px;
+            font-size: 11px;
+            cursor: pointer;
+            z-index: 10;
+            text-align: center;
+            backdrop-filter: blur(4px);
+        }
+
+        .gallery-item-cover.active {
+            background: var(--primary-color);
+        }
+
+        /* Gallery - Full Page Photo Wall */
+        .gallery-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #111;
+            z-index: 10000;
+            display: flex;
+            flex-direction: column;
+            animation: galleryFadeIn 0.25s ease;
+        }
+
+        @keyframes galleryFadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .gallery-header {
+            padding: 14px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(12px);
+            flex-shrink: 0;
+            z-index: 10;
+        }
+
+        .gallery-title {
+            font-size: 16px;
+            font-weight: 600;
+            color: white;
+        }
+
+        .gallery-count {
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.5);
+            margin-top: 2px;
+        }
+
+        .gallery-header-actions {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+        }
+
+        .gallery-action-btn {
+            background: rgba(255, 255, 255, 0.12);
+            border: none;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s ease;
+            color: white;
+        }
+
+        .gallery-action-btn:hover {
+            background: rgba(255, 255, 255, 0.25);
+        }
+
+        .gallery-action-btn.delete:hover {
+            background: rgba(239, 68, 68, 0.6);
+        }
+
+        .gallery-close-btn {
+            background: rgba(255, 255, 255, 0.12);
+            border: none;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 20px;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s ease;
+        }
+
+        .gallery-close-btn:hover {
+            background: rgba(255, 255, 255, 0.25);
+        }
+
+        .gallery-description {
+            padding: 8px 20px;
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 12px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+
+        .gallery-scroll {
+            flex: 1;
+            overflow-y: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .gallery-zoom-controls {
+            display: flex;
+            gap: 6px;
+            align-items: center;
+            padding: 6px 16px 6px;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .gallery-zoom-btn {
+            background: rgba(255, 255, 255, 0.12);
+            border: none;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 18px;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s ease;
+            font-weight: bold;
+        }
+
+        .gallery-zoom-btn:hover {
+            background: rgba(255, 255, 255, 0.25);
+        }
+
+        .gallery-zoom-label {
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 11px;
+            min-width: 20px;
+            text-align: center;
+        }
+
+        .gallery-grid-view {
+            display: grid;
+            grid-template-columns: repeat(var(--gallery-cols, 5), 1fr);
+            gap: 2px;
+        }
+
+        .gallery-grid-item {
+            position: relative;
+            padding-top: 100%;
+            overflow: hidden;
+            cursor: pointer;
+            background: #222;
+        }
+
+        .gallery-grid-item img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.2s ease;
+        }
+
+        .gallery-grid-item:active img {
+            transform: scale(0.96);
+        }
+
+        @media (hover: hover) {
+            .gallery-grid-item:hover img {
+                opacity: 0.85;
+            }
+        }
+
+        @media (min-width: 600px) {
+            .gallery-grid-view {
+                grid-template-columns: repeat(var(--gallery-cols-md, 7), 1fr);
+            }
+        }
+
+        @media (min-width: 900px) {
+            .gallery-grid-view {
+                grid-template-columns: repeat(var(--gallery-cols-lg, 9), 1fr);
+            }
+        }
+
+        /* Fullscreen image viewer with swipe */
+        .image-viewer {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.97);
+            z-index: 10002;
+            display: flex;
+            flex-direction: column;
+            touch-action: none;
+        }
+
+        .viewer-header {
+            padding: 16px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: white;
+            flex-shrink: 0;
+        }
+
+        .viewer-title {
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        .viewer-counter {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .viewer-close {
+            background: rgba(255, 255, 255, 0.15);
+            border: none;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 22px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.3s;
+        }
+
+        .viewer-close:hover {
+            background: rgba(255, 255, 255, 0.3);
+        }
+
+        .viewer-body {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .viewer-image {
+            width: 90vw;
+            height: 80vh;
+            object-fit: contain;
+            border-radius: 8px;
+            transition: transform 0.15s ease, opacity 0.15s ease;
+            user-select: none;
+            -webkit-user-drag: none;
+        }
+
+        .viewer-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255, 255, 255, 0.15);
+            border: none;
+            color: white;
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.3s;
+            backdrop-filter: blur(4px);
+        }
+
+        .viewer-nav:hover {
+            background: rgba(255, 255, 255, 0.3);
+        }
+
+        .viewer-nav.prev { left: 16px; }
+        .viewer-nav.next { right: 16px; }
+
+        .viewer-dots {
+            display: flex;
+            gap: 8px;
+            justify-content: center;
+            padding: 16px;
+            flex-shrink: 0;
+        }
+
+        .viewer-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .viewer-dot.active {
+            background: white;
+            transform: scale(1.4);
+        }
+
+        .viewer-actions {
+            display: flex;
+            gap: 10px;
+        }
+
+        .viewer-action-btn {
+            background: rgba(255, 255, 255, 0.15);
+            border: none;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+
+        .viewer-action-btn:hover {
+            background: rgba(255, 255, 255, 0.25);
+        }
+
+        .viewer-action-btn.edit { background: rgba(59, 130, 246, 0.7); }
+        .viewer-action-btn.edit:hover { background: #3b82f6; }
+        .viewer-action-btn.delete { background: rgba(239, 68, 68, 0.7); }
+        .viewer-action-btn.delete:hover { background: #ef4444; }
+
+        /* Search input */
+        .search-products {
+            width: 100%;
+            padding: 10px 15px;
+            border: 2px solid #e2e8f0;
+            border-radius: 8px;
+            font-size: 14px;
+            margin-bottom: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .search-products:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(91, 95, 227, 0.1);
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating Shapes -->
+    <div class="floating-shape shape-1"></div>
+    <div class="floating-shape shape-2"></div>
+    <div class="floating-shape shape-3"></div>
+
+    <!-- Language Switcher -->
+    <div class="language-switcher">
+        <button onclick="switchLanguage('ar')" id="btn-ar" class="active">العربية</button>
+        <button onclick="switchLanguage('en')" id="btn-en">English</button>
+    </div>
+
+    <div class="container" style="max-width: 1000px;">
+        <div class="login-box">
+            <div class="app-icon">📦</div>
+            <h1 data-ar="المنتجات" data-en="Products">المنتجات</h1>
+            <p class="subtitle" data-ar="إدارة منتجات المتجر" data-en="Manage store products">إدارة منتجات المتجر</p>
+
+            <!-- Category Management Button -->
+            <div style="display: flex; justify-content: flex-end; margin-bottom: 15px;">
+                <button onclick="openCategoryManagementModal()" class="btn-submit" style="background: #059669;">
+                    <span data-ar="⚙️ إدارة الفئات" data-en="⚙️ Manage Categories">⚙️ إدارة الفئات</span>
+                </button>
+            </div>
+
+            <!-- Categories Grid -->
+            <div class="categories-grid" id="categoriesGrid">
+                <!-- الفئات ستضاف هنا -->
+            </div>
+
+            <!-- Loading State -->
+            <div id="loadingState" class="loading">
+                <p data-ar="جاري التحميل..." data-en="Loading...">جاري التحميل...</p>
+            </div>
+
+            <!-- Products Section -->
+            <div id="productsSection" class="products-section" style="display: none;">
+                <div class="section-header">
+                    <div class="section-title" id="sectionTitle"></div>
+                    <div style="position: relative;">
+                        <button class="btn-add-product" onclick="toggleAddMenu()">
+                            <span data-ar="➕ إضافة منتج" data-en="➕ Add Product">➕ إضافة منتج</span>
+                        </button>
+                        <div id="addMenu" class="add-menu-dropdown">
+                            <button class="add-menu-item" onclick="openAddProductModal(); closeAddMenu();">
+                                <span>➕</span>
+                                <span data-ar="إضافة جديد" data-en="Add New">إضافة جديد</span>
+                            </button>
+                            <button class="add-menu-item" onclick="openEditListModal(); closeAddMenu();">
+                                <span>✏️</span>
+                                <span data-ar="تعديل موجود" data-en="Edit Existing">تعديل موجود</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Search -->
+                <input type="text" id="productSearch" class="search-products"
+                    placeholder="🔍 ابحث عن منتج..."
+                    data-placeholder-ar="🔍 ابحث عن منتج..."
+                    data-placeholder-en="🔍 Search products..."
+                    oninput="searchProducts(this.value)">
+
+                <div id="productsGrid" class="products-grid">
+                    <!-- Products will be loaded here -->
+                </div>
+
+                <div id="noProductsState" class="no-products" style="display: none;">
+                    <div style="font-size: 48px; margin-bottom: 15px;">📦</div>
+                    <p data-ar="لا يوجد منتجات في هذه الفئة" data-en="No products in this category">لا يوجد منتجات في هذه الفئة</p>
+                    <p data-ar="ابدأ بإضافة منتج جديد" data-en="Start by adding a new product">ابدأ بإضافة منتج جديد</p>
+                </div>
+            </div>
+
+            <!-- Back to Dashboard Link -->
+            <div class="create-account" style="margin-top: 30px;">
+                <a href="/dashboard" data-ar="العودة للوحة التحكم" data-en="Back to Dashboard">
+                    العودة للوحة التحكم
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Category Management Modal -->
+    <div id="categoryManagementModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">⚙️ إدارة الفئات</div>
+            <div style="display: flex; gap: 10px; margin-bottom: 20px;">
+                <button onclick="openAddCategoryModal(); closeCategoryManagementModal();" class="btn-submit" style="flex: 1;">
+                    ➕ إضافة فئة جديدة
+                </button>
+            </div>
+            <div id="categoriesList" style="display: flex; flex-direction: column; gap: 10px;">
+                <!-- Categories will be loaded here -->
+            </div>
+            <button onclick="closeCategoryManagementModal()" class="btn-submit" style="background: #94a3b8; margin-top: 20px;">
+                إغلاق
+            </button>
+        </div>
+    </div>
+
+    <!-- Add/Edit Category Modal -->
+    <div id="categoryModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header" id="categoryModalTitle">إضافة فئة جديدة</div>
+            <form id="categoryForm">
+                <div class="form-group">
+                    <label>اسم الفئة</label>
+                    <input type="text" id="categoryName" name="categoryName" required placeholder="مثال: صدرات، برانس، ستور...">
+                </div>
+                <div class="form-group">
+                    <label>الأيقونة (emoji)</label>
+                    <input type="text" id="categoryIcon" name="categoryIcon" placeholder="مثال: 👔، 🧥، 🎭..." maxlength="2">
+                </div>
+                <div style="display: flex; gap: 10px;">
+                    <button type="submit" class="btn-submit" id="submitCategoryBtn">حفظ</button>
+                    <button type="button" onclick="closeCategoryModal()" class="btn-submit" style="background: #94a3b8;">إلغاء</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Add/Edit Product Modal -->
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header" id="modalTitle" data-ar="إضافة قائمة جديدة" data-en="Add New Gallery">إضافة قائمة جديدة</div>
+
+            <form id="productForm">
+                <!-- Product Name -->
+                <div class="form-group">
+                    <label for="productName" data-ar="اسم القائمة" data-en="Gallery Name">اسم القائمة</label>
+                    <input type="text" id="productName" name="productName" required
+                        placeholder="مثال: تصميم رقم 1، موديل شتوي..."
+                        data-placeholder-ar="مثال: تصميم رقم 1، موديل شتوي..."
+                        data-placeholder-en="Example: Design #1, Winter Model...">
+                </div>
+
+                <!-- Upload Area -->
+                <input type="file" id="productImages" accept="image/*" multiple style="display: none;" onchange="handleImageSelect(this)">
+                <div class="upload-area" onclick="document.getElementById('productImages').click()">
+                    <div class="upload-area-icon">📸</div>
+                    <div class="upload-area-text" data-ar="اضغط لإضافة صور" data-en="Click to add images">اضغط لإضافة صور</div>
+                    <div class="upload-area-hint" data-ar="يمكنك اختيار أكثر من صورة" data-en="You can select multiple images">يمكنك اختيار أكثر من صورة</div>
+                </div>
+
+                <!-- Images Gallery -->
+                <div id="imagesGallery" class="images-grid">
+                    <!-- Selected images will appear here -->
+                </div>
+
+                <!-- Description (optional) -->
+                <div class="form-group">
+                    <label for="productDescription" data-ar="ملاحظات (اختياري)" data-en="Notes (Optional)">ملاحظات (اختياري)</label>
+                    <textarea id="productDescription" name="productDescription" rows="3"
+                        placeholder="أي ملاحظات أو تفاصيل إضافية..."
+                        data-placeholder-ar="أي ملاحظات أو تفاصيل إضافية..."
+                        data-placeholder-en="Any notes or additional details..."></textarea>
+                </div>
+
+                <!-- Upload Progress -->
+                <div id="uploadProgress" style="display: none; margin-bottom: 15px;">
+                    <div style="background: #e2e8f0; border-radius: 8px; overflow: hidden; height: 10px;">
+                        <div id="uploadProgressBar" style="background: var(--primary-color); height: 100%; width: 0%; transition: width 0.3s; border-radius: 8px;"></div>
+                    </div>
+                    <div id="uploadProgressText" style="text-align: center; font-size: 13px; color: var(--text-light); margin-top: 6px; font-weight: 600;">0%</div>
+                </div>
+
+                <!-- Buttons -->
+                <div style="display: flex; gap: 10px;">
+                    <button type="submit" class="btn-submit" id="submitProductBtn" style="flex: 1;">
+                        <span data-ar="حفظ" data-en="Save">حفظ</span>
+                    </button>
+                    <button type="button" class="btn-submit" onclick="closeProductModal()" style="background: #94a3b8; flex: 1;">
+                        <span data-ar="إلغاء" data-en="Cancel">إلغاء</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="/js/toast.js"></script>
+    <script src="/js/language.js"></script>
+    <script src="/js/theme.js"></script>
+    <script src="/js/utils.js"></script>
+    <script src="/js/products.js"></script>
+</body>
+</html>

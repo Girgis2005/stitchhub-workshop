@@ -1,0 +1,186 @@
+- generic [ref=f41e1]:
+  - generic [ref=f41e7]:
+    - banner [ref=f41e8]:
+      - alert [ref=f41e13]:
+        - generic [ref=f41e17]: Enable Developer Data collection and usage to unlock advanced optimization, insights and full product capabilities
+        - generic [ref=f41e19]:
+          - button [ref=f41e220] [cursor=pointer]: Configure Developer Data Settings
+          - button [ref=f41e221] [cursor=pointer]
+      - banner [ref=f41e24]:
+        - generic [ref=f41e25]:
+          - generic [ref=f41e26]:
+            - button [ref=f41e222] [cursor=pointer]
+            - link [ref=f41e30] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789
+            - generic [ref=f41e33]:
+              - separator [ref=f41e34]
+              - button [ref=f41e223] [cursor=pointer]
+          - generic [ref=f41e40]:
+            - button [ref=f41e225] [cursor=pointer]
+            - button [ref=f41e226] [cursor=pointer]
+            - button [ref=f41e227] [cursor=pointer]:
+              - generic [ref=f41e49]:
+                - generic [ref=f41e50]: unity_DE3F97A1DD2BCE849827
+                - generic [ref=f41e51]: GA
+    - main [ref=f41e54]:
+      - generic [ref=f41e55]:
+        - generic [ref=f41e60]:
+          - heading [level=1] [ref=f41e229]: Lu Aqua
+          - generic [ref=f41e62]: "Project ID: af169707-dc66-4e63-8fe1-0c8f576c81ae"
+        - alert [ref=f41e63]:
+          - generic [ref=f41e67]:
+            - heading [level=4] [ref=f41e230]: Set up your payout profile
+            - paragraph [ref=f41e69]: You haven't added a payout profile yet. Set it up now so you can receive payouts without delay.
+          - button [ref=f41e231] [cursor=pointer]: Go to the payout profile
+        - alert [ref=f41e72]:
+          - generic [ref=f41e73]:
+            - generic [ref=f41e75]:
+              - generic [ref=f41e78]:
+                - heading [level=4] [ref=f41e232]: Welcome to Unity Ads Monetization
+                - paragraph [ref=f41e80]: Monetize your app by installing the Unity Ads SDK, then setting up your app on the Monetization dashboard.
+              - generic [ref=f41e81]:
+                - button [ref=f41e233] [cursor=pointer]: Dismiss
+                - button [ref=f41e234] [cursor=pointer]: Collapse
+            - generic [ref=f41e90]:
+              - generic [ref=f41e93]:
+                - heading [level=6] [ref=f41e235]:
+                  - text: Install the SDK
+                  - generic [ref=f41e95]: Required
+                - paragraph [ref=f41e97]: Connect your mediation partner to Unity Ads by integrating the Unity Ads SDK.
+                - link [ref=f41e236] [cursor=pointer]:
+                  - /url: https://docs.unity.com/en-us/grow/ads/get-started
+                  - generic [ref=f41e99]: Integration guide
+              - generic [ref=f41e104]:
+                - heading [level=6] [ref=f41e237]: Optimize your setup
+                - paragraph [ref=f41e106]: Test your ads implementation, and configure ad units and placements for your app.
+                - link [ref=f41e238] [cursor=pointer]:
+                  - /url: /home/organizations/11270659403789/projects/af169707-dc66-4e63-8fe1-0c8f576c81ae/monetization/setup-guide
+                  - generic [ref=f41e108]: Setup guide
+        - generic [ref=f41e110]:
+          - alert [ref=f41e111]:
+            - heading [level=2] [ref=f41e239]:
+              - text: Insights
+              - generic [ref=f41e115]: "1"
+            - generic [ref=f41e117]:
+              - generic [ref=f41e118]:
+                - button [disabled]
+              - generic [ref=f41e119]:
+                - button [disabled]
+              - button [ref=f41e240] [cursor=pointer]: View all
+          - alert [ref=f41e122]:
+            - generic [ref=f41e123]:
+              - generic [ref=f41e124]:
+                - generic [ref=f41e125]: Insights
+                - text: Update your Info.Plist items!
+              - paragraph [ref=f41e128]: To avoid revenue loss, go to settings to find your missing Info.Plist items and email them to your developer.
+            - generic [ref=f41e130]:
+              - button [ref=f41e242] [cursor=pointer]: Go to Settings
+              - button [ref=f41e132] [cursor=pointer]
+        - generic [ref=f41e135]:
+          - generic [ref=f41e139]:
+            - heading [level=5] [ref=f41e244]: Est. ad revenue today
+            - heading [level=1] [ref=f41e245]: $0
+            - generic [ref=f41e146]:
+              - generic [ref=f41e147]: 0%
+              - generic [ref=f41e149]: versus previous day
+          - generic [ref=f41e153]:
+            - heading [level=5] [ref=f41e247]: eCPM
+            - heading [level=1] [ref=f41e248]: $0.00
+            - generic [ref=f41e160]:
+              - generic [ref=f41e161]: 0%
+              - generic [ref=f41e163]: versus previous 7 days
+        - generic [ref=f41e164]:
+          - button [ref=f41e249] [cursor=pointer]: "Date Range: Last 7 Days"
+          - button [ref=f41e250] [cursor=pointer]: Platform
+        - generic [ref=f41e173]:
+          - generic [ref=f41e175]:
+            - generic [ref=f41e177]:
+              - generic [ref=f41e178]: Total Estimated Revenue
+              - generic [ref=f41e179]: Jul 13 - Jul 19
+            - paragraph [ref=f41e186]: No chart data to display
+          - generic [ref=f41e191]:
+            - paragraph [ref=f41e192]: Unity Ads
+            - heading [level=2] [ref=f41e251]: The most robust ad solution in gaming
+            - paragraph [ref=f41e194]: Natively integrate any format – like rewarded video, banners, interstitials, rich media, playables or even AR.
+            - button [ref=f41e252] [cursor=pointer]: Learn more
+          - generic [ref=f41e200]:
+            - generic [ref=f41e202]:
+              - generic [ref=f41e203]: Unity Ads SDK Version Breakdown
+              - generic [ref=f41e206]: Jul 13 - Jul 19
+            - generic [ref=f41e208]:
+              - group [ref=f41e210]:
+                - button [pressed] [ref=f41e255] [cursor=pointer]: Est. Revenue
+                - button [ref=f41e256] [cursor=pointer]: Impressions
+              - paragraph [ref=f41e218]: No chart data to display
+  - iframe [ref=f41e219]:
+    
+  - dialog [ref=f41e259]:
+    - generic [ref=f41e260]:
+      - generic [ref=f41e264]:
+        - link [ref=f41e266] [cursor=pointer]:
+          - /url: /home/organizations/11270659403789
+          - generic [ref=f41e267]: Dashboard
+        - link [ref=f41e275] [cursor=pointer]:
+          - /url: /home/organizations/11270659403789/projects
+          - generic [ref=f41e276]: Projects
+        - link [ref=f41e284] [cursor=pointer]:
+          - /url: /home/products
+          - generic [ref=f41e285]: Products
+        - link [ref=f41e293] [cursor=pointer]:
+          - /url: /home/organizations/11270659403789/settings/general
+          - generic [ref=f41e294]: Administration
+        - separator [ref=f41e302]
+        - generic [ref=f41e303]:
+          - generic [ref=f41e304]:
+            - heading [level=6] [ref=f41e305]: Shortcuts
+            - button [ref=f41e307] [cursor=pointer]
+          - button [ref=f41e310] [cursor=pointer]
+          - link [ref=f41e315] [cursor=pointer]:
+            - /url: /home/organizations/11270659403789/projects/af169707-dc66-4e63-8fe1-0c8f576c81ae/monetization/overview
+            - generic [ref=f41e316]:
+              - button [ref=f41e319]
+              - generic [ref=f41e322]: Unity Ads Monetization
+            - button [ref=f41e325]
+          - status [ref=f41e328]
+      - button [ref=f41e340] [cursor=pointer]
+  - dialog [active] [ref=f41e344]:
+    - generic [ref=f41e346]:
+      - generic [ref=f41e349]:
+        - generic [ref=f41e350]: Grow
+        - heading "Unity Ads Monetization" [level=5] [ref=f41e351]
+      - generic [ref=f41e352]:
+        - generic [ref=f41e354]:
+          - generic [ref=f41e355]:
+            - heading "Current project" [level=6] [ref=f41e357]
+            - generic [ref=f41e358]:
+              - link "Project overview" [ref=f41e360] [cursor=pointer]:
+                - /url: /home/organizations/11270659403789/projects/af169707-dc66-4e63-8fe1-0c8f576c81ae/monetization/overview
+              - link "Placements" [ref=f41e369] [cursor=pointer]:
+                - /url: /home/organizations/11270659403789/projects/af169707-dc66-4e63-8fe1-0c8f576c81ae/monetization/placement-management-v2
+              - link "Unity Ads reporting" [ref=f41e378] [cursor=pointer]:
+                - /url: /home/organizations/11270659403789/projects/af169707-dc66-4e63-8fe1-0c8f576c81ae/monetization/reporting
+              - link "Ad controls" [ref=f41e387] [cursor=pointer]:
+                - /url: /home/organizations/11270659403789/projects/af169707-dc66-4e63-8fe1-0c8f576c81ae/monetization/ad-blocking
+              - link "Testing" [ref=f41e396] [cursor=pointer]:
+                - /url: /home/organizations/11270659403789/projects/af169707-dc66-4e63-8fe1-0c8f576c81ae/monetization/testing
+              - link "Setup guide" [ref=f41e405] [cursor=pointer]:
+                - /url: /home/organizations/11270659403789/projects/af169707-dc66-4e63-8fe1-0c8f576c81ae/monetization/setup-guide
+              - link "Settings" [ref=f41e414] [cursor=pointer]:
+                - /url: /home/organizations/11270659403789/projects/af169707-dc66-4e63-8fe1-0c8f576c81ae/monetization/settings
+          - generic [ref=f41e422]:
+            - heading "Organization" [level=6] [ref=f41e424]
+            - link "Organization overview" [ref=f41e426] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789/monetization/overview
+            - button "Reporting" [ref=f41e435] [cursor=pointer]
+            - link "Ad controls" [ref=f41e447] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789/monetization/ad-blocking
+            - link "Webshop" [ref=f41e456] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789/webshop
+            - button "Setup" [ref=f41e465] [cursor=pointer]
+        - generic [ref=f41e477]:
+          - separator [ref=f41e479]
+          - generic [ref=f41e481]:
+            - link "Documentation" [ref=f41e483] [cursor=pointer]:
+              - /url: https://docs.unity.com/monetization-dashboard/en-us/manual/MonetizationDashboard
+            - link "About" [ref=f41e492] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789/projects/af169707-dc66-4e63-8fe1-0c8f576c81ae/monetization/about

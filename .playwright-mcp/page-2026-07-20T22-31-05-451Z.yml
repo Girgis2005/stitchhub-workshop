@@ -1,0 +1,152 @@
+- generic [ref=f53e1]:
+  - generic [ref=f53e2]:
+    - banner [ref=f53e3]:
+      - alert [ref=f53e8]:
+        - generic [ref=f53e12]: Enable Developer Data collection and usage to unlock advanced optimization, insights and full product capabilities
+        - generic [ref=f53e14]:
+          - button "Configure Developer Data Settings" [ref=f53e15] [cursor=pointer]
+          - button "Dismiss" [ref=f53e16] [cursor=pointer]
+      - banner [ref=f53e19]:
+        - generic [ref=f53e20]:
+          - generic [ref=f53e21]:
+            - button "Menu" [ref=f53e22] [cursor=pointer]
+            - link [ref=f53e25] [cursor=pointer]:
+              - /url: /home/organizations/11270659403789
+            - generic [ref=f53e28]:
+              - separator [ref=f53e29]
+              - button "Switch project" [ref=f53e30] [cursor=pointer]:
+                - img "Project icon" [ref=f53e32]
+          - generic [ref=f53e35]:
+            - button "Quick access" [ref=f53e36] [cursor=pointer]
+            - button "Open menu" [ref=f53e39] [cursor=pointer]
+            - button "Open user menu" [ref=f53e43] [cursor=pointer]:
+              - generic [ref=f53e44]:
+                - generic [ref=f53e45]: unity_DE3F97A1DD2BCE849827
+                - generic [ref=f53e46]: GA
+      - complementary
+    - main [ref=f53e52]:
+      - generic [ref=f53e54]:
+        - generic [ref=f53e55]:
+          - generic [ref=f53e56]:
+            - heading "Ad units" [level=1] [ref=f53e58]
+            - 'button "Game ID: 6159154" [active] [ref=f53e61]'
+            - 'button "Game ID: 6159155" [ref=f53e67]'
+          - button "Add ad unit" [ref=f53e74] [cursor=pointer]
+        - generic [ref=f53e75]:
+          - generic [ref=f53e77]:
+            - generic [ref=f53e78]:
+              - button [ref=f53e79] [cursor=pointer]
+              - button [ref=f53e83] [cursor=pointer]
+            - generic "Search" [ref=f53e87]:
+              - generic [ref=f53e88]:
+                - textbox "Search" [ref=f53e92]
+                - group
+          - tablist [ref=f53e96]:
+            - tab "Active 6" [selected] [ref=f53e97] [cursor=pointer]:
+              - generic [ref=f53e98]:
+                - text: Active
+                - generic [ref=f53e99]: "6"
+            - tab "Archived 0" [ref=f53e101] [cursor=pointer]:
+              - generic [ref=f53e102]:
+                - text: Archived
+                - generic [ref=f53e103]: "0"
+          - generic [ref=f53e106]:
+            - heading "Ad unit" [level=6] [ref=f53e113]
+            - separator [ref=f53e114]
+            - generic [ref=f53e116]:
+              - generic [ref=f53e117]: Last 7 dayseCPM
+              - generic [ref=f53e118]: Est. revenue
+              - heading "Impressions" [level=6] [ref=f53e120]
+          - generic [ref=f53e121]:
+            - generic [ref=f53e122]:
+              - generic [ref=f53e123]:
+                - generic "This placement has not received impressions within the last 30 days" [ref=f53e125]
+                - generic [ref=f53e132]: Interstitial
+              - heading "Interstitial Android" [level=6] [ref=f53e137]
+              - generic [ref=f53e139]:
+                - 'heading "ID: Interstitial_Android" [level=6] [ref=f53e140]'
+                - button "copy placement id" [ref=f53e141] [cursor=pointer]
+            - generic [ref=f53e144]:
+              - generic [ref=f53e145]:
+                - paragraph [ref=f53e147]: "-"
+                - paragraph [ref=f53e149]: "-"
+                - paragraph [ref=f53e151]: "-"
+              - button "Show Ad Unit context menu" [ref=f53e153] [cursor=pointer]
+          - generic [ref=f53e156]:
+            - generic [ref=f53e157]:
+              - generic [ref=f53e158]:
+                - generic "This placement has not received impressions within the last 30 days" [ref=f53e160]
+                - generic [ref=f53e165]: Interstitial
+              - heading "Interstitial iOS" [level=6] [ref=f53e170]
+              - generic [ref=f53e172]:
+                - 'heading "ID: Interstitial_iOS" [level=6] [ref=f53e173]'
+                - button "copy placement id" [ref=f53e174] [cursor=pointer]
+            - generic [ref=f53e177]:
+              - generic [ref=f53e178]:
+                - paragraph [ref=f53e180]: "-"
+                - paragraph [ref=f53e182]: "-"
+                - paragraph [ref=f53e184]: "-"
+              - button "Show Ad Unit context menu" [ref=f53e186] [cursor=pointer]
+          - generic [ref=f53e189]:
+            - generic [ref=f53e190]:
+              - generic [ref=f53e191]:
+                - generic "This placement has not received impressions within the last 30 days" [ref=f53e193]
+                - generic [ref=f53e200]: Rewarded
+              - heading "Rewarded Android" [level=6] [ref=f53e205]
+              - generic [ref=f53e207]:
+                - 'heading "ID: Rewarded_Android" [level=6] [ref=f53e208]'
+                - button "copy placement id" [ref=f53e209] [cursor=pointer]
+            - generic [ref=f53e212]:
+              - generic [ref=f53e213]:
+                - paragraph [ref=f53e215]: "-"
+                - paragraph [ref=f53e217]: "-"
+                - paragraph [ref=f53e219]: "-"
+              - button "Show Ad Unit context menu" [ref=f53e221] [cursor=pointer]
+          - generic [ref=f53e224]:
+            - generic [ref=f53e225]:
+              - generic [ref=f53e226]:
+                - generic "This placement has not received impressions within the last 30 days" [ref=f53e228]
+                - generic [ref=f53e233]: Rewarded
+              - heading "Rewarded iOS" [level=6] [ref=f53e238]
+              - generic [ref=f53e240]:
+                - 'heading "ID: Rewarded_iOS" [level=6] [ref=f53e241]'
+                - button "copy placement id" [ref=f53e242] [cursor=pointer]
+            - generic [ref=f53e245]:
+              - generic [ref=f53e246]:
+                - paragraph [ref=f53e248]: "-"
+                - paragraph [ref=f53e250]: "-"
+                - paragraph [ref=f53e252]: "-"
+              - button "Show Ad Unit context menu" [ref=f53e254] [cursor=pointer]
+          - generic [ref=f53e257]:
+            - generic [ref=f53e258]:
+              - generic [ref=f53e259]:
+                - generic "This placement has not received impressions within the last 30 days" [ref=f53e261]
+                - generic [ref=f53e268]: Banner
+              - heading "Banner Android" [level=6] [ref=f53e273]
+              - generic [ref=f53e275]:
+                - 'heading "ID: Banner_Android" [level=6] [ref=f53e276]'
+                - button "copy placement id" [ref=f53e277] [cursor=pointer]
+            - generic [ref=f53e280]:
+              - generic [ref=f53e281]:
+                - paragraph [ref=f53e283]: "-"
+                - paragraph [ref=f53e285]: "-"
+                - paragraph [ref=f53e287]: "-"
+              - button "Show Ad Unit context menu" [ref=f53e289] [cursor=pointer]
+          - generic [ref=f53e292]:
+            - generic [ref=f53e293]:
+              - generic [ref=f53e294]:
+                - generic "This placement has not received impressions within the last 30 days" [ref=f53e296]
+                - generic [ref=f53e301]: Banner
+              - heading "Banner iOS" [level=6] [ref=f53e306]
+              - generic [ref=f53e308]:
+                - 'heading "ID: Banner_iOS" [level=6] [ref=f53e309]'
+                - button "copy placement id" [ref=f53e310] [cursor=pointer]
+            - generic [ref=f53e313]:
+              - generic [ref=f53e314]:
+                - paragraph [ref=f53e316]: "-"
+                - paragraph [ref=f53e318]: "-"
+                - paragraph [ref=f53e320]: "-"
+              - button "Show Ad Unit context menu" [ref=f53e322] [cursor=pointer]
+  - iframe
+  - iframe [ref=f53e53]:
+    
